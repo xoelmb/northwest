@@ -1,0 +1,5 @@
+# Visual acquisition pilot (R00-013)
+
+Run `python pipelines/acquire_visual.py` from repository root; the default manifest contains exactly 11 newly reviewed image IDs. It downloads only those individually rights-reviewed Commons references, uses an explicit host allowlist, validates MIME/magic and byte limit, records final URL, attribution, licence, SHA-256 and retrieval date, and stages preview derivatives (not full resolution originals). At most 15 items per batch, one retry for transient failures, delays between requests. No unknown-rights images, recurring schedule, automatic public upload or embeddings.
+
+The chat runtime cannot resolve commons.wikimedia.org; the configured GitHub Actions acquisition run attempts retrieval independently. Do not claim files were downloaded until the manifest/logs show success. The result is a short-lived artifact, not a durable image archive. Local command is available if runner networking fails. A future reproducible asset publication step must verify binary identity and preserve attribution and any share-alike requirements. Do not automatically replace public references on failure.

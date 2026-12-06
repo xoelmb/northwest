@@ -1,0 +1,33 @@
+name: Acquire licensed visual pilot
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/r00-pilot
+    paths:
+      - 'pipelines/acquire_visual.py'
+      - 'analysis/visual_batch_r013.json'
+      - '.github/workflows/acquire-visual.yml'
+permissions:
+  contents: read
+concurrency:
+  group: northwest-visual-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python pipelines/acquire_visual.py
+      - name: Save credited image files and manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: northwest-visual-r013
+          path: staging/visual-r013/
+          if-no-files-found: warn
+          retention-days: 7
