@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-06 — R00 pilot (draft)
-- First 12 source-backed works across eight broad historical groups; no public images.
+- First 12 source-backed works across nine broad historical groups; no public images.
 - Documented source access paths, including Galiciana OAI-PMH endpoints; no bulk harvesting yet.
 - Added first canonical records, catalogue relations and batch report. Human review and CI status pending.
 
