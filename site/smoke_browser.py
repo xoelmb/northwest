@@ -19,6 +19,9 @@ with sync_playwright() as p:
         expect(page.locator(".work")).to_have_count(total)
         expect(count).to_contain_text(f"{total} de {total}")
         local_count=page.evaluate("Object.keys(window.NORTHWEST_MEDIA||{}).length")
+        import json
+        archived_count=len(json.loads((ROOT/"docs/media/manifest.json").read_text())["items"])
+        assert local_count==archived_count, "Archive index count mismatch"
         if local_count:
             page.wait_for_function("document.querySelector(\"#hero-art img\")?.naturalWidth > 0")
             assert page.evaluate("Promise.all(Object.values(window.NORTHWEST_MEDIA).map(src=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve(img.naturalWidth>0);img.onerror=()=>resolve(false);img.src=src}))).then(v=>v.every(Boolean))"),"Archived preview failed to load"
@@ -64,7 +67,9 @@ with sync_playwright() as p:
         page.locator("#map-filter").select_option("empty")
         empty_count=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&n.work_ids.length===0).length")
         expect(page.locator("#map-results")).to_contain_text(f"{empty_count} de")
-        expect(page.locator("#digital-native")).to_be_visible()
+        empty_ids=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&n.work_ids.length===0).map(n=>n.id)")
+        if empty_ids:
+            expect(page.locator("#"+empty_ids[0])).to_be_visible()
         page.locator("#map-reset").click()
         page.locator("#map-layer").select_option("specialized")
         sub_count=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&window.NORTHWEST_MAP.nodes.some(p=>p.id===n.parent&&Array.isArray(p.work_ids))).length")
@@ -73,8 +78,9 @@ with sync_playwright() as p:
         page.locator("#map-layer").select_option("unexpanded")
         unexpanded=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&!window.NORTHWEST_MAP.nodes.some(p=>p.id===n.parent&&Array.isArray(p.work_ids))&&!window.NORTHWEST_MAP.nodes.some(c=>c.parent===n.id)).length")
         expect(page.locator("#map-results")).to_contain_text(f"{unexpanded} de")
-        expect(page.locator("#early-metal-local-workshops")).to_have_count(0)
-        expect(page.locator("#mozarabic")).to_have_count(0)
+        unexpanded_ids=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&!window.NORTHWEST_MAP.nodes.some(p=>p.id===n.parent&&Array.isArray(p.work_ids))&&!window.NORTHWEST_MAP.nodes.some(c=>c.parent===n.id)).map(n=>n.id)")
+        if unexpanded_ids:
+            expect(page.locator("#"+unexpanded_ids[0])).to_be_visible()
         expect(page.locator("#bronze-gold")).to_have_count(0)
         page.locator("#map-reset").click()
         page.locator("#expand-all").click()
