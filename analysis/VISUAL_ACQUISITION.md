@@ -6,3 +6,5 @@ The chat runtime cannot resolve commons.wikimedia.org; the configured GitHub Act
 
 ## Verified run
 GitHub Actions run 47627427781 completed successfully: 11/11 downloads, 2804963 image bytes. Artifact 15977897741, 7-day retention. Verified machine receipts in [visual_receipts/R00-013.json](visual_receipts/R00-013.json). The browser still uses external URLs; the actual files are staged in the short-lived artifact, not committed. Preview derivatives are not original masters. No pixel-level or identity review beyond source descriptions.
+## R00-014
+Independent atlas scope (D006): image acquisition is for visual documentation and the archive. Recovered and decoded all 11 R013 files; inspection receipt in visual_receipts/R00-013-inspection.json. Remaining 26 references split into two 13-item batches, sequential retrieval, SHA-256/credit/decode verification and 30-day artifact retention. No write permission or recurring schedule. Durable media storage remains unfinished.

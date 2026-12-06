@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 — R00-014 independent atlas and continued second layer
+- Owner-approved D006: standalone historical-artistic atlas. Active roadmap, design, agent contract and public copy aligned.
+- 21 new work records, 1 new main topic, 46 specialized child nodes under 20 newly expanded or already expanded branches; totals 208 works, 107 main topics, 78 subtopics, 34 expanded parents.
+- Four additional rights-reviewed images (37 total references), prior 11 decoded and hash-verified. Two bounded batches for remaining 26 references; no automatic public binary copy.
+- Added depth and unexpanded-topic filters, direct coverage and explicit research gaps. CI pending.
+
 ## 2026-12-06 — R00-013 second layer + visual references
 - 32 child topics beneath 14 first-layer topics; recursive map, deep-link and search/filter support.
 - 8 new documented works, 11 new rights-reviewed Commons references (bytes not retrieved).

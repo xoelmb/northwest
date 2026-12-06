@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "scope": "R00-014 remaining individually reviewed image references",
+  "image_ids": [
+    "image:dombate-commons",
+    "image:torques-burela-commons",
+    "image:santa-comba-commons",
+    "image:obradoiro-commons",
+    "image:sepulcro-andrade-commons",
+    "image:vilar-donas-murals-commons",
+    "image:afundacion-873-commons",
+    "image:afundacion-874-commons",
+    "image:abanca-1539-commons",
+    "image:abanca-1540-commons",
+    "image:abanca-1541-commons",
+    "image:abanca-1542-commons",
+    "image:commons-murguia-cabeza-monxe-commons"
+  ]
+}

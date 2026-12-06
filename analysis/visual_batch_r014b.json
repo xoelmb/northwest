@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "scope": "R00-014 remaining individually reviewed image references",
+  "image_ids": [
+    "image:commons-avendano-campesina-commons",
+    "image:prado-p005665-commons",
+    "image:commons-villaamil-corpus-commons",
+    "image:commons-villaamil-gradas-commons",
+    "image:commons-taibo-autorretrato-commons",
+    "image:commons-camilo-compana-1919-commons",
+    "image:commons-camilo-ano-santo-1926-commons",
+    "image:commons-villaamil-toledo-print-commons",
+    "image:boveda-commons",
+    "image:mp-001242-001277-commons-r014",
+    "image:castro-san-cibrao-las-commons-r014",
+    "image:ferrol-casa-pereira-i-commons-r014",
+    "image:palloza-sesto-commons-r014"
+  ]
+}
