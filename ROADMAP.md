@@ -13,6 +13,6 @@ Status: research alpha. Each stage is incremental, not a gate preventing paralle
 | 6 | Integrated atlas | Shared selection across chronology, geography, style, network and archive; accessible fallbacks |
 | Continuous | Research expansion | Coverage dashboard, source audit, editorial reviews, reproducible releases |
 
-Current state: documented pilot (105 works), verified bulk heritage acquisition (2,797 candidates, not promoted), 8 rights-reviewed external visual references and a static period-grouped mural. Continue fine-art acquisition and image-rights work; evaluate prototype usability. Exact chronological axis, zoom, comparisons, geographic view and style space remain future work. Never mix synthetic fixtures with public records.
+Current state: documented pilot (118 works), verified bulk heritage acquisition (2,797 candidates, not promoted), 22 rights-reviewed external visual references and a static period-grouped mural with gallery mode, artist filter and adjustable density. Continue fine-art acquisition and image-rights work; evaluate prototype usability. Exact chronological axis, zoom, comparisons, geographic view and style space remain future work. Never mix synthetic fixtures with public records.
 
 Deployment: GitHub Pages static output, initially no backend. Choose stack after pilot; keep data contract framework-independent. No public deployment until rights filtering and validation exist.

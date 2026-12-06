@@ -38,6 +38,14 @@ with sync_playwright() as p:
         expect(page.locator("#list")).to_have_attribute("aria-pressed","true")
         page.locator("#grid").click()
         page.locator("#reset").click()
+        page.locator("#gallery").click()
+        expect(page.locator("#works")).to_have_class("gallery-view")
+        expect(page.locator(".work")).to_have_count(page.evaluate("new Set(window.NORTHWEST.image.map(i=>i.work_id)).size"))
+        page.locator("#artist").select_option("person:ovidio-murguia")
+        expect(page.locator(".work")).to_have_count(5)
+        page.locator("#reset").click()
+        page.locator("#grid").click()
+        expect(page.locator(".work")).to_have_count(total)
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"),"Horizontal overflow"
         assert not errors,errors
         page.evaluate("window.scrollTo(0,0)")

@@ -9,3 +9,7 @@ Date: 2026-12-06. Scope: repository operating system, not art-historical extract
 - Static site alpha in `docs/`, deterministic public export via `python site/build.py`; CI checks corpus, export equality, JS syntax. Browser smoke workflow tests local navigation with external image requests deliberately blocked. This does not certify external image availability or visual quality. Pages deployment awaits settings enablement.
 - Next: (1) broaden rights-reviewed images (especially paintings, drawings, print and photography) and verify binary identity/delivery; (2) acquire institutional fine-art exports with explicit permissions and provenance; (3) refine interface from owner feedback; (4) resolve heritage candidates separately, do not mass-promote.
 - No embeddings yet. Avoid synthetic results, invented rights or historical connections. Keep raw staging out of public export.
+
+## R00-009 — Current handoff
+
+Owner confirmed Pages alpha 0.1 loaded. Alpha 0.2 adds 13 works and 14 image references, bringing the totals to 118 works / 22 images / 522 structured records. Gallery mode, artist filter and tile-size control added. Confirm CI and Pages deployment; actual external image delivery still unverified. Next: more diverse creators, particularly women and 20th/21st century, permissions from institutions, high-resolution cached local image manifest and stable visual comparison. See R00-009 report. No embeddings or candidate promotions.

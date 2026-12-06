@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 — R00 visual alpha 0.2
+- 13 new works, 14 new rights-reviewed file references; 118 works, 22 images total.
+- Visual-only gallery mode, adjustable tile density, artist filter, new hero selection.
+- Disagreement between Commons and ABANCA on two supports documented; institution preferred for object metadata.
+- Owner confirmed previous Pages revision loaded; new revision deployment and external image bytes pending.
+
 ## 2026-12-06 — R00 chronomural alpha (draft)
 - Canonical corpus grew from 24 to 105 works, with emphasis on paintings, underrepresented makers and mural ensembles.
 - Acquired and normalized 2,797 heritage candidates separately (local staging); no automatic merges or canonical promotion.
