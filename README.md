@@ -40,3 +40,5 @@ R00-013 visual acquisition: 11/11 preview files downloaded via GitHub Actions; r
 
 ## Project scope (D006)
 NORTHWEST is an independent historical, artistic and documentary atlas. Separate research projects are not its dependencies or deliverables. Priorities: breadth and depth of documented concepts, image rights and acquisition, historical context and human-first exploration. R00-014: 46 more specialized topics and 21 new work records.
+
+R00-014 visual result: all 37 currently approved visual references have acquired, decoded and SHA-256-verified preview files. Receipts tracked under analysis/visual_receipts; portable ZIP delivered separately. Permanent binary storage and live site verification remain unfinished.
