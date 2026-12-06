@@ -1,0 +1,125 @@
+{
+  "batch": "R00-017",
+  "works": 273,
+  "newWorks": 30,
+  "mainTopics": 108,
+  "subtopics": 200,
+  "newSubtopics": 49,
+  "expandedParents": 90,
+  "unexpanded": 18,
+  "emptySubtopics": 11,
+  "visualRefs": 53,
+  "topicsWithImages": 110,
+  "people": 113,
+  "sources": 330,
+  "records": 1138,
+  "missingDiscipline": 0,
+  "unknownDiscipline": 2,
+  "undated": 32,
+  "eraCoverage": [
+    {
+      "id": "prehistory",
+      "label": "Prehistoria e primeiras formas",
+      "works": 2,
+      "visual_references": 1
+    },
+    {
+      "id": "bronze",
+      "label": "Calcolítico e Idade do Bronce",
+      "works": 5,
+      "visual_references": 2
+    },
+    {
+      "id": "iron",
+      "label": "Cultura castrexa",
+      "works": 8,
+      "visual_references": 2
+    },
+    {
+      "id": "roman",
+      "label": "Gallaecia romana e Antigüidade tardía",
+      "works": 9,
+      "visual_references": 3
+    },
+    {
+      "id": "early-medieval",
+      "label": "Alta Idade Media",
+      "works": 5,
+      "visual_references": 2
+    },
+    {
+      "id": "romanesque",
+      "label": "Románico",
+      "works": 10,
+      "visual_references": 4
+    },
+    {
+      "id": "gothic",
+      "label": "Gótico e Baixa Idade Media",
+      "works": 9,
+      "visual_references": 4
+    },
+    {
+      "id": "renaissance",
+      "label": "Renacemento e manierismo",
+      "works": 13,
+      "visual_references": 2
+    },
+    {
+      "id": "baroque",
+      "label": "Barroco galego e rococó",
+      "works": 9,
+      "visual_references": 2
+    },
+    {
+      "id": "enlightenment",
+      "label": "Ilustración, neoclasicismo e industria",
+      "works": 11,
+      "visual_references": 2
+    },
+    {
+      "id": "nineteenth",
+      "label": "Romanticismo, realismos e Rexurdimento",
+      "works": 29,
+      "visual_references": 15
+    },
+    {
+      "id": "first-modernity",
+      "label": "Primeiras modernidades",
+      "works": 49,
+      "visual_references": 6
+    },
+    {
+      "id": "exile-era",
+      "label": "Guerra, exilio e posguerra",
+      "works": 28,
+      "visual_references": 1
+    },
+    {
+      "id": "renewal",
+      "label": "Renovación, abstracción e deseño",
+      "works": 35,
+      "visual_references": 1
+    },
+    {
+      "id": "eighties",
+      "label": "Atlántica e pluralización",
+      "works": 31,
+      "visual_references": 3
+    },
+    {
+      "id": "contemporary",
+      "label": "Creación contemporánea",
+      "works": 16,
+      "visual_references": 1
+    }
+  ],
+  "notes": "Direct and descendant links are research coverage, not unique chronological assignment. Contextual antecedents and cross-period works can appear in more than one branch. References are not proof of acquired bytes; durable count checked separately.",
+  "archive": {
+    "verifiedFiles": 53,
+    "uniqueHashes": 53,
+    "bytes": 12218220,
+    "commit": "be1af8e5e9a01468317e75dcf57ad2041a7ea57c",
+    "run": 47641460660
+  }
+}

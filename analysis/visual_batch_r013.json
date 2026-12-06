@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "scope": "R00-013; approved image references only, original bytes not acquired yet",
+  "image_ids": [
+    "image:paar-laxe-carballos-commons-r013",
+    "image:unesco-lugo-987-commons-r013",
+    "image:celanova-san-miguel-commons-r013",
+    "image:pazo-xelmirez-commons-r013",
+    "image:san-francisco-betanzos-commons-r013",
+    "image:colexio-antiga-commons-r013",
+    "image:cruceiro-hio-commons-r013",
+    "image:crismon-quiroga-commons-r013",
+    "image:portico-gloria-commons-r013",
+    "image:catedral-tombo-a-commons-r013",
+    "image:commons-fierros-romeria-1860-commons-r013"
+  ]
+}

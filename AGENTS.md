@@ -14,10 +14,16 @@ Human-first design, agent-driven execution. The owner defines intent and editori
 Proceed on reversible low-risk decisions with documented rationale. If two reasonable approaches differ materially, compare both on a small pilot or preserve alternatives. Ask the owner only for consequential choices: editorial identity, contested interpretations presented as settled, irreversible changes, publication of sensitive/restricted material, costs or permissions. Do not publish unverified claims as fact. Never bypass source terms or access controls.
 
 ## Roles (logical, not necessarily separate agents)
-Discovery: source coverage and leads. Research: primary/secondary evidence and normalized records. Critical reviewer: cross-check attribution, dates, rights and bias independently. Data steward: deduplication, identifiers, migrations and validation. Designer: visitor tasks and accessibility. Engineer: deterministic builds, performance and deployment. Computational analyst: reproducible embeddings and robustness tests.
+Discovery: source coverage and leads. Research: primary/secondary evidence and normalized records. Critical reviewer: cross-check attribution, dates, rights and bias independently. Data steward: deduplication, identifiers, migrations and validation. Designer: visitor tasks and accessibility. Engineer: deterministic builds, performance and deployment. Visual archivist: image identity, rights, acquisition, attribution and preservation.
 
 ## Handoff
 Every batch records task ID, commit/PR, date, sources, records added/changed, validation results, uncertainty, blockers and next recommended task. Keep task status in GitHub issues; stable methods and decisions in repo. Do not claim autonomous background execution merely because this file exists.
 
 ## Definition of done
 Traceable claims, no fabricated evidence, rights clearance for every published image, machine validation, accessible reviewable presentation, and an honest summary. Machine-passed is not human-reviewed. Do not mark work human-approved without actual owner/editor review.
+
+## Breadth-first map
+Read research/MAP_PROTOCOL.md and research/atlas_map.json before starting a new historical batch. Choose gaps by coverage and evidence, not just famous artists or volume. Add typed topics and example leads at the correct depth, keep cross-links distinct from historical relations, and attach existing canonical work IDs where appropriate. Regenerate and validate the map export, update the handoff and preserve stable IDs. Do not turn unverified leads into canonical records.
+
+## Scope boundary (owner decision D006)
+This atlas advances independently. Do not schedule, implement, mention as a future atlas milestone, or make releases depend on separate computational style-space projects. Keep visual acquisition justified by the human archive and public viewer. The owner can separately initiate other research; it is not part of this repository's current scope.

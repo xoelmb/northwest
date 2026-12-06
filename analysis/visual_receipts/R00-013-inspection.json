@@ -1,0 +1,65 @@
+{
+  "batch": "R00-013",
+  "artifact_id": 15977897741,
+  "inspection_date": "2026-12-06",
+  "verified_hashes": 11,
+  "decoded": 11,
+  "contact_sheet_review": "Subject appearance broadly consistent with records; no independent scholarly identity verification.",
+  "items": [
+    {
+      "work_id": "work:paar-laxe-carballos",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "work_id": "work:unesco-lugo-987",
+      "width": 960,
+      "height": 697
+    },
+    {
+      "work_id": "work:celanova-san-miguel",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "work_id": "work:pazo-xelmirez",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "work_id": "work:san-francisco-betanzos",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "work_id": "work:colexio-antiga",
+      "width": 799,
+      "height": 600
+    },
+    {
+      "work_id": "work:cruceiro-hio",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "work_id": "work:crismon-quiroga",
+      "width": 960,
+      "height": 955
+    },
+    {
+      "work_id": "work:portico-gloria",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "work_id": "work:catedral-tombo-a",
+      "width": 960,
+      "height": 817
+    },
+    {
+      "work_id": "work:commons-fierros-romeria-1860",
+      "width": 960,
+      "height": 541
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+name: Preserve verified visual archive R015
+on:
+  push:
+    branches:
+      - research/r00-pilot
+    paths:
+      - '.github/workflows/preserve-visual-r015.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: northwest-preserve-r015
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: northwest-visual-r013
+          run-id: 47627427781
+          github-token: ${{ github.token }}
+          path: staging/preserve/r013
+      - uses: actions/download-artifact@v4
+        with:
+          name: northwest-visual-r014
+          run-id: 47629633977
+          github-token: ${{ github.token }}
+          path: staging/preserve/r014
+      - name: Acquire the four newly reviewed references
+        run: |
+          python pipelines/acquire_visual.py --batch analysis/visual_batch_r015.json --out staging/preserve/r015 || test -f staging/preserve/r015/manifest.json
+      - name: Verify and preserve image files
+        run: |
+          python pipelines/preserve_visual.py --r013 staging/preserve/r013 --r014 staging/preserve/r014 --new staging/preserve/r015
+          python site/verify_media.py
+      - name: Commit only approved media files
+        run: |
+          git config user.name "northwest-archive[bot]"
+          git config user.email "northwest-archive[bot]@users.noreply.github.com"
+          git add -- docs/media/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Preserve verified and credited atlas preview files"
+          git push origin HEAD:refs/heads/research/r00-pilot

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "id": "xunta-bic",
+      "kind": "ods",
+      "url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0375/bens-interese-cultural-bic/001/descarga-directa-ficheiro.ods",
+      "catalogue": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0375/bens-interese-cultural-bic",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Xunta de Galicia, Consellería de Cultura, Lingua e Xuventude",
+      "license_scope": "dataset metadata, not images",
+      "max_bytes": 3000000,
+      "redirect_urls": [
+        "https://ficheiros-web.xunta.gal/patrimonio/bic/relacion_bics.ods"
+      ]
+    },
+    {
+      "id": "xunta-litoral",
+      "kind": "xlsx",
+      "url": "https://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0696/catalogo-bens-valor-cultural-litoral-galicia/001/descarga-directa-ficheiro.xlsx",
+      "catalogue": "https://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0696/catalogo-bienes-valor-cultural-litoral-galicia",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Xunta de Galicia, Consellería de Medio Ambiente e Cambio Climático",
+      "license_scope": "dataset metadata, not images",
+      "max_bytes": 5000000,
+      "redirect_urls": [
+        "https://ficheiros-web.xunta.gal/abertos/litoral/catalogo-bens-valor-cultural-litoral-Galicia.xlsx"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "id": "galiciana-library",
+      "url": "https://biblioteca.galiciana.gal/i18n/oai/oai_galiciana-bibliotecadegalicia.xunta.es.do",
+      "reason": "Verify response, terms, metadata license and limits before remote harvesting."
+    },
+    {
+      "id": "galiciana-archive",
+      "url": "https://arquivo.galiciana.gal/arpadweb/i18n/oai/oai_galiciana-arquivodixitaldegalicia.xunta.es.do",
+      "reason": "Same preflight required."
+    }
+  ]
+}
