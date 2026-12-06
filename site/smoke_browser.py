@@ -54,7 +54,7 @@ with sync_playwright() as p:
         expect(page.locator(".era")).to_have_count(page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>n.parent===\"northwest\").length"))
         page.locator("#map-search").fill("pintura barroca")
         expect(page.locator("#baroque-paint")).to_be_visible()
-        expect(page.locator("#baroque-paint").locator(".leaf").filter(has_text="Santiago sedente")).to_be_visible()
+        expect(page.locator("#baroque-paint > .topic-body > .leaf-list > .leaf").filter(has_text="Santiago sedente")).to_be_visible()
         page.locator("#map-reset").click()
         page.locator("#map-filter").select_option("empty")
         empty_count=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&n.work_ids.length===0).length")
