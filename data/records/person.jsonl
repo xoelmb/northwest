@@ -1,4 +1,4 @@
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:mateo","type":"person","name":"Mestre Mateo","kind":"individual","source_ids":["source:portico"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:mateo","type":"person","name":"Mestre Mateo","kind":"individual","source_ids":["source:portico","source:catedral-clave-arco-central"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:casas-novoa","type":"person","name":"Fernando de Casas Novoa","kind":"individual","source_ids":["source:obradoiro"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:sargadelos-factory","type":"person","name":"Real Fábrica de Louza de Sargadelos","kind":"workshop","source_ids":["source:plate-892"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ovidio-murguia","type":"person","name":"Ovidio Murguía","kind":"individual","source_ids":["source:brenas","source:abanca-1539","source:commons-abanca-1539","source:abanca-1540","source:commons-abanca-1540","source:abanca-1541","source:commons-abanca-1541","source:abanca-1542","source:commons-abanca-1542","source:commons-commons-murguia-cabeza-monxe"]}
@@ -60,3 +60,22 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:angela-de-la-cruz","type":"person","name":"Angela de la Cruz","source_ids":["source:cgac-cruz-loose-fit"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:patricia-dopico","type":"person","name":"Patricia Dopico","source_ids":["source:cgac-dopico-narciso"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:amaya-gonzalez-reyes","type":"person","name":"Amaya González Reyes","source_ids":["source:cgac-amaya-yo-gasto"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:cornielles-holanda","type":"person","name":"Cornielles de Holanda","kind":"individual","source_ids":["source:lugo-retablo-cornielles"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:jorge-cedeira-vello","type":"person","name":"Jorge Cedeira o Vello","kind":"individual","source_ids":["source:catedral-relicario-paulina"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:castro-canseco","type":"person","name":"Francisco de Castro Canseco","kind":"individual","source_ids":["source:celanova-retablo-maior"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:angel-piedra","type":"person","name":"Ángel Piedra","kind":"individual","source_ids":["source:catedral-vaso-angel-piedra"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:alejandro-sesmero","type":"person","name":"Alejandro Rodríguez Sesmero","kind":"individual","source_ids":["source:pazo-provincial-pontevedra"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:domingo-sesmero","type":"person","name":"Domingo Rodríguez Sesmero","kind":"individual","source_ids":["source:pazo-provincial-pontevedra"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:maximino-godas","type":"person","name":"Maximino Godás Retorta","kind":"individual","source_ids":["source:mpg-cfx-foto29-27"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:alejandro-de-la-sota","type":"person","name":"Alejandro de la Sota Martínez","kind":"individual","source_ids":["source:docomomo-mision-biologica"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:virxilio-vieitez","type":"person","name":"Virxilio Viéitez","kind":"individual","source_ids":["source:mrs-AD02145"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:acisclo-manzano","type":"person","name":"Acisclo Manzano Freire","kind":"individual","source_ids":["source:mp-004776","source:context-artistinas-manzano"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:vari-carames","type":"person","name":"Vari Caramés","kind":"individual","source_ids":["source:abanca-673"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:jorge-barbi","type":"person","name":"Jorge Barbi","kind":"individual","source_ids":["source:abanca-52"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:alvaro-siza","type":"person","name":"Álvaro Siza Vieira","kind":"individual","source_ids":["source:cgac-building"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:rodriguez-rivoira","type":"person","name":"Rodríguez y Rivoira Arquitectos","kind":"workshop","source_ids":["source:vigo-pinacoteca-del-riego"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:ruben-ramos-balsa","type":"person","name":"Rubén Ramos Balsa","kind":"individual","source_ids":["source:ramos-balsa-20-pop-corns"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:diego-vites","type":"person","name":"Diego Vites","kind":"individual","source_ids":["source:cgac-salto-cuantico"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:neg","type":"person","name":"NEG (Nova Escultura Galega)","kind":"collective","source_ids":["source:cgac-salto-cuantico"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:violeta","type":"person","name":"Violeta","kind":"individual","source_ids":["source:cgac-salto-cuantico"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:iría-prol","type":"person","name":"Iria Prol","kind":"individual","source_ids":["source:vigo-mural-pardillo-5-2026"]}

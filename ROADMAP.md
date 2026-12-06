@@ -21,3 +21,5 @@ Deployment: GitHub Pages static output, initially no backend. Choose stack after
 First-layer navigation map: 16 chronological branches, 4 transversal axes and 104 topics. Use actual coverage to prioritize the next research layer. See research/MAP_PROTOCOL.md. Do not call this historically exhaustive.
 
 R00-011: 149 documented works; 72 of 106 map topics linked to one or more works; 34 gaps remain. Keep breadth-first until major branches have initial anchors.
+
+R00-012: 179 works; 106/106 topics have documentary anchors. 0 entirely empty; substantial within-topic gaps and visual scarcity remain. Begin coverage-quality audit and selective second-level expansion only after this horizontal checkpoint.

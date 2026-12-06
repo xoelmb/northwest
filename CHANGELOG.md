@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 — R00-012 horizontal pass
+- 30 new documented works; 34 more topics anchored; 106/106 have at least one work.
+- Added explicit coverage notes for partial anchors and new material-culture filters; no image expansion.
+
 ## 2026-12-06 — R00-011 horizontal anchors
 - 31 documented works/ensembles; 2 new topics; 33 more topics with work links.
 - Broadened archaeological, historical painting, modern architecture, folk objects and contemporary media coverage.

@@ -57,9 +57,12 @@ with sync_playwright() as p:
         expect(page.locator("#baroque-paint").locator(".leaf").filter(has_text="Santiago sedente")).to_be_visible()
         page.locator("#map-reset").click()
         page.locator("#map-filter").select_option("empty")
-        assert page.locator(".topic").count()>0
+        empty_count=page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>Array.isArray(n.work_ids)&&n.work_ids.length===0).length")
+        expect(page.locator(".topic")).to_have_count(empty_count)
+        page.locator("#map-reset").click()
         page.locator("#expand-all").click()
         expect(page.locator("#palaeo")).to_be_visible()
+        expect(page.locator("#today-digital .gap-text").first).to_contain_text("híbridas")
         page.locator("#collapse-all").click()
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"),"Map horizontal overflow"
         assert not errors,errors
