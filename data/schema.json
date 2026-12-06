@@ -1,0 +1,60 @@
+{
+  "version": "0.1",
+  "types": [
+    "work",
+    "person",
+    "style",
+    "place",
+    "source",
+    "image",
+    "relation"
+  ],
+  "required": [
+    "id",
+    "type",
+    "name",
+    "evidence_status",
+    "editorial_status"
+  ],
+  "evidence_status": [
+    "lead",
+    "sourced",
+    "corroborated",
+    "disputed"
+  ],
+  "editorial_status": [
+    "draft",
+    "machine_checked",
+    "human_reviewed"
+  ],
+  "source_required": [
+    "url"
+  ],
+  "image_required": [
+    "url",
+    "rights_status"
+  ],
+  "rights_status": [
+    "unknown",
+    "restricted",
+    "cleared"
+  ],
+  "cleared_image_required": [
+    "license_url",
+    "attribution",
+    "rights_checked_on"
+  ],
+  "relation_required": [
+    "from_id",
+    "to_id",
+    "relation_type"
+  ],
+  "reference_fields": [
+    "source_ids",
+    "related_ids"
+  ],
+  "date_fields": [
+    "start_year",
+    "end_year"
+  ]
+}
