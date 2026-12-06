@@ -10611,9 +10611,9 @@
       "id": "modern-sculpt-polychrome",
       "parent": "modern-sculpt",
       "kind": "medium",
-      "label": "Figuración relixiosa e policromía",
+      "label": "Figuración e policromía na cerámica",
       "time": "primeiro terzo s. XX",
-      "scope": "Relación entre talla, cor e tradición devocional; investigar recepción e materiais.",
+      "scope": "A figura de inspiración escultórica trasladada ao molde cerámico e á cor; distinguir o deseño de Asorey e a fabricación de Cerámica Celta.",
       "order": 2,
       "source_ids": [
         "asorey",
@@ -10627,7 +10627,10 @@
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "normal",
-      "next_research_task": "Contrastar contexto e autoría; ampliar referentes visuais con dereitos verificados."
+      "next_research_task": "Contrastar contexto e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "Canónigos é un grupo cerámico pintado, inspirado nunha talla anterior. Non se identifica como talla de madeira nin se supón uso devocional."
+      ]
     },
     {
       "id": "rationalism-public",
@@ -11686,7 +11689,10 @@
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "normal",
-      "next_research_task": "Contrastar contexto e autoría; ampliar referentes visuais con dereitos verificados."
+      "next_research_task": "Contrastar contexto e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "O Museo do Mar é unha reutilización contemporánea; relación transversal coa historia industrial, non unha obra da Ilustración."
+      ]
     }
   ]
 }

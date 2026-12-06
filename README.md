@@ -47,4 +47,4 @@ R00-015: 15 more documented works, 32 new subtopics, 41 visual references. See [
 
 R00-016: 243 works, 108 main themes, 151 specialized subtopics, 68 expanded branches, 44 individually reviewed visual references; all 44 preview files permanently preserved with checksums and credits. [Batch evidence](research/batches/R00-016.md).
 
-R00-017: 273 works, 90/108 expanded main topics; nine new reviewed image references (archive append pending). [Batch report](research/batches/R00-017.md) · [Coverage snapshot](research/coverage/R00-017.json).
+R00-017: 273 works, 90/108 expanded main topics; 53 permanently preserved credited preview files, including nine new images. [Batch report](research/batches/R00-017.md) · [Coverage snapshot](research/coverage/R00-017.json).

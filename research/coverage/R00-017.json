@@ -114,5 +114,12 @@
       "visual_references": 1
     }
   ],
-  "notes": "Direct and descendant links are research coverage, not unique chronological assignment. Contextual antecedents and cross-period works can appear in more than one branch. References are not proof of acquired bytes; durable count checked separately."
+  "notes": "Direct and descendant links are research coverage, not unique chronological assignment. Contextual antecedents and cross-period works can appear in more than one branch. References are not proof of acquired bytes; durable count checked separately.",
+  "archive": {
+    "verifiedFiles": 53,
+    "uniqueHashes": 53,
+    "bytes": 12218220,
+    "commit": "be1af8e5e9a01468317e75dcf57ad2041a7ea57c",
+    "run": 47641460660
+  }
 }
