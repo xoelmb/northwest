@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: bootstrap. Each stage is incremental, not a gate preventing parallel experiments.
+Status: research alpha. Each stage is incremental, not a gate preventing parallel experiments.
 
 | Stage | Output | Acceptance |
 |---|---|---|
@@ -13,6 +13,6 @@ Status: bootstrap. Each stage is incremental, not a gate preventing parallel exp
 | 6 | Integrated atlas | Shared selection across chronology, geography, style, network and archive; accessible fallbacks |
 | Continuous | Research expansion | Coverage dashboard, source audit, editorial reviews, reproducible releases |
 
-First sprint: confirm source access and terms; build a small diverse documented pilot before scaling. Research can continue while UI prototypes use clearly labeled synthetic fixtures. Never mix fixtures with public records.
+Current state: documented pilot (105 works), verified bulk heritage acquisition (2,797 candidates, not promoted), 8 rights-reviewed external visual references and a static period-grouped mural. Continue fine-art acquisition and image-rights work; evaluate prototype usability. Exact chronological axis, zoom, comparisons, geographic view and style space remain future work. Never mix synthetic fixtures with public records.
 
 Deployment: GitHub Pages static output, initially no backend. Choose stack after pilot; keep data contract framework-independent. No public deployment until rights filtering and validation exist.

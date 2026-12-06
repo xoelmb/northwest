@@ -18,7 +18,7 @@ NORTHWEST is an open, source-driven research project, from prehistoric material 
 
 ## Status
 
-Bootstrap / documentation phase. No exhaustive catalogue, computed embedding, or published viewer yet. Research and design can iterate independently. Work and evidence are versioned in Git, with human editorial review distinguished from machine validation.
+Research alpha (branch `research/r00-pilot`, PR #2). 105 documented works, 39 artists/workshops, 20 style/tradition records and 8 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in local staging, not the public export. A static chronomural alpha is in `docs/`; open `docs/index.html` or follow [publication instructions](site/README.md). GitHub Pages is not enabled/verified yet. Work and evidence are versioned in Git; machine validation is not human editorial review. No computed style space yet.
 
 Galician is the proposed default public language, with English and Spanish support designed in from the beginning. Internal technical documentation is initially English to facilitate collaboration. This is a reversible editorial choice.
 

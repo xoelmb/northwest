@@ -1,0 +1,35 @@
+name: Browser smoke
+on:
+  push:
+    branches:
+      - research/r00-pilot
+      - main
+    paths:
+      - 'docs/**'
+      - 'site/**'
+      - '.github/workflows/browser-smoke.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'site/**'
+      - '.github/workflows/browser-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.56.0
+      - run: python site/smoke_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atlas-smoke-screenshots
+          path: staging/browser-smoke/
+          if-no-files-found: warn
+          retention-days: 7

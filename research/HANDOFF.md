@@ -2,3 +2,10 @@
 
 ## Bootstrap
 Date: 2026-12-06. Scope: repository operating system, not art-historical extraction. Source registry is a set of unverified entry points. No object-level claims added. First task: audit institutional sources, then select diverse pilot records across periods/media and document rights. Record subsequent batch reports here or in research/batches/<task-id>.md, link issue and PR, and update roadmap.
+
+## Current handoff — 2026-12-06
+
+- Work branch `research/r00-pilot`, draft PR #2; review `research/batches/R00-001.md` through `R00-008.md` (where present). R00 remains open. Latest canonical corpus: 105 works / 449 records. Verified heritage candidates: 2,797, separate from canonical data. The owner received the normalized ZIP; it is not tracked in Git.
+- Static site alpha in `docs/`, deterministic public export via `python site/build.py`; CI checks corpus, export equality, JS syntax. Browser smoke workflow tests local navigation with external image requests deliberately blocked. This does not certify external image availability or visual quality. Pages deployment awaits settings enablement.
+- Next: (1) broaden rights-reviewed images (especially paintings, drawings, print and photography) and verify binary identity/delivery; (2) acquire institutional fine-art exports with explicit permissions and provenance; (3) refine interface from owner feedback; (4) resolve heritage candidates separately, do not mass-promote.
+- No embeddings yet. Avoid synthetic results, invented rights or historical connections. Keep raw staging out of public export.
