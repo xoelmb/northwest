@@ -1,0 +1,1 @@
+window.NORTHWEST_MEDIA = {};

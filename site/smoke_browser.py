@@ -18,7 +18,12 @@ with sync_playwright() as p:
         total=page.evaluate("window.NORTHWEST.work.length")
         expect(page.locator(".work")).to_have_count(total)
         expect(count).to_contain_text(f"{total} de {total}")
-        expect(page.locator(".image-error").first).to_be_visible()
+        local_count=page.evaluate("Object.keys(window.NORTHWEST_MEDIA||{}).length")
+        if local_count:
+            page.wait_for_function("document.querySelector(\"#hero-art img\")?.naturalWidth > 0")
+            assert page.evaluate("Promise.all(Object.values(window.NORTHWEST_MEDIA).map(src=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve(img.naturalWidth>0);img.onerror=()=>resolve(false);img.src=src}))).then(v=>v.every(Boolean))"),"Archived preview failed to load"
+        else:
+            expect(page.locator(".image-error").first).to_be_visible()
         page.locator("#search").fill("Avendano")
         expect(page.locator(".work").first).to_be_visible()
         assert 0<page.locator(".work").count()<total

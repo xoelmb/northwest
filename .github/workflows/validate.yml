@@ -19,3 +19,5 @@ jobs:
       - run: node --check docs/app.js
       - run: python site/build_map.py --check
       - run: node --check docs/map.js
+      - run: python site/verify_media.py
+      - run: node --check docs/media/index.js
