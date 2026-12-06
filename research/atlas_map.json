@@ -1302,6 +1302,150 @@
       "url": "https://commons.wikimedia.org/wiki/File:O_recordo_das_xoias%2C_Ram%C3%B3n_Parada_Justel.jpg",
       "accessed_on": "2026-12-06",
       "note": "Wikimedia Commons · Individual file page identifies work and rights; source credit preserved. Bytes pending; no blanket museum-image rights."
+    },
+    "record:maou-sedente-pedrafita": {
+      "name": "Sedente de Pedrafita",
+      "url": "https://museos.xunta.gal/gl/node/get/ajax/32994",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Museum object record: 63×36×45 cm, carved granite, first century BCE to first century CE, chance find in Pedrafita; interpretation disputed."
+    },
+    "record:maou-guerreiro-armea": {
+      "name": "Guerreiro de Armea",
+      "url": "https://musarqourense.xunta.gal/gl/node/10312",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Museum item identifies fragmentary torso and iconography; exact object dating absent on HTML item."
+    },
+    "record:maou-cabeza-armea-2021": {
+      "name": "Cabeza antropomorfa de Armea (achado de 2021)",
+      "url": "https://museos.xunta.gal/es/actividade/peza-do-mes-cabeza-antropomorfa-armea",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Official museum notice 2026: granite head found 2021, approximately early first century CE, 36.5×18.5×36.5 cm, meaning uncertain."
+    },
+    "record:maou-tabula-castromao": {
+      "name": "Tábula de hospitalidade de Castromao",
+      "url": "https://musarqourense.xunta.gal/gl/blog/tabula-de-hospitalidade",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Museum identifies bronze plaque with frame and hanging handle, dated 132 CE, Castromao findspot."
+    },
+    "record:santome-domus": {
+      "name": "Unidades domésticas tardorromanas de Santomé",
+      "url": "https://musarqourense.xunta.gal/gl/blog/video-da-evolucion-historica-do-conxunto-arqueoloxico-natural-de-santome",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Museum chronological presentation phase VI: two domus built from mid third to early fifth century, one with heating system; not exact construction years."
+    },
+    "record:maou-lapida-rocas": {
+      "name": "Lápida de San Pedro de Rocas",
+      "url": "https://musarqourense.xunta.gal/es/difusion/pieza-del-mes/lapida-de-san-pedro-de-rocas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Francisco Javier Pérez Rodríguez, February 2017, museum object article: inscribed date 573; possible later copy ninth/tenth century; no secure manufacture date."
+    },
+    "record:maou-ara-rocas": {
+      "name": "Ara de San Pedro de Rocas",
+      "url": "https://musarqourense.xunta.gal/es/blog/pieza-del-dia-ara-de-san-pedro-de-rocas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Museum article: 77×43×41 cm, granite, early altar; dating sixth century versus alternative ninth–eleventh century hypothesis."
+    },
+    "record:catedral-calixtino": {
+      "name": "Liber Sancti Iacobi (Códice Calixtino)",
+      "url": "https://www.museocatedraldesantiago.gal/es/2025/03/04/es-liber-sancti-iacobi/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago · Catalogue: scriptorium compostelano, mid twelfth century, ink on parchment, illumination ca.1137–1154, cathedral archive; likely multiple hands."
+    },
+    "record:pere-vieira-1120": {
+      "name": "Vieira perforada de peregrinación (tumba da catedral)",
+      "url": "https://museoperegrinacions.xunta.gal/es/visita/que-ver-en-tu-visita/peregrinacion-simbolos-rituales-y-documentos",
+      "accessed_on": "2026-12-06",
+      "note": "Museo das Peregrinacións e de Santiago · Museum exhibition identifies specific shell found on a skeleton in north aisle, around 1120, two holes; contextual date."
+    },
+    "record:catedral-roucel-peregrino": {
+      "name": "Santiago Peregrino de Iohannes Roucel",
+      "url": "https://www.museocatedraldesantiago.gal/es/2020/04/09/santiago-peregrino-de-iohannes-roucel/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago · Catalogue: Paris ca.1400, silver and gilt copper, enamels; named donors not creators."
+    },
+    "record:catedral-sepulcro-xoana": {
+      "name": "Sepulcro da raíña Xoana de Castro",
+      "url": "https://www.museocatedraldesantiago.gal/es/2020/04/07/dona-juana-de-castro/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago · Cathedral catalogue attributes to contemporary Compostela workshop; queen died 1374; transferred 1535; original location disputed."
+    },
+    "record:pinario-fachada-iglesia": {
+      "name": "Fachada da igrexa de San Martiño Pinario",
+      "url": "https://museodiocesano.gal/es/fachada-de-la-iglesia/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Diocesano de Santiago de Compostela · Diocesan museum: façade completed by Mateo López in 1607, Plateresque, later tower base and stair interventions."
+    },
+    "record:pinario-retablo-maior": {
+      "name": "Retablo maior de San Martiño Pinario",
+      "url": "https://museodiocesano.gal/es/retablo-mayor/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Diocesano de Santiago de Compostela · Diocesan museum explicitly names Casas Novoa as designer, describes two sides, Baroque composition and iconography; exact dates not given in this page."
+    },
+    "record:catedral-mayer-santiago-1919": {
+      "name": "Santiago Peregrino",
+      "url": "https://www.museocatedraldesantiago.gal/es/2020/06/18/santiago-peregrino-4/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago · Catalogue: Compostela, Enrique Mayer, 1919, jet and silver; signed, copies earlier stone iconography."
+    },
+    "record:catedral-acibeche-relicario": {
+      "name": "Relicario octogonal de acibeche e ámbar",
+      "url": "https://www.museocatedraldesantiago.gal/2025/07/02/acibeche/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago · Museum thematic exhibition identifies one octagonal seventeenth-century jet/amber reliquary; maker and inventory not stated."
+    },
+    "record:mba-diaz-pardo-mesa-antropomorfica": {
+      "name": "Mesa y sillas antropomórficas",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/mesa-y-sillas-antropomorficas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Museum item: Isaac Díaz Pardo, 1970–1972, wood and iron, private collection."
+    },
+    "record:mba-diaz-pardo-tumbona": {
+      "name": "Tumbona",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/tumbona",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Museum item: Isaac Díaz Pardo, 1972, wood and textile, private collection."
+    },
+    "record:ferrol-casa-romero": {
+      "name": "Casa Romero",
+      "url": "https://www.descubreferrol.es/index.php?Itemid=111&id=54&lang=es&lg=-8.2337797&lt=43.4829102&option=com_froute&route=4&view=fpoi",
+      "accessed_on": "2026-12-06",
+      "note": "Descubre Ferrol · Ferrol route entry: designed 1909–1910 by Ucha; corner timber galleries and modernist detailing."
+    },
+    "record:cgac-gandia-deconstrucion": {
+      "name": "(De)construción",
+      "url": "https://cgac.xunta.gal/sites/default/files/old/assets/img/exposiciones/2018/Dossier%20coleccion%20cgac%2025_GAL_CAST.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea · CGAC 25 curatorial dossier identifies Esther Gandía, performance/video and acquisition in 2015; exact creation date not asserted. · PDF page 14 (zero-indexed page 13); screenshot checked"
+    },
+    "record:cgac-asuntos-internos": {
+      "name": "Asuntos internos",
+      "url": "https://cgac.xunta.gal/sites/default/files/old/assets/img/exposiciones/2018/Dossier%20coleccion%20cgac%2025_GAL_CAST.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea · CGAC 25 dossier names coauthors and documentary approach concerning trans communities in Galicia; exhibited 2018. · PDF page 14 (zero-indexed page 13); screenshot checked"
+    },
+    "r016-lace-index": {
+      "name": "Catálogo de Encaixe Galego Tradicional, Concepción Canoura Leira",
+      "url": "https://ficheiros-web.xunta.gal/artesaniadegalicia/encaixe-galego.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Discovery lead: indexed introduction and list of patterns. Screenshot request failed, so not used for a canonical pattern record. Copyright notice prohibits reproduction without authorization."
+    },
+    "record:commons-r016-catedral-calixtino": {
+      "name": "Codex Calixtinus (Liber Sancti Jacobi) F162v siglo XII.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Codex_Calixtinus_(Liber_Sancti_Jacobi)_F162v_siglo_XII.jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · Individual file page identifies exact subject, author or source, and reuse license; preview bytes pending."
+    },
+    "record:commons-r016-catedral-sepulcro-xoana": {
+      "name": "Sepulcro de la reina Juana de Castro, segunda esposa de Pedro I el Cruel, rey de Castilla y León (Catedral de Santiago de Compostela).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sepulcro_de_la_reina_Juana_de_Castro%2C_segunda_esposa_de_Pedro_I_el_Cruel%2C_rey_de_Castilla_y_Le%C3%B3n_(Catedral_de_Santiago_de_Compostela).jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · Individual file page identifies exact subject, author or source, and reuse license; preview bytes pending."
+    },
+    "record:commons-r016-pinario-retablo-maior": {
+      "name": "Monasterio de San Martín Pinario (Santiago de Compostela). Retablo mayor.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Mart%C3%ADn_Pinario_(Santiago_de_Compostela)._Retablo_mayor.jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · Individual file page identifies exact subject, author or source, and reuse license; preview bytes pending."
     }
   },
   "nodes": [
@@ -1574,7 +1718,10 @@
       "source_ids": [
         "castrexa",
         "ourense-sculpt",
-        "record:mapourense-trisquel"
+        "record:mapourense-trisquel",
+        "record:maou-sedente-pedrafita",
+        "record:maou-guerreiro-armea",
+        "record:maou-cabeza-armea-2021"
       ],
       "examples": [
         {
@@ -1591,7 +1738,10 @@
         }
       ],
       "work_ids": [
-        "work:mapourense-trisquel"
+        "work:mapourense-trisquel",
+        "work:maou-sedente-pedrafita",
+        "work:maou-guerreiro-armea",
+        "work:maou-cabeza-armea-2021"
       ],
       "cross_links": [
         "ornament"
@@ -1690,7 +1840,8 @@
       "source_ids": [
         "culture",
         "santome",
-        "record:unesco-lugo-987"
+        "record:unesco-lugo-987",
+        "record:santome-domus"
       ],
       "examples": [
         {
@@ -1713,7 +1864,8 @@
         }
       ],
       "work_ids": [
-        "work:unesco-lugo-987"
+        "work:unesco-lugo-987",
+        "work:santome-domus"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -1767,7 +1919,9 @@
       "source_ids": [
         "ourense-sculpt",
         "ourense",
-        "record:mapourense-mercurio"
+        "record:mapourense-mercurio",
+        "record:maou-cabeza-armea-2021",
+        "record:maou-tabula-castromao"
       ],
       "examples": [
         {
@@ -1784,7 +1938,9 @@
         }
       ],
       "work_ids": [
-        "work:mapourense-mercurio"
+        "work:mapourense-mercurio",
+        "work:maou-cabeza-armea-2021",
+        "work:maou-tabula-castromao"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -1801,7 +1957,8 @@
       "source_ids": [
         "ourense",
         "culture",
-        "record:crismon-quiroga"
+        "record:crismon-quiroga",
+        "record:maou-lapida-rocas"
       ],
       "examples": [
         {
@@ -1818,7 +1975,8 @@
         }
       ],
       "work_ids": [
-        "work:crismon-quiroga"
+        "work:crismon-quiroga",
+        "work:maou-lapida-rocas"
       ],
       "cross_links": [
         "early-christian"
@@ -1849,7 +2007,9 @@
       "order": 1,
       "source_ids": [
         "ourense",
-        "record:bande"
+        "record:bande",
+        "record:maou-lapida-rocas",
+        "record:maou-ara-rocas"
       ],
       "examples": [
         {
@@ -1860,7 +2020,9 @@
         }
       ],
       "work_ids": [
-        "work:santa-comba"
+        "work:santa-comba",
+        "work:maou-lapida-rocas",
+        "work:maou-ara-rocas"
       ],
       "cross_links": [
         "late-antique"
@@ -1878,7 +2040,8 @@
       "order": 2,
       "source_ids": [
         "celanova",
-        "record:celanova-san-miguel"
+        "record:celanova-san-miguel",
+        "record:maou-ara-rocas"
       ],
       "examples": [
         {
@@ -1895,7 +2058,8 @@
         }
       ],
       "work_ids": [
-        "work:celanova-san-miguel"
+        "work:celanova-san-miguel",
+        "work:maou-ara-rocas"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -2041,7 +2205,8 @@
       "source_ids": [
         "cathedral-paint",
         "cathedral-archive",
-        "record:catedral-tombo-a"
+        "record:catedral-tombo-a",
+        "record:catedral-calixtino"
       ],
       "examples": [
         {
@@ -2058,7 +2223,8 @@
         }
       ],
       "work_ids": [
-        "work:catedral-tombo-a"
+        "work:catedral-tombo-a",
+        "work:catedral-calixtino"
       ],
       "cross_links": [
         "book"
@@ -2189,7 +2355,8 @@
       "order": 2,
       "source_ids": [
         "egu-sculpt",
-        "record:betanzos-san-francisco"
+        "record:betanzos-san-francisco",
+        "record:catedral-sepulcro-xoana"
       ],
       "examples": [
         {
@@ -2200,7 +2367,8 @@
         }
       ],
       "work_ids": [
-        "work:sepulcro-andrade"
+        "work:sepulcro-andrade",
+        "work:catedral-sepulcro-xoana"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -2256,7 +2424,8 @@
       "source_ids": [
         "cathedral-treasure",
         "cathedral-gold",
-        "record:catedral-relicario-alfeo"
+        "record:catedral-relicario-alfeo",
+        "record:catedral-roucel-peregrino"
       ],
       "examples": [
         {
@@ -2273,7 +2442,8 @@
         }
       ],
       "work_ids": [
-        "work:catedral-relicario-alfeo"
+        "work:catedral-relicario-alfeo",
+        "work:catedral-roucel-peregrino"
       ],
       "cross_links": [
         "gold"
@@ -2337,7 +2507,8 @@
       "source_ids": [
         "egu",
         "cathedral-archive",
-        "record:monforte-bic"
+        "record:monforte-bic",
+        "record:pinario-fachada-iglesia"
       ],
       "examples": [
         {
@@ -2366,7 +2537,8 @@
         }
       ],
       "work_ids": [
-        "work:colexio-antiga"
+        "work:colexio-antiga",
+        "work:pinario-fachada-iglesia"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -2555,7 +2727,8 @@
         "egu",
         "baroque",
         "egu-sculpt",
-        "record:obradoiro"
+        "record:obradoiro",
+        "record:pinario-retablo-maior"
       ],
       "examples": [
         {
@@ -2586,7 +2759,8 @@
         }
       ],
       "work_ids": [
-        "work:obradoiro"
+        "work:obradoiro",
+        "work:pinario-retablo-maior"
       ],
       "cross_links": [
         "stone"
@@ -2605,7 +2779,9 @@
       "source_ids": [
         "egu-sculpt",
         "egu",
-        "record:ourense-coro-montederramo"
+        "record:ourense-coro-montederramo",
+        "record:pinario-fachada-iglesia",
+        "record:pinario-retablo-maior"
       ],
       "examples": [
         {
@@ -2628,7 +2804,9 @@
         }
       ],
       "work_ids": [
-        "work:ourense-coro-montederramo"
+        "work:ourense-coro-montederramo",
+        "work:pinario-fachada-iglesia",
+        "work:pinario-retablo-maior"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -2645,7 +2823,8 @@
       "source_ids": [
         "egu-sculpt",
         "baroque",
-        "record:celanova-retablo-maior"
+        "record:celanova-retablo-maior",
+        "record:pinario-retablo-maior"
       ],
       "examples": [
         {
@@ -2674,7 +2853,8 @@
         }
       ],
       "work_ids": [
-        "work:celanova-retablo-maior"
+        "work:celanova-retablo-maior",
+        "work:pinario-retablo-maior"
       ],
       "cross_links": [
         "retablo-line"
@@ -2735,7 +2915,8 @@
       "source_ids": [
         "cathedral-gold",
         "cathedral",
-        "record:catedral-vaso-angel-piedra"
+        "record:catedral-vaso-angel-piedra",
+        "record:catedral-acibeche-relicario"
       ],
       "examples": [
         {
@@ -2752,7 +2933,8 @@
         }
       ],
       "work_ids": [
-        "work:catedral-vaso-angel-piedra"
+        "work:catedral-vaso-angel-piedra",
+        "work:catedral-acibeche-relicario"
       ],
       "cross_links": [
         "gold",
@@ -3386,7 +3568,8 @@
       "source_ids": [
         "egu",
         "ferrol",
-        "record:ferrol-casa-pereira-i"
+        "record:ferrol-casa-pereira-i",
+        "record:ferrol-casa-romero"
       ],
       "examples": [
         {
@@ -3427,7 +3610,8 @@
         }
       ],
       "work_ids": [
-        "work:ferrol-casa-pereira-i"
+        "work:ferrol-casa-pereira-i",
+        "work:ferrol-casa-romero"
       ],
       "cross_links": [
         "ornament"
@@ -4203,7 +4387,9 @@
         "laboratory",
         "diaz",
         "record:docomomo-sargadelos",
-        "record:mba-diaz-pardo-o-burro-1980"
+        "record:mba-diaz-pardo-o-burro-1980",
+        "record:mba-diaz-pardo-mesa-antropomorfica",
+        "record:mba-diaz-pardo-tumbona"
       ],
       "examples": [
         {
@@ -4233,7 +4419,9 @@
       ],
       "work_ids": [
         "work:docomomo-sargadelos",
-        "work:mba-diaz-pardo-o-burro-1980"
+        "work:mba-diaz-pardo-o-burro-1980",
+        "work:mba-diaz-pardo-mesa-antropomorfica",
+        "work:mba-diaz-pardo-tumbona"
       ],
       "cross_links": [
         "old-sargadelos",
@@ -4825,7 +5013,9 @@
         "women",
         "colectiva",
         "record:cgac-costas-via-lactea",
-        "record:cgac-dopico-narciso"
+        "record:cgac-dopico-narciso",
+        "record:cgac-gandia-deconstrucion",
+        "record:cgac-asuntos-internos"
       ],
       "examples": [
         {
@@ -4849,7 +5039,9 @@
       ],
       "work_ids": [
         "work:cgac-costas-via-lactea",
-        "work:cgac-dopico-narciso"
+        "work:cgac-dopico-narciso",
+        "work:cgac-gandia-deconstrucion",
+        "work:cgac-asuntos-internos"
       ],
       "cross_links": [
         "women-art"
@@ -4869,7 +5061,9 @@
         "cgac-media",
         "cgac-shows",
         "record:cgac-costas-via-lactea",
-        "record:cgac-dopico-narciso"
+        "record:cgac-dopico-narciso",
+        "record:cgac-gandia-deconstrucion",
+        "record:cgac-asuntos-internos"
       ],
       "examples": [
         {
@@ -4893,7 +5087,9 @@
       ],
       "work_ids": [
         "work:cgac-costas-via-lactea",
-        "work:cgac-dopico-narciso"
+        "work:cgac-dopico-narciso",
+        "work:cgac-gandia-deconstrucion",
+        "work:cgac-asuntos-internos"
       ],
       "cross_links": [
         "photo-line"
@@ -5292,7 +5488,8 @@
         "record:mp-001242-001277",
         "record:maou-san-cibrao-brazalete",
         "record:catedral-custodia-arfe",
-        "record:mba-1229"
+        "record:mba-1229",
+        "record:catedral-roucel-peregrino"
       ],
       "examples": [
         {
@@ -5322,7 +5519,8 @@
         "work:mp-001242-001277",
         "work:maou-san-cibrao-brazalete",
         "work:catedral-custodia-arfe",
-        "work:mba-1229"
+        "work:mba-1229",
+        "work:catedral-roucel-peregrino"
       ],
       "cross_links": [
         "castro-gold",
@@ -5413,7 +5611,8 @@
         "record:ferrol-magdalena",
         "record:pazo-provincial-pontevedra",
         "record:cgac-building",
-        "record:mba-2026"
+        "record:mba-2026",
+        "record:ferrol-casa-romero"
       ],
       "examples": [
         {
@@ -5464,7 +5663,8 @@
         "work:ferrol-magdalena",
         "work:pazo-provincial-pontevedra",
         "work:cgac-building",
-        "work:mba-2026"
+        "work:mba-2026",
+        "work:ferrol-casa-romero"
       ],
       "cross_links": [
         "romanesque-compostela",
@@ -5493,7 +5693,8 @@
         "record:abanca-1604",
         "record:abanca-289",
         "record:mba-5253",
-        "record:mba-5255"
+        "record:mba-5255",
+        "record:cgac-gandia-deconstrucion"
       ],
       "examples": [
         {
@@ -5556,7 +5757,8 @@
         "work:abanca-1604",
         "work:abanca-289",
         "work:mba-5253",
-        "work:mba-5255"
+        "work:mba-5255",
+        "work:cgac-gandia-deconstrucion"
       ],
       "cross_links": [
         "women-early",
@@ -5700,7 +5902,10 @@
         "record:mapourense-trisquel",
         "record:catedral-roseton-mateo",
         "record:mba-4907",
-        "record:abanca-1182"
+        "record:abanca-1182",
+        "record:maou-sedente-pedrafita",
+        "record:maou-lapida-rocas",
+        "record:maou-ara-rocas"
       ],
       "examples": [
         {
@@ -5726,7 +5931,10 @@
         "work:mapourense-trisquel",
         "work:catedral-roseton-mateo",
         "work:mba-4907",
-        "work:abanca-1182"
+        "work:abanca-1182",
+        "work:maou-sedente-pedrafita",
+        "work:maou-lapida-rocas",
+        "work:maou-ara-rocas"
       ],
       "cross_links": [
         "rockart",
@@ -5801,7 +6009,9 @@
         "cathedral-paint",
         "record:catedral-triptico-pasion",
         "record:lugo-retablo-cornielles",
-        "record:celanova-retablo-maior"
+        "record:celanova-retablo-maior",
+        "record:pinario-fachada-iglesia",
+        "record:pinario-retablo-maior"
       ],
       "examples": [
         {
@@ -5820,7 +6030,9 @@
       "work_ids": [
         "work:catedral-triptico-pasion",
         "work:lugo-retablo-cornielles",
-        "work:celanova-retablo-maior"
+        "work:celanova-retablo-maior",
+        "work:pinario-fachada-iglesia",
+        "work:pinario-retablo-maior"
       ],
       "cross_links": [
         "renaissance-retablo",
@@ -5850,7 +6062,8 @@
         "record:abanca-760",
         "record:abanca-767",
         "record:mba-3193",
-        "record:abanca-289"
+        "record:abanca-289",
+        "record:catedral-calixtino"
       ],
       "examples": [
         {
@@ -5890,7 +6103,8 @@
         "work:abanca-760",
         "work:abanca-767",
         "work:mba-3193",
-        "work:abanca-289"
+        "work:abanca-289",
+        "work:catedral-calixtino"
       ],
       "cross_links": [
         "romanesque-books",
@@ -5917,7 +6131,8 @@
         "record:cgac-dopico-narciso",
         "record:mpg-cfx-foto29-27",
         "record:mrs-AD02145",
-        "record:abanca-673"
+        "record:abanca-673",
+        "record:cgac-asuntos-internos"
       ],
       "examples": [
         {
@@ -5946,7 +6161,8 @@
         "work:cgac-dopico-narciso",
         "work:mpg-cfx-foto29-27",
         "work:mrs-AD02145",
-        "work:abanca-673"
+        "work:abanca-673",
+        "work:cgac-asuntos-internos"
       ],
       "cross_links": [
         "early-photo",
@@ -6260,7 +6476,10 @@
       "order": 2,
       "source_ids": [
         "castrexa",
-        "ourense-sculpt"
+        "ourense-sculpt",
+        "record:maou-sedente-pedrafita",
+        "record:maou-guerreiro-armea",
+        "record:maou-cabeza-armea-2021"
       ],
       "examples": [
         {
@@ -6276,14 +6495,18 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:maou-sedente-pedrafita",
+        "work:maou-guerreiro-armea",
+        "work:maou-cabeza-armea-2021"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar e verificar unha obra ou fonte especializada que documente este subtema.",
       "coverage_notes": [
-        "Faltan fichas individuais."
+        "Xa hai sedente, torso de guerreiro e cabeza; faltan outras tipoloxías, contextos e cronoloxías comparables."
       ]
     },
     {
@@ -6392,7 +6615,8 @@
       "order": 2,
       "source_ids": [
         "cathedral-archive",
-        "cathedral-paint"
+        "cathedral-paint",
+        "record:catedral-calixtino"
       ],
       "examples": [
         {
@@ -6402,14 +6626,16 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-calixtino"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar e verificar unha obra ou fonte especializada que documente este subtema.",
       "coverage_notes": [
-        "O Tombo A está catalogado como cartulario; non se reutiliza como proba dun manuscrito litúrxico."
+        "O Códice Calixtino é un compilado de cinco libros; inclúe contido litúrxico, pero non se identifica como un misal de uso cotián."
       ]
     },
     {
@@ -6831,7 +7057,9 @@
       "scope": "Obxecto funcional e experimentación de formas.",
       "order": 3,
       "source_ids": [
-        "r013-forms"
+        "r013-forms",
+        "record:mba-diaz-pardo-mesa-antropomorfica",
+        "record:mba-diaz-pardo-tumbona"
       ],
       "examples": [
         {
@@ -6847,14 +7075,17 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mba-diaz-pardo-mesa-antropomorfica",
+        "work:mba-diaz-pardo-tumbona"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar e verificar unha obra ou fonte especializada que documente este subtema.",
       "coverage_notes": [
-        "Obras nomeadas na exposición; faltan fichas individuais e datación."
+        "Dúas fichas de mobiliario de 1970–1972; titularidade de colección particular e dereitos das fotografías por revisar."
       ]
     },
     {
@@ -6973,7 +7204,8 @@
       "scope": "Proceso, patróns e redes de produción; non confundir tradición con peza.",
       "order": 2,
       "source_ids": [
-        "record:encaixe"
+        "record:encaixe",
+        "r016-lace-index"
       ],
       "examples": [
         {
@@ -6996,7 +7228,7 @@
       "priority": "high",
       "next_research_task": "Localizar e verificar unha obra ou fonte especializada que documente este subtema.",
       "coverage_notes": [
-        "Faltan pezas con inventario e data."
+        "Localizouse un catálogo especializado de patróns tradicionais, con mostras e variantes reelaboradas. A revisión visual da páxina non se puido completar: manter como pista, non como peza histórica nin imaxe publicable."
       ]
     },
     {
@@ -7325,7 +7557,7 @@
       "priority": "high",
       "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
       "coverage_notes": [
-        "Non se identificou aínda unha peza atribuíble con seguridade a esta rama."
+        "A inscrición de Rocas recolle 573, pero podería ser copia posterior. Non se promove como proba de produción material sueva."
       ]
     },
     {
@@ -7359,7 +7591,10 @@
       "scope": "Insignias, pequenos obxectos e circulación devocional; verificar coleccións.",
       "order": 2,
       "source_ids": [
-        "cathedral-treasure"
+        "cathedral-treasure",
+        "record:pere-vieira-1120",
+        "record:catedral-roucel-peregrino",
+        "record:catedral-mayer-santiago-1919"
       ],
       "examples": [
         {
@@ -7369,14 +7604,18 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:pere-vieira-1120",
+        "work:catedral-roucel-peregrino",
+        "work:catedral-mayer-santiago-1919"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
       "coverage_notes": [
-        "Falta evidencia individual; non se deduce dos relicarios."
+        "A vieira é románica e o Santiago de Roucel é unha ofrenda de ca. 1400, non unha insignia metálica de vestir. A rama funciona como contexto da peregrinación medieval."
       ]
     },
     {
@@ -8023,7 +8262,8 @@
       "order": 3,
       "source_ids": [
         "cgac25",
-        "colectiva"
+        "colectiva",
+        "record:cgac-gandia-deconstrucion"
       ],
       "examples": [
         {
@@ -8033,14 +8273,16 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:cgac-gandia-deconstrucion"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
       "coverage_notes": [
-        "Non se forza unha adscrición dos vídeos existentes a performance."
+        "A obra de Esther Gandía está identificada na colección do CGAC; falta data exacta e ficha técnica individual."
       ]
     },
     {
@@ -8325,17 +8567,20 @@
       "scope": "Localizar contextos residenciais e relacións entre estrutura e decoración.",
       "order": 2,
       "source_ids": [
-        "santome"
+        "santome",
+        "record:santome-domus"
       ],
       "examples": [],
-      "work_ids": [],
+      "work_ids": [
+        "work:santome-domus"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar un referente concreto e fontes especializadas.",
       "coverage_notes": [
-        "Non se atribúe o mosaico de Parada a unha vivenda sen revisar o contexto."
+        "Ancoraxe nas dúas domus de Santomé; faltan fichas de pavimentos e decoración doméstica con procedencia arqueolóxica segura."
       ]
     },
     {
@@ -8892,6 +9137,972 @@
       "editorial_status": "draft",
       "priority": "normal",
       "next_research_task": "Revisar as fichas e ampliar os referentes e a documentación visual."
+    },
+    {
+      "id": "jet-craft",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Acibeche e obxectos de peregrinación",
+      "time": "Transversal",
+      "scope": "Talla do acibeche, obradoiros, amuletos e imaxe devocional; distinguir esta materia da ourivaría metálica.",
+      "order": 9,
+      "source_ids": [
+        "record:pere-vieira-1120",
+        "record:catedral-mayer-santiago-1919",
+        "record:catedral-acibeche-relicario"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pere-vieira-1120",
+        "work:catedral-mayer-santiago-1919",
+        "work:catedral-acibeche-relicario"
+      ],
+      "cross_links": [
+        "gothic-gold",
+        "gothic-pilgrim-objects",
+        "baroque-craft"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "roman-bronze-figures",
+      "parent": "roman-sculpt",
+      "kind": "medium",
+      "label": "Figuración en bronce",
+      "time": "Época romana",
+      "scope": "Estatuíñas e repertorios de culto; estudar os contextos de achado.",
+      "order": 1,
+      "source_ids": [
+        "ourense-sculpt",
+        "record:mapourense-mercurio"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mapourense-mercurio"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "roman-inscriptions",
+      "parent": "roman-sculpt",
+      "kind": "medium",
+      "label": "Epigrafía pública e escritura en metal",
+      "time": "Época romana",
+      "scope": "Inscricións como cultura material e comunicación pública.",
+      "order": 2,
+      "source_ids": [
+        "record:maou-tabula-castromao"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-tabula-castromao"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "early-christian-building",
+      "parent": "early-christian",
+      "kind": "medium",
+      "label": "Arquitecturas cristiás e espazo de culto",
+      "time": "Alta Idade Media",
+      "scope": "Tipoloxías construtivas e fases de igrexas.",
+      "order": 1,
+      "source_ids": [
+        "record:bande"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:santa-comba"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "early-christian-liturgical-stone",
+      "parent": "early-christian",
+      "kind": "medium",
+      "label": "Altares, lápidas e decoración pétrea",
+      "time": "s. VI–XI (debate aberto)",
+      "scope": "Soportes, sogueados e tradición epigráfica; distinguir data textual e material.",
+      "order": 2,
+      "source_ids": [
+        "record:maou-lapida-rocas",
+        "record:maou-ara-rocas"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-lapida-rocas",
+        "work:maou-ara-rocas"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "Ambas as pezas teñen propostas de datación diferentes."
+      ]
+    },
+    {
+      "id": "mozarabic-chapels",
+      "parent": "mozarabic",
+      "kind": "medium",
+      "label": "Capelas e espazos abovedados",
+      "time": "s. X",
+      "scope": "Análise de formas construtivas e recepción de repertorios.",
+      "order": 1,
+      "source_ids": [
+        "celanova",
+        "record:celanova-san-miguel"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:celanova-san-miguel"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "mozarabic-formal-repertoires",
+      "parent": "mozarabic",
+      "kind": "theme",
+      "label": "Arco de ferradura e ornamentación sogueada",
+      "time": "Alta Idade Media",
+      "scope": "Comparación formal de arquitectura e obxectos, non inferencia de filiación por un único motivo.",
+      "order": 2,
+      "source_ids": [
+        "record:celanova-san-miguel",
+        "record:maou-ara-rocas"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:celanova-san-miguel",
+        "work:maou-ara-rocas"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "A adscrición temporal e cultural da ara é discutida."
+      ]
+    },
+    {
+      "id": "early-metal-crosses",
+      "parent": "early-metal",
+      "kind": "medium",
+      "label": "Cruces e relicarios de circulación europea",
+      "time": "s. XI",
+      "scope": "Encargos, doazóns e procedencia dos obxectos preciosos.",
+      "order": 1,
+      "source_ids": [
+        "cathedral-treasure",
+        "record:catedral-cruz-ordono"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-cruz-ordono"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "early-metal-local-workshops",
+      "parent": "early-metal",
+      "kind": "school",
+      "label": "Obradoiros locais e técnicas de metal",
+      "time": "Alta Idade Media",
+      "scope": "Investigar producións locais con evidencia de procedencia, non só tesouros conservados.",
+      "order": 2,
+      "source_ids": [
+        "ourense"
+      ],
+      "examples": [],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar e verificar unha peza individual ou estudo especializado.",
+      "coverage_notes": [
+        "A cruz atribuída ao taller activo en León non proba un taller galego."
+      ]
+    },
+    {
+      "id": "civil-palatial-space",
+      "parent": "romanesque-civil",
+      "kind": "medium",
+      "label": "Arquitectura palaciana e espazo cerimonial",
+      "time": "Idade Media central",
+      "scope": "Edificios civís e relación coa representación institucional.",
+      "order": 1,
+      "source_ids": [
+        "cathedral",
+        "record:pazo-xelmirez"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pazo-xelmirez"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "civil-sculptural-corbel",
+      "parent": "romanesque-civil",
+      "kind": "medium",
+      "label": "Escultura arquitectónica e representación cerimonial",
+      "time": "Idade Media central",
+      "scope": "Ménsulas figurativas e relación entre escultura e espazo.",
+      "order": 2,
+      "source_ids": [
+        "cathedral",
+        "record:pazo-xelmirez"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pazo-xelmirez"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "Falta desagregar o conxunto en pezas escultóricas."
+      ]
+    },
+    {
+      "id": "mendicant-churches",
+      "parent": "mendicant",
+      "kind": "medium",
+      "label": "Igrexas conventuais franciscanas",
+      "time": "s. XIII–XV",
+      "scope": "Naves, cabeceiras e implantación urbana.",
+      "order": 1,
+      "source_ids": [
+        "mendicant",
+        "record:san-francisco-betanzos"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:san-francisco-betanzos"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "mendicant-patronage",
+      "parent": "mendicant",
+      "kind": "theme",
+      "label": "Patrocinio nobiliario e espazo funerario",
+      "time": "s. XIV–XV",
+      "scope": "Relación entre encargo, igrexa e memoria funeraria.",
+      "order": 2,
+      "source_ids": [
+        "record:betanzos-san-francisco",
+        "record:san-francisco-betanzos"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:san-francisco-betanzos",
+        "work:sepulcro-andrade"
+      ],
+      "cross_links": [
+        "gothic-tombs"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "gothic-noble-tombs",
+      "parent": "gothic-tombs",
+      "kind": "theme",
+      "label": "Sepulcros nobiliarios e memoria de liñaxe",
+      "time": "s. XIV–XV",
+      "scope": "Escultura funeraria e repertorios heráldicos.",
+      "order": 1,
+      "source_ids": [
+        "egu-sculpt",
+        "record:betanzos-san-francisco"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:sepulcro-andrade"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "gothic-royal-tombs",
+      "parent": "gothic-tombs",
+      "kind": "theme",
+      "label": "Panteón Real e escultura funeraria rexia",
+      "time": "s. XIV",
+      "scope": "Xacentes, relevos, heráldica e posteriores recolocacións.",
+      "order": 2,
+      "source_ids": [
+        "record:catedral-sepulcro-xoana"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-sepulcro-xoana"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "Non se confunde 1374 coa data de realización da tumba."
+      ]
+    },
+    {
+      "id": "gothic-wall-vilar",
+      "parent": "gothic-wall",
+      "kind": "place",
+      "label": "Pintura mural de Vilar de Donas",
+      "time": "s. XV",
+      "scope": "Programa mural da igrexa; estudos de iconografía e conservación.",
+      "order": 1,
+      "source_ids": [
+        "record:vilar-donas-murals"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:vilar-donas-murals"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "gothic-wall-rubias",
+      "parent": "gothic-wall",
+      "kind": "place",
+      "label": "Pintura mural de Santiago de Rubiás",
+      "time": "s. XV",
+      "scope": "Conxunto mural e contexto parroquial; estudar o seu estado e fases.",
+      "order": 2,
+      "source_ids": [
+        "record:rubias-murals"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:rubias-murals"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "renaissance-plateresque",
+      "parent": "renaissance-arch",
+      "kind": "style",
+      "label": "Plateresco e fachada-retablo",
+      "time": "s. XVI–comezos s. XVII",
+      "scope": "Ornamentación e programas escultóricos integrados na fachada.",
+      "order": 1,
+      "source_ids": [
+        "record:pinario-fachada-iglesia"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pinario-fachada-iglesia"
+      ],
+      "cross_links": [
+        "retablo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "renaissance-classical",
+      "parent": "renaissance-arch",
+      "kind": "style",
+      "label": "Clasicismo e composición monumental",
+      "time": "s. XVI–XVII",
+      "scope": "Organización xeométrica, escala e arquitectura de institucións.",
+      "order": 2,
+      "source_ids": [
+        "record:monforte-bic"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:colexio-antiga"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-facades",
+      "parent": "baroque-compostela",
+      "kind": "medium",
+      "label": "Fachadas monumentais e escenografía urbana",
+      "time": "s. XVIII",
+      "scope": "Relación entre masa arquitectónica, ornamentación e praza.",
+      "order": 1,
+      "source_ids": [
+        "record:obradoiro"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:obradoiro"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-interiors",
+      "parent": "baroque-compostela",
+      "kind": "medium",
+      "label": "Espazo litúrxico, volumes e luz",
+      "time": "s. XVIII",
+      "scope": "Retablo integrado no espazo da igrexa e no cerimonial.",
+      "order": 2,
+      "source_ids": [
+        "record:pinario-retablo-maior"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pinario-retablo-maior"
+      ],
+      "cross_links": [
+        "baroque-retablo"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-monastic-wood",
+      "parent": "baroque-other",
+      "kind": "medium",
+      "label": "Sillerías, coro e talla monástica",
+      "time": "s. XVII",
+      "scope": "Escultura de coro e narración relixiosa.",
+      "order": 1,
+      "source_ids": [
+        "record:ourense-coro-montederramo"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:ourense-coro-montederramo"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-monastic-altarpieces",
+      "parent": "baroque-other",
+      "kind": "medium",
+      "label": "Retablos e programas dos mosteiros",
+      "time": "s. XVII–XVIII",
+      "scope": "Conxuntos monásticos e relación entre liturxia e imaxe.",
+      "order": 2,
+      "source_ids": [
+        "record:celanova-retablo-maior",
+        "record:pinario-retablo-maior"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:celanova-retablo-maior",
+        "work:pinario-retablo-maior"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-retablo-montage",
+      "parent": "baroque-retablo",
+      "kind": "theme",
+      "label": "Estrutura, talla e organización do retablo",
+      "time": "s. XVII–XVIII",
+      "scope": "A talla e a arquitectura forman un conxunto; estudar talleres e tarefas.",
+      "order": 1,
+      "source_ids": [
+        "baroque",
+        "record:celanova-retablo-maior",
+        "record:pinario-retablo-maior"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:celanova-retablo-maior",
+        "work:pinario-retablo-maior"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-retablo-double",
+      "parent": "baroque-retablo",
+      "kind": "theme",
+      "label": "Retablo de dobre fronte e articulación espacial",
+      "time": "s. XVIII",
+      "scope": "O deseño de Pinario como resposta a dous espazos litúrxicos.",
+      "order": 2,
+      "source_ids": [
+        "record:pinario-retablo-maior"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pinario-retablo-maior"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-decorative-silver",
+      "parent": "baroque-craft",
+      "kind": "medium",
+      "label": "Prataría e axuar de uso privado",
+      "time": "s. XVIII",
+      "scope": "Función e forma dos obxectos, marcas de taller.",
+      "order": 1,
+      "source_ids": [
+        "cathedral-gold",
+        "record:catedral-vaso-angel-piedra"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-vaso-angel-piedra"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "baroque-jet-relics",
+      "parent": "baroque-craft",
+      "kind": "medium",
+      "label": "Relicarios e combinación de materias",
+      "time": "s. XVII",
+      "scope": "Acibeche, ámbar e formas devocionais.",
+      "order": 2,
+      "source_ids": [
+        "record:catedral-acibeche-relicario"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-acibeche-relicario"
+      ],
+      "cross_links": [
+        "jet-craft"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "modernism-ferrol",
+      "parent": "modernism-arch",
+      "kind": "school",
+      "label": "Obradoiro arquitectónico de Rodolfo Ucha",
+      "time": "1909–1916",
+      "scope": "Fachadas e miradoiros da etapa modernista; distinguir a posterior evolución estilística.",
+      "order": 1,
+      "source_ids": [
+        "ferrol",
+        "record:ferrol-casa-romero",
+        "record:ferrol-casa-pereira-i"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:ferrol-casa-romero",
+        "work:ferrol-casa-pereira-i"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "modernism-other-cities",
+      "parent": "modernism-arch",
+      "kind": "place",
+      "label": "Modernismo na Coruña, Vigo e outros centros",
+      "time": "comezos s. XX",
+      "scope": "Ampliar a variedade de autores e cidades, fóra do foco ferrolán.",
+      "order": 2,
+      "source_ids": [
+        "egu"
+      ],
+      "examples": [],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar e verificar unha peza individual ou estudo especializado.",
+      "coverage_notes": [
+        "Faltan fichas individuais e fontes locais especializadas."
+      ]
+    },
+    {
+      "id": "install-material",
+      "parent": "today-install",
+      "kind": "medium",
+      "label": "Obxecto, materia e escultura instalada",
+      "time": "s. XXI",
+      "scope": "Prácticas materiais e relación coa montaxe.",
+      "order": 1,
+      "source_ids": [
+        "cgac-shows",
+        "record:cgac-formabesta-sen-titulo-2019",
+        "record:cgac-salto-cuantico"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-formabesta-sen-titulo-2019",
+        "work:cgac-salto-cuantico"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "install-memory",
+      "parent": "today-install",
+      "kind": "theme",
+      "label": "Arquivo, memoria e intervención conceptual",
+      "time": "s. XXI",
+      "scope": "O traballo conceptual e a instalación como investigación de memoria.",
+      "order": 2,
+      "source_ids": [
+        "cgac-shows",
+        "record:cgac-amaya-yo-gasto",
+        "record:cgac-page1"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-amaya-yo-gasto",
+        "work:cgac-unknown-artists"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "Non se presupón que as dúas obras empreguen os mesmos medios."
+      ]
+    },
+    {
+      "id": "today-photo-still",
+      "parent": "today-photo",
+      "kind": "medium",
+      "label": "Fotografía artística e corpo",
+      "time": "s. XXI",
+      "scope": "Ensaio fotográfico e representación de experiencias corporais.",
+      "order": 1,
+      "source_ids": [
+        "cgac-media",
+        "record:cgac-costas-via-lactea"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-costas-via-lactea"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "today-photo-video",
+      "parent": "today-photo",
+      "kind": "medium",
+      "label": "Videoarte, performance e documental",
+      "time": "s. XXI",
+      "scope": "Distinguir rexistro dunha acción, vídeo como obra e documental.",
+      "order": 2,
+      "source_ids": [
+        "record:cgac-dopico-narciso",
+        "record:cgac-gandia-deconstrucion",
+        "record:cgac-asuntos-internos"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-dopico-narciso",
+        "work:cgac-gandia-deconstrucion",
+        "work:cgac-asuntos-internos"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "clay-archaeological",
+      "parent": "clay",
+      "kind": "medium",
+      "label": "Cerámica arqueolóxica: forma e contexto",
+      "time": "Bronce–Idade do Ferro",
+      "scope": "Recipientes e técnicas; non confundir contexto funerario e doméstico.",
+      "order": 1,
+      "source_ids": [
+        "record:maou-cameixa-urn",
+        "record:maou-CE005208-117"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-cameixa-urn",
+        "work:maou-CE005208-117"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "clay-pottery-local",
+      "parent": "clay",
+      "kind": "tradition",
+      "label": "Olaría tradicional e formas de uso",
+      "time": "Transversal",
+      "scope": "Obradoiros, fabricación e tipoloxías de recipientes.",
+      "order": 2,
+      "source_ids": [
+        "record:gundivos",
+        "record:pobo-amboa-gundivos"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pobo-amboa-gundivos"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "clay-industrial",
+      "parent": "clay",
+      "kind": "medium",
+      "label": "Louza seriada e cerámica artística",
+      "time": "s. XIX–XX",
+      "scope": "Procesos industriais e decoración, en relación co deseño.",
+      "order": 3,
+      "source_ids": [
+        "sargadelos",
+        "record:mba-3986",
+        "record:mba-1054",
+        "record:mba-4180",
+        "record:mba-5175"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-3986",
+        "work:mba-1054",
+        "work:mba-4180",
+        "work:mba-5175"
+      ],
+      "cross_links": [
+        "old-sargadelos",
+        "new-sargadelos"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "jet-medieval-pilgrimage",
+      "parent": "jet-craft",
+      "kind": "theme",
+      "label": "Acibeche, amuletos e mercado de peregrinación",
+      "time": "Idade Media–Idade Moderna",
+      "scope": "Documentar pezas e talleres asociados ao culto.",
+      "order": 1,
+      "source_ids": [
+        "record:catedral-mayer-santiago-1919",
+        "record:catedral-acibeche-relicario"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-acibeche-relicario"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados.",
+      "coverage_notes": [
+        "O relicario do XVII non é proba dunha insignia medieval."
+      ]
+    },
+    {
+      "id": "jet-modern-revival",
+      "parent": "jet-craft",
+      "kind": "school",
+      "label": "Recuperación da talla do acibeche: Mayer",
+      "time": "finais s. XIX–s. XX",
+      "scope": "Recuperación da tradición artesanal e modelos figurativos.",
+      "order": 2,
+      "source_ids": [
+        "record:catedral-mayer-santiago-1919"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-mayer-santiago-1919"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "diaspora-return-architecture",
+      "parent": "diaspora",
+      "kind": "theme",
+      "label": "Retorno migratorio e arquitectura indiana",
+      "time": "finais s. XIX–s. XX",
+      "scope": "Encargos de vivendas e transformacións urbanas do retorno.",
+      "order": 1,
+      "source_ids": [
+        "record:ribadeo-indiano"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:casa-colorada",
+        "work:casa-place-margarita"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "diaspora-graphic-memory",
+      "parent": "diaspora",
+      "kind": "theme",
+      "label": "Emigración e cultura gráfica",
+      "time": "s. XX",
+      "scope": "Representación de emigrantes e circulación editorial.",
+      "order": 2,
+      "source_ids": [
+        "record:abanca-867"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-867"
+      ],
+      "cross_links": [
+        "nos-drawing",
+        "exile"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "scene-stage-drawing",
+      "parent": "scene",
+      "kind": "medium",
+      "label": "Debuxo de decorados e proxecto escénico",
+      "time": "s. XIX–XX",
+      "scope": "O deseño de escena como obra gráfica; conservar anonimia.",
+      "order": 1,
+      "source_ids": [
+        "record:mp-SR-001435"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mp-SR-001435"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Contrastar contexto, datación e autoría; ampliar referentes visuais con dereitos verificados."
+    },
+    {
+      "id": "scene-cinema-graphics",
+      "parent": "scene",
+      "kind": "medium",
+      "label": "Cartel cinematográfico e deseño audiovisual",
+      "time": "s. XX–XXI",
+      "scope": "Investigar fontes de cartelería, cinema e deseño visual.",
+      "order": 2,
+      "source_ids": [],
+      "examples": [],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar e verificar unha peza individual ou estudo especializado.",
+      "coverage_notes": [
+        "Faltan fichas de cartaces e materiais de produción."
+      ]
     }
   ]
 }

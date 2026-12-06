@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 / R00-016
+- 20 new work records, 41 child topics, new jet-carving branch; six prior gaps anchored.
+- 3 new rights-reviewed file references; acquisition pending.
+- Kept inscription, acquisition, archaeological phase and creation dates distinct; preserved disputed attributions.
+
 ## 2026-12-06 — R00-015 broader second layer
 - 15 works, 32 specialized topics, 41 reviewed image references.
 - Refined chronological and material-cultural branches; explicit gaps retained. Visual preservation pending.
