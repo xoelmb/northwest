@@ -5,3 +5,9 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:castelao","type":"person","name":"Alfonso Daniel Rodríguez Castelao","kind":"individual","source_ids":["source:danza"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:maria-antonia-dans","type":"person","name":"María Antonia Dans","kind":"individual","source_ids":["source:revendedoras"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:menchu-lamas","type":"person","name":"Menchu Lamas","kind":"individual","source_ids":["source:siameses"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:luisa-silva-seijas","type":"person","name":"Luísa da Silva Seijas","source_ids":["source:cesteria-cebreiro"],"kind":"individual","occupation":"basketmaker"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:julia-minguillon","type":"person","name":"Julia Minguillón","source_ids":["source:minguillon-6374"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:maruja-mallo","type":"person","name":"Maruja Mallo","source_ids":["source:mallo-mrs","source:mallo-mba-bio"],"kind":"individual","birthplace_label":"Viveiro, Lugo","biography_note":"Exile in Buenos Aires from 1937; transatlantic artistic networks documented."}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:ruth-matilda-anderson","type":"person","name":"Ruth Matilda Anderson","source_ids":["source:hispanic-anderson"],"kind":"individual","inclusion_note":"External creator documenting Galicia, not classified as Galician by nationality."}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:pamen-pereira","type":"person","name":"Pamen Pereira","source_ids":["source:cgac-page1"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:suso-fandino","type":"person","name":"Suso Fandiño","source_ids":["source:cgac-page1"],"kind":"individual"}
