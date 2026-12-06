@@ -18,7 +18,7 @@ NORTHWEST is an open, source-driven research project, from prehistoric material 
 
 ## Status
 
-Research alpha (branch `research/r00-pilot`, PR #2). 223 documented works, 93 artists/workshops, 22 style/tradition records and 41 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in staging, not the public export. A static chronomural alpha is in `docs/`. The recursive research map has 107 main topics and 110 subtopics. Earlier Pages publication confirmed by owner; current revision awaits verification. Work and evidence are versioned in Git; machine validation is not human editorial review.
+Research alpha (branch `research/r00-pilot`, PR #2). 273 documented works, 113 artists/workshops, 22 style/tradition records and 53 individually rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in staging, not the public export. A static chronomural alpha is in `docs/`. The recursive research map has 108 main topics and 200 subtopics. Earlier Pages publication confirmed by owner; current revision awaits verification. Work and evidence are versioned in Git; machine validation is not human editorial review.
 
 Galician is the proposed default public language, with English and Spanish support designed in from the beginning. Internal technical documentation is initially English to facilitate collaboration. This is a reversible editorial choice.
 
@@ -46,3 +46,5 @@ R00-014 visual result: all 37 currently approved visual references have acquired
 R00-015: 15 more documented works, 32 new subtopics, 41 visual references. See [R00-015](research/batches/R00-015.md).
 
 R00-016: 243 works, 108 main themes, 151 specialized subtopics, 68 expanded branches, 44 individually reviewed visual references; all 44 preview files permanently preserved with checksums and credits. [Batch evidence](research/batches/R00-016.md).
+
+R00-017: 273 works, 90/108 expanded main topics; nine new reviewed image references (archive append pending). [Batch report](research/batches/R00-017.md) · [Coverage snapshot](research/coverage/R00-017.json).

@@ -55,7 +55,8 @@ FIELDS={
     "work_id",
     "alt",
     "visual_kind",
-    "modifications"
+    "modifications",
+    "rights_basis"
   ]
 }
 def read(t):

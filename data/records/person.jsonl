@@ -28,7 +28,7 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:elena-gago","type":"person","name":"Elena Gago","source_ids":["source:mba-6277","source:mba-6484","source:mba-6485","source:mba-6476","source:mba-6481","source:mba-6474","source:mba-6480","source:mba-6483","source:mba-6278","source:mba-6477"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:maria-roesset","type":"person","name":"María Roesset Mosquera","source_ids":["source:mba-4926"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:carmen-legisima","type":"person","name":"Carmen Rodríguez de Legísima","source_ids":["source:mba-6580"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:dolores-diaz-balino","type":"person","name":"Dolores Díaz Baliño","source_ids":["source:mba-3197"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:dolores-diaz-balino","type":"person","name":"Dolores Díaz Baliño","source_ids":["source:mba-3197","source:mba-141"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:elena-olmos","type":"person","name":"Elena Olmos Mesa","source_ids":["source:mba-3424"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:sotomayor","type":"person","name":"Fernando Álvarez de Sotomayor","source_ids":["source:mba-6427","source:mba-3526","source:mba-6432","source:mba-6430","source:mba-3527","source:mba-6438","source:mba-6439"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:dionisio-fierros","type":"person","name":"Dionisio Fierros","source_ids":["source:mba-2946","source:mba-2947","source:commons-fierros-romeria-1860"],"kind":"individual"}
@@ -48,13 +48,13 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:otto-werner","type":"person","name":"Otto Werner","source_ids":["source:docomomo-panificadora"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:eloy-maquieira","type":"person","name":"Eloy Maquieira Fernández","source_ids":["source:docomomo-escola-traballo"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ceramica-celta","type":"person","name":"Cerámica Celta de Puentecesures","source_ids":["source:mba-5175"],"kind":"workshop"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-asorey","type":"person","name":"Francisco Asorey","source_ids":["source:mba-5175","source:mba-4946","source:mba-3193"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-asorey","type":"person","name":"Francisco Asorey","source_ids":["source:mba-5175","source:mba-4946","source:mba-3193","source:abanca-49"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:manolo-mampaso","type":"person","name":"Manuel Mampaso","source_ids":["source:mba-4962"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:fernandez-albalat","type":"person","name":"Andrés Fernández-Albalat Lois","source_ids":["source:docomomo-coca-cola","source:docomomo-sargadelos"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:antonio-tenreiro-brochon","type":"person","name":"Antonio Tenreiro Brochón","source_ids":["source:docomomo-coca-cola"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:isaac-diaz-pardo","type":"person","name":"Isaac Díaz Pardo","source_ids":["source:docomomo-sargadelos","source:mba-diaz-pardo-o-burro-1980","source:mba-diaz-pardo-mesa-antropomorfica","source:mba-diaz-pardo-tumbona"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-leiro","type":"person","name":"Francisco Leiro","source_ids":["source:mba-5181"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:salvador-cidras","type":"person","name":"Salvador Cidrás","source_ids":["source:cgac-formabesta-sen-titulo-2019"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:isaac-diaz-pardo","type":"person","name":"Isaac Díaz Pardo","source_ids":["source:docomomo-sargadelos","source:mba-diaz-pardo-o-burro-1980","source:mba-diaz-pardo-mesa-antropomorfica","source:mba-diaz-pardo-tumbona","source:mba-diaz-pardo-mujer-acostada"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-leiro","type":"person","name":"Francisco Leiro","source_ids":["source:mba-5181","source:abanca-293"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:salvador-cidras","type":"person","name":"Salvador Cidrás","source_ids":["source:cgac-formabesta-sen-titulo-2019","source:abanca-664"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:juan-cidras","type":"person","name":"Juan Cidrás","source_ids":["source:cgac-formabesta-sen-titulo-2019"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:andrea-costas","type":"person","name":"Andrea Costas","source_ids":["source:cgac-costas-via-lactea"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:angela-de-la-cruz","type":"person","name":"Angela de la Cruz","source_ids":["source:cgac-cruz-loose-fit"],"kind":"individual"}
@@ -68,10 +68,10 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:domingo-sesmero","type":"person","name":"Domingo Rodríguez Sesmero","kind":"individual","source_ids":["source:pazo-provincial-pontevedra"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:maximino-godas","type":"person","name":"Maximino Godás Retorta","kind":"individual","source_ids":["source:mpg-cfx-foto29-27"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:alejandro-de-la-sota","type":"person","name":"Alejandro de la Sota Martínez","kind":"individual","source_ids":["source:docomomo-mision-biologica"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:virxilio-vieitez","type":"person","name":"Virxilio Viéitez","kind":"individual","source_ids":["source:mrs-AD02145"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:acisclo-manzano","type":"person","name":"Acisclo Manzano Freire","kind":"individual","source_ids":["source:mp-004776","source:context-artistinas-manzano"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:vari-carames","type":"person","name":"Vari Caramés","kind":"individual","source_ids":["source:abanca-673"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:jorge-barbi","type":"person","name":"Jorge Barbi","kind":"individual","source_ids":["source:abanca-52"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:virxilio-vieitez","type":"person","name":"Virxilio Viéitez","kind":"individual","source_ids":["source:mrs-AD02145","source:mrs-AD02144","source:mrs-AD02147","source:mrs-AD02146"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:acisclo-manzano","type":"person","name":"Acisclo Manzano Freire","kind":"individual","source_ids":["source:mp-004776","source:context-artistinas-manzano","source:abanca-430"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:vari-carames","type":"person","name":"Vari Caramés","kind":"individual","source_ids":["source:abanca-673","source:abanca-81"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:jorge-barbi","type":"person","name":"Jorge Barbi","kind":"individual","source_ids":["source:abanca-52","source:barbi-casa-de-juegos"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:alvaro-siza","type":"person","name":"Álvaro Siza Vieira","kind":"individual","source_ids":["source:cgac-building"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:rodriguez-rivoira","type":"person","name":"Rodríguez y Rivoira Arquitectos","kind":"workshop","source_ids":["source:vigo-pinacoteca-del-riego"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ruben-ramos-balsa","type":"person","name":"Rubén Ramos Balsa","kind":"individual","source_ids":["source:ramos-balsa-20-pop-corns"]}
@@ -90,9 +90,24 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ramon-parada-justel","type":"person","name":"Ramón Parada Justel","kind":"individual","source_ids":["source:mba-4883","source:mba-4884","source:mba-parada-recordo-xoias"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:joaquin-vaamonde","type":"person","name":"Joaquín Vaamonde Cornide","kind":"individual","source_ids":["source:mba-1227"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:antonio-lago-rivera","type":"person","name":"Antonio Lago Rivera","kind":"individual","source_ids":["source:mba-5236"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:xose-bar-boo","type":"person","name":"Xosé Bar Bóo","kind":"individual","source_ids":["source:docomomo-mercado-porrino"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:xose-bar-boo","type":"person","name":"Xosé Bar Bóo","kind":"individual","source_ids":["source:docomomo-mercado-porrino","source:docomomo-plaza-compostela"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:mateo-lopez","type":"person","name":"Mateo López","kind":"individual","source_ids":["source:pinario-fachada-iglesia"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:enrique-mayer","type":"person","name":"Enrique Mayer Castro","kind":"individual","source_ids":["source:catedral-mayer-santiago-1919"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:esther-gandia","type":"person","name":"Esther Gandía","kind":"individual","source_ids":["source:cgac-gandia-deconstrucion"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:xoan-anleo","type":"person","name":"Xoán Anleo","kind":"individual","source_ids":["source:cgac-asuntos-internos"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:uqui-permui","type":"person","name":"Uqui Permui","kind":"individual","source_ids":["source:cgac-asuntos-internos"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:julio-galan","type":"person","name":"Julio Galán","kind":"individual","source_ids":["source:casa-rey-coruna"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:antonio-tenreiro-rodriguez","type":"person","name":"Antonio Tenreiro Rodríguez","kind":"individual","source_ids":["source:docomomo-san-agustin"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:santiago-rey-pedreira","type":"person","name":"Santiago Rey Pedreira","kind":"individual","source_ids":["source:docomomo-san-agustin","source:docomomo-quiosco-coruna"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-castro-represas","type":"person","name":"Francisco Castro Represas","kind":"individual","source_ids":["source:docomomo-nautico-vigo"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:manuel-gallego-jorreto","type":"person","name":"Manuel Gallego Jorreto","kind":"individual","source_ids":["source:docomomo-corrubedo","source:mba-building-1995"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:aldo-rossi","type":"person","name":"Aldo Rossi","kind":"individual","source_ids":["source:museo-mar-building"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:cesar-portela","type":"person","name":"César Portela","kind":"individual","source_ids":["source:museo-mar-building"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:florentina-brocos","type":"person","name":"Florentina Brocos","kind":"individual","source_ids":["source:abanca-1091","source:abanca-1097"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:jose-suarez","type":"person","name":"José Suárez","kind":"individual","source_ids":["source:af-suarez-marineiros-2010"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:manuel-vilarino","type":"person","name":"Manuel Vilariño","kind":"individual","source_ids":["source:abanca-652"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:ana-fernandez","type":"person","name":"Ana Fernández","kind":"individual","source_ids":["source:abanca-723"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:xaime-quessada","type":"person","name":"Xaime Quessada","kind":"individual","source_ids":["source:abanca-1110"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:manolo-paz","type":"person","name":"Manolo Paz","kind":"individual","source_ids":["source:abanca-518","source:manolo-paz-menhires"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:xavier-toubes","type":"person","name":"Xavier Toubes","kind":"individual","source_ids":["source:abanca-644"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:berta-caccamo","type":"person","name":"Berta Cáccamo","kind":"individual","source_ids":["source:abanca-77","source:abanca-1570"]}

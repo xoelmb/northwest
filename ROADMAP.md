@@ -13,15 +13,13 @@ Owner decision D006 (2026-12-06): independent project. Its research, visual arch
 | 6 | Integrated atlas | Shared navigation across chronology, geography, thematic and documented relationship views, searchable archive |
 | Continuous | Coverage and editorial review | Evidence quality, neglected areas, independent review and reproducible releases |
 
-## Current checkpoint
-208 works, 107 main topics, 78 specialized subtopics under 34 first-layer parents, 37 rights-reviewed image references. All main topics have documentary anchors; this is not historical completeness. 12 specialized nodes have no direct work anchor. 2,797 heritage candidates remain in a separate staging layer. All 37 currently reviewed image references have acquired, decoded and SHA-256-verified preview files (R013/R014). Actual durable archive hosting is unfinished. Pages serves the research branch; the owner confirmed an earlier version loaded. New deployments require verification.
+## Current checkpoint — R00-017
+273 works, 113 artists/workshops, 330 sources; 108 main topics, 200 specialized subtopics under 90 first-layer parents. 18 first-layer branches remain unexpanded; 11 child nodes have no direct work anchor. All main topics have documentary anchors (not historical completeness). 53 individually rights-reviewed image references; 44 previously acquired, nine pending append. The durable credited preview archive is under docs/media. 2 unresolved disciplines explicitly unknown, 32 records without numeric dates. 2,797 heritage candidates remain in staging. Pages serves the research branch; the owner confirmed an earlier deployment; current deployment unverified.
 
 ## Next priorities
-Continue the second layer across the 73 remaining first-layer branches and resolve the 12 unanchored specialized topics; review exact claim-to-source alignment and date semantics; develop clear human-readable Galician introductions and navigation; acquire and inspect rights-reviewed image files, and pursue permissions for modern/contemporary works. Add geographic context and documented relationships as useful. No automated style classifications or external project dependency. Review and test mobile and accessibility. Never mix synthetic fixtures with public records.
+1. Complete second-layer breadth in the remaining 18 branches without forcing a uniform taxonomy. Review 11 direct-record gaps and explicit uncertainty notes.
+2. Reduce visual imbalance across media and periods, not simply increase image count. Seek actual reuse permissions for recent paintings, photographs and design; preserve per-image credit and legal basis. Verify each archive append.
+3. Review claim-to-source alignment, date semantics, authorship and disciplinary metadata. Separate source leads from object-level evidence.
+4. Begin source-led Galician topic introductions and comparisons after second-layer breadth; develop geography and documented relationships as useful. Maintain mobile and accessibility checks.
 
-
-## R00-015 checkpoint
-223 works, 110 specialized subtopics, 48 main branches expanded, 59 unexpanded; 12 subtopics lack direct work links. 41 reviewed visual references; prior 37 acquired, 4 pending acquisition.
-
-## R00-016 checkpoint
-243 works; 68/108 main branches expanded; 151 child topics, 9 without direct records. 44 reviewed visual references, all preserved as credited preview files. Continue the remaining 40 branches, review nine specialized gaps, and preserve exact provenance.
+Historical checkpoints are versioned in research/batches and CHANGELOG.md; this is the single current status. No automated style classifications or external project dependency. Never mix synthetic fixtures with public records.

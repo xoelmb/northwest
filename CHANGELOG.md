@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 / R00-017
+- 30 works and 49 specialized child topics; modern/contemporary architecture, photography, sculpture and women artists.
+- Normalized 22 missing disciplines and marked two unresolved records explicitly unknown. Preserved date uncertainty and contextual distinctions.
+- Nine reviewed public-place photograph references; permanent append pending. Consolidated current roadmap and machine-readable coverage snapshot.
+
 ## 2026-12-06 / R00-016
 - 20 new work records, 41 child topics, new jet-carving branch; six prior gaps anchored.
 - 3 new rights-reviewed file references, acquired and archived; 44 unique verified preview files total. Structural and browser CI passed on a76d35a.
