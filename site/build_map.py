@@ -28,6 +28,9 @@ def validate(m):
         assert n["evidence_status"]!="surveyed" or n["source_ids"], "Surveyed topic requires source"
         assert set(n["source_ids"])<=m["sources"].keys()
         assert set(n["work_ids"])<=works, "Unresolved/nonpublic work"
+        assert n["parent"] in by and (by[n["parent"]].get("track") in {"chronological","transversal"} or "work_ids" in by[n["parent"]]), "Invalid topic parent"
+        if "work_ids" in by[n["parent"]]:
+            assert n.get("next_research_task") and n.get("priority") in {"high","normal","low"}, "Subtopic must have follow-up"
         assert len(set(n["work_ids"]))==len(n["work_ids"])
         for a in n["examples"]:
             assert a["status"]=="lead" and a["label"] and a["id"] not in anchors and a["id"] not in by
@@ -35,7 +38,8 @@ def validate(m):
     for s in m["sources"].values():
         assert s["url"].startswith("https://") and s["name"]
     linked={w for n in topics for w in n["work_ids"]}
-    return {"branches":sum(n["parent"]=="northwest" for n in nodes),"topics":len(topics),"examples":len(anchors),"sources":len(m["sources"]),"with_works":sum(bool(n["work_ids"]) for n in topics),"with_images":sum(bool(set(n["work_ids"])&images) for n in topics),"linked_works":len(linked),"unlinked_works":sorted(works-linked)}
+    subtopics=[n for n in topics if "work_ids" in by[n["parent"]]]
+    return {"first_level_topics":len(topics)-len(subtopics),"subtopics":len(subtopics),"subtopics_with_works":sum(bool(n["work_ids"]) for n in subtopics),"branches":sum(n["parent"]=="northwest" for n in nodes),"topics":len(topics),"examples":len(anchors),"sources":len(m["sources"]),"with_works":sum(bool(n["work_ids"]) for n in topics),"with_images":sum(bool(set(n["work_ids"])&images) for n in topics),"linked_works":len(linked),"unlinked_works":sorted(works-linked)}
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--check",action="store_true");args=p.parse_args()
     m=json.loads((ROOT/"research/atlas_map.json").read_text(encoding="utf-8"))

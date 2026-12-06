@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — R00-013 second layer + visual references
+- 32 child topics beneath 14 first-layer topics; recursive map, deep-link and search/filter support.
+- 8 new documented works, 11 new rights-reviewed Commons references (bytes not retrieved).
+- Direct coverage vs aggregate work counts distinguished; gaps retained.
+
 ## 2026-12-06 — R00-012 horizontal pass
 - 30 new documented works; 34 more topics anchored; 106/106 have at least one work.
 - Added explicit coverage notes for partial anchors and new material-culture filters; no image expansion.

@@ -1,4 +1,4 @@
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:mateo","type":"person","name":"Mestre Mateo","kind":"individual","source_ids":["source:portico","source:catedral-clave-arco-central"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:mateo","type":"person","name":"Mestre Mateo","kind":"individual","source_ids":["source:portico","source:catedral-clave-arco-central","source:catedral-san-mateo-coro","source:catedral-roseton-mateo"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:casas-novoa","type":"person","name":"Fernando de Casas Novoa","kind":"individual","source_ids":["source:obradoiro"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:sargadelos-factory","type":"person","name":"Real Fábrica de Louza de Sargadelos","kind":"workshop","source_ids":["source:plate-892"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ovidio-murguia","type":"person","name":"Ovidio Murguía","kind":"individual","source_ids":["source:brenas","source:abanca-1539","source:commons-abanca-1539","source:abanca-1540","source:commons-abanca-1540","source:abanca-1541","source:commons-abanca-1541","source:abanca-1542","source:commons-abanca-1542","source:commons-commons-murguia-cabeza-monxe"]}
@@ -11,7 +11,7 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ruth-matilda-anderson","type":"person","name":"Ruth Matilda Anderson","source_ids":["source:hispanic-anderson"],"kind":"individual","inclusion_note":"External creator documenting Galicia, not classified as Galician by nationality."}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:pamen-pereira","type":"person","name":"Pamen Pereira","source_ids":["source:cgac-page1"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:suso-fandino","type":"person","name":"Suso Fandiño","source_ids":["source:cgac-page1"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:perez-villaamil","type":"person","name":"Jenaro Pérez Villaamil","source_ids":["source:mba-3201","source:mba-4936","source:commons-commons-villaamil-corpus","source:commons-commons-villaamil-gradas","source:commons-commons-villaamil-toledo-print"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:perez-villaamil","type":"person","name":"Jenaro Pérez Villaamil","source_ids":["source:mba-3201","source:mba-4936","source:commons-commons-villaamil-corpus","source:commons-commons-villaamil-gradas","source:commons-commons-villaamil-toledo-print","source:mba-5185"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:jenaro-carrero","type":"person","name":"Jenaro Carrero Fernández","source_ids":["source:mp-010514"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:adolfo-vazquez-vidal","type":"person","name":"Adolfo Vázquez Vidal","source_ids":["source:mp-005326"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:serafin-avendano","type":"person","name":"Serafín Avendaño Martínez","source_ids":["source:mp-000849","source:afundacion-873","source:afundacion-874","source:commons-commons-avendano-campesina","source:commons-prado-p005665"],"kind":"individual"}
@@ -31,7 +31,7 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:dolores-diaz-balino","type":"person","name":"Dolores Díaz Baliño","source_ids":["source:mba-3197"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:elena-olmos","type":"person","name":"Elena Olmos Mesa","source_ids":["source:mba-3424"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:sotomayor","type":"person","name":"Fernando Álvarez de Sotomayor","source_ids":["source:mba-6427","source:mba-3526","source:mba-6432","source:mba-6430","source:mba-3527","source:mba-6438","source:mba-6439"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:dionisio-fierros","type":"person","name":"Dionisio Fierros","source_ids":["source:mba-2946","source:mba-2947"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:dionisio-fierros","type":"person","name":"Dionisio Fierros","source_ids":["source:mba-2946","source:mba-2947","source:commons-fierros-romeria-1860"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:seijo-rubio","type":"person","name":"José Seijo Rubio","source_ids":["source:mba-167"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:german-taibo","type":"person","name":"Germán Taibo González","source_ids":["source:mba-639","source:commons-commons-taibo-autorretrato"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:manuel-abelenda","type":"person","name":"Manuel Abelenda","source_ids":["source:mba-4944"],"kind":"individual"}
@@ -52,7 +52,7 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:manolo-mampaso","type":"person","name":"Manuel Mampaso","source_ids":["source:mba-4962"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:fernandez-albalat","type":"person","name":"Andrés Fernández-Albalat Lois","source_ids":["source:docomomo-coca-cola","source:docomomo-sargadelos"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:antonio-tenreiro-brochon","type":"person","name":"Antonio Tenreiro Brochón","source_ids":["source:docomomo-coca-cola"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:isaac-diaz-pardo","type":"person","name":"Isaac Díaz Pardo","source_ids":["source:docomomo-sargadelos"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:isaac-diaz-pardo","type":"person","name":"Isaac Díaz Pardo","source_ids":["source:docomomo-sargadelos","source:mba-diaz-pardo-o-burro-1980"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-leiro","type":"person","name":"Francisco Leiro","source_ids":["source:mba-5181"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:salvador-cidras","type":"person","name":"Salvador Cidrás","source_ids":["source:cgac-formabesta-sen-titulo-2019"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:juan-cidras","type":"person","name":"Juan Cidrás","source_ids":["source:cgac-formabesta-sen-titulo-2019"],"kind":"individual"}
@@ -79,3 +79,5 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:neg","type":"person","name":"NEG (Nova Escultura Galega)","kind":"collective","source_ids":["source:cgac-salto-cuantico"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:violeta","type":"person","name":"Violeta","kind":"individual","source_ids":["source:cgac-salto-cuantico"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:iría-prol","type":"person","name":"Iria Prol","kind":"individual","source_ids":["source:vigo-mural-pardillo-5-2026"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:carlos-maside","type":"person","name":"Carlos Maside","kind":"individual","source_ids":["source:mba-4940"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:luis-caruncho","type":"person","name":"Luis Caruncho","kind":"individual","source_ids":["source:mba-4961","source:mba-4907"]}
