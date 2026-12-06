@@ -2,7 +2,7 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:casas-novoa","type":"person","name":"Fernando de Casas Novoa","kind":"individual","source_ids":["source:obradoiro"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:sargadelos-factory","type":"person","name":"Real Fábrica de Louza de Sargadelos","kind":"workshop","source_ids":["source:plate-892"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ovidio-murguia","type":"person","name":"Ovidio Murguía","kind":"individual","source_ids":["source:brenas"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:castelao","type":"person","name":"Alfonso Daniel Rodríguez Castelao","kind":"individual","source_ids":["source:danza"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:castelao","type":"person","name":"Alfonso Daniel Rodríguez Castelao","kind":"individual","source_ids":["source:danza","source:mp-017116","source:mp-017883"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:maria-antonia-dans","type":"person","name":"María Antonia Dans","kind":"individual","source_ids":["source:revendedoras"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:menchu-lamas","type":"person","name":"Menchu Lamas","kind":"individual","source_ids":["source:siameses"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:luisa-silva-seijas","type":"person","name":"Luísa da Silva Seijas","source_ids":["source:cesteria-cebreiro"],"kind":"individual","occupation":"basketmaker"}
@@ -11,3 +11,17 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:ruth-matilda-anderson","type":"person","name":"Ruth Matilda Anderson","source_ids":["source:hispanic-anderson"],"kind":"individual","inclusion_note":"External creator documenting Galicia, not classified as Galician by nationality."}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:pamen-pereira","type":"person","name":"Pamen Pereira","source_ids":["source:cgac-page1"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:suso-fandino","type":"person","name":"Suso Fandiño","source_ids":["source:cgac-page1"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:perez-villaamil","type":"person","name":"Jenaro Pérez Villaamil","source_ids":["source:mba-3201","source:mba-4936"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:jenaro-carrero","type":"person","name":"Jenaro Carrero Fernández","source_ids":["source:mp-010514"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:adolfo-vazquez-vidal","type":"person","name":"Adolfo Vázquez Vidal","source_ids":["source:mp-005326"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:serafin-avendano","type":"person","name":"Serafín Avendaño Martínez","source_ids":["source:mp-000849"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-llorens","type":"person","name":"Francisco Lloréns","source_ids":["source:mba-5819","source:mba-4903","source:mba-855"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:xesus-corredoyra","type":"person","name":"Xesús Corredoyra","source_ids":["source:mba-5292"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:carlos-sobrino","type":"person","name":"Carlos Sobrino Buhigas","source_ids":["source:mp-000398","source:mp-005259","source:mp-000559","source:mp-005244","source:mp-008094"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:manuel-colmeiro","type":"person","name":"Manuel Colmeiro","source_ids":["source:mba-4941","source:mba-5217"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:eugenio-granell","type":"person","name":"Eugenio F. Granell","source_ids":["source:mba-4939"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:laxeiro","type":"person","name":"Laxeiro (José Otero Abeledo)","source_ids":["source:mba-5336","source:mba-5225","source:mba-5222","source:mba-5223","source:mba-5224","source:mba-5226","source:mba-6512"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:luis-seoane","type":"person","name":"Luís Seoane","source_ids":["source:mba-4793","source:mba-4794","source:mba-4800","source:mba-4816","source:mba-4809","source:mba-4821","source:mba-4824","source:mba-4828","source:mba-4829","source:mba-4830"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:urbano-lugris","type":"person","name":"Urbano Lugrís","source_ids":["source:abanca-419"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:victoria-de-la-fuente","type":"person","name":"María Victoria de la Fuente Alonso","source_ids":["source:mp-016602"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:albina-ferreiros","type":"person","name":"Albina Ferreirós Espinosa","source_ids":["source:mp-013516"],"kind":"individual"}

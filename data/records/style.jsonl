@@ -1,7 +1,7 @@
-{"evidence_status":"sourced","editorial_status":"draft","id":"style:romanticism","type":"style","name":"Romanticismo","kind":"style","source_ids":["source:plate-892"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:romanticism","type":"style","name":"Romanticismo","kind":"style","source_ids":["source:plate-892","source:mba-3201","source:mba-4936"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:realism","type":"style","name":"Realismo","kind":"style","source_ids":["source:brenas"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:generacion-doliente","type":"style","name":"Generación Doliente","kind":"generation","source_ids":["source:brenas"]}
-{"evidence_status":"sourced","editorial_status":"draft","id":"style:historical-avant-garde","type":"style","name":"Vangarda histórica galega","kind":"movement","source_ids":["source:danza"]}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:historical-avant-garde","type":"style","name":"Vangarda histórica galega","kind":"movement","source_ids":["source:danza","source:mba-4941","source:mba-5336","source:mba-4793","source:mba-4794","source:mba-4800","source:mba-4816","source:mba-4809","source:mba-5217","source:mba-4821","source:mba-4824","source:mba-4828","source:mba-4829","source:mba-4830","source:mba-5225","source:mba-5222","source:mba-5223","source:mba-5224","source:mba-5226"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:novas-figuracions","type":"style","name":"Novas figuracións","kind":"style grouping","source_ids":["source:revendedoras"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:atlantica","type":"style","name":"Atlántica","kind":"collective/movement","source_ids":["source:siameses"]}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:gothic","type":"style","name":"Gótico","source_ids":["source:betanzos-san-francisco"],"kind":"style"}
@@ -11,3 +11,8 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:cesteria","type":"style","name":"Cestería","source_ids":["source:cesteria-cebreiro"],"kind":"craft technique"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:gundivos","type":"style","name":"Olería de Gundivós","source_ids":["source:gundivos"],"kind":"craft tradition","description":"Low-wheel pottery, traditional firing and pitch lining for wine vessels.","location_label":"Sober, Lugo"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"style:encaixe-camarinas","type":"style","name":"Encaixe de Camariñas","source_ids":["source:encaixe"],"kind":"craft tradition","description":"Bobbin lace tradition with historic mantles, veils and tools.","location_label":"Camariñas, A Coruña"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:generation-triunfante","type":"style","name":"Generación Triunfante","source_ids":["source:mba-5819","source:mba-855"],"kind":"generation"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:symbolism","type":"style","name":"Simbolismo","source_ids":["source:mba-5292"],"kind":"style"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:regionalism","type":"style","name":"Regionalismo","source_ids":["source:mba-855"],"kind":"style"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:surrealism","type":"style","name":"Surrealismo","source_ids":["source:mba-4939"],"kind":"style"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"style:expressionism","type":"style","name":"Expresionismo","source_ids":["source:mba-5225","source:mba-5222","source:mba-5224"],"kind":"style"}
