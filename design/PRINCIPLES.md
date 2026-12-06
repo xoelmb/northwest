@@ -4,7 +4,7 @@ The atlas is for curious humans, not an interface for our database. Start with t
 
 Primary experience: continuous visual chronomural with zoom/pan, layered time bands and simultaneous disciplines; clear time anchors; click an artwork for context, attribution, sources and related works. No mandatory clicks to access narrative. Provide a linear reading mode and direct URLs.
 
-Other views: style space (image neighbors, not proof of influence), geography (historical context and uncertain places), networks (documented relationships), searchable archive. Selection and filters shared; back/forward predictable. Never hide context behind hover only. Show unknowns, uncertainty, date intervals and source provenance unobtrusively but clearly.
+Other views: recursive historical and thematic research map, geography (historical context and uncertain places), documented relationships, source-led visual comparisons and searchable archive. Selection and filters shared; back/forward predictable. Never hide context behind hover only. Show unknowns, uncertainty, date intervals and source provenance unobtrusively but clearly.
 
 Galician-first public copy, planned Spanish/English; language-switch preserves state. Use correct names and diacritics. Calm, editorial, image-led design with whitespace, strong hierarchy, readable typography, restrained colors, no gratuitous 3D or animation, respect reduced motion. Avoid ornamental AI-generated reconstructions masquerading as evidence. Color never the sole encoding.
 

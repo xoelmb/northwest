@@ -1,3 +1,3 @@
-# Computational exploration
+# Visual archive operations
 
-After verified visual corpus exists, compare image embeddings (e.g. DINO and CLIP/SigLIP), classical texture/color/shape descriptors and textual embeddings separately before fusion. Use actual works as units; group multiple photos by work, control for medium, image source, crop, background, restoration and period imbalance. Preserve model/version, preprocessing, seed, UMAP parameters and input manifest. Assess nearest-neighbor stability and clustering across embeddings and seeds, and use matched comparisons by medium. UMAP is exploratory, axes and global distances not historical evidence. Show real examples and uncertainty. Store reproducible scripts, not invented coordinates. No analysis performed yet.
+This directory retains acquisition manifests, verified receipts and historical provenance. Its active role is visual documentation, attribution, preservation and inspection for the atlas. Separate analytical research is outside NORTHWEST's active scope (D006). See [visual acquisition](VISUAL_ACQUISITION.md) and [receipts](visual_receipts/).

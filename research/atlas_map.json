@@ -990,6 +990,204 @@
       "url": "https://commons.wikimedia.org/wiki/File:Una_romer%C3%ADa_en_las_cercan%C3%ADas_de_Santiago_1860_Dionisio_Fierros.jpg",
       "accessed_on": "2026-12-06",
       "note": "Wikimedia Commons · File description, photographer or reproduction credit, subject and explicit file reuse marking reviewed. Binary not downloaded."
+    },
+    "r014-cat-gold": {
+      "name": "Orfebrería y Artes Decorativas",
+      "url": "https://www.museocatedraldesantiago.gal/es/orfebreria-y-artes-decorativas/",
+      "accessed_on": "2026-12-06",
+      "note": "Catálogo institucional: doazóns, culto e encargos da escola compostelá."
+    },
+    "r014-mallo-bio": {
+      "name": "Maruja Mallo — biografía ABANCA",
+      "url": "https://coleccion.abanca.com/artist/maruja-mallo/",
+      "accessed_on": "2026-12-06",
+      "note": "Traxectoria, contacto co surrealismo, exilio e experiencia americana."
+    },
+    "r014-lugris-bio": {
+      "name": "Urbano Lugrís — biografía ABANCA",
+      "url": "https://coleccion.abanca.com/artist/urbano-lugris/",
+      "accessed_on": "2026-12-06",
+      "note": "Traxectoria e repertorio de paisaxes, lendas e escenas mariñas."
+    },
+    "r014-torres-bio": {
+      "name": "Manuel Torres — Museo de Belas Artes",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/autores/torres-manuel",
+      "accessed_on": "2026-12-06",
+      "note": "Renovadores, viñeta, acuarela e traxectoria posterior á guerra."
+    },
+    "r014-asorey-bio": {
+      "name": "Francisco Asorey — Museo de Belas Artes",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/autores/asorey-francisco",
+      "accessed_on": "2026-12-06",
+      "note": "Talla, policromía e materia; iconografía popular e relixiosa."
+    },
+    "r014-patino-bio": {
+      "name": "Antón Patiño — ABANCA",
+      "url": "https://coleccion.abanca.com/artist/anton-patino/",
+      "accessed_on": "2026-12-06",
+      "note": "Participación en Rompente e Atlántica, etapas e repertorios."
+    },
+    "r014-lamas-bio": {
+      "name": "Menchu Lamas — ABANCA",
+      "url": "https://coleccion.abanca.com/artist/menchu-lamas/",
+      "accessed_on": "2026-12-06",
+      "note": "Participación no Colectivo da Imaxe e Atlántica; traxectoria posterior."
+    },
+    "r014-castelao-catalogue": {
+      "name": "Castelao — selección do catálogo ABANCA",
+      "url": "https://coleccion.abanca.com/collection/?coll_artist=alfonso-daniel-manuel-rodriguez-castelao&coll_location=&coll_type=&post_type=collection&search_collection=search-collection",
+      "accessed_on": "2026-12-06",
+      "note": "Listado de debuxos de 1922–1924, con fichas de obra."
+    },
+    "record:mp-001242-001277": {
+      "name": "Tesouro de Caldas de Reis",
+      "url": "https://museo.depo.gal/coleccion/explora-a-coleccion/-/patrimonio/47832",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Pontevedra · Inventory range 001242–001277, Early Bronze Age, gold, casting and incision. Catalogue groups the finds as one ensemble."
+    },
+    "record:maou-cameixa-urn": {
+      "name": "Urna de Cameixa",
+      "url": "https://musarqourense.xunta.gal/gl/difusion/peza-do-mes?ano=2024",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · December 2024 entry identifies hand-made urn with cords and bosses, radiocarbon use date 2335–2039 BCE, cremation context; Early Bronze Age."
+    },
+    "record:maou-san-cibrao-brazalete": {
+      "name": "Brazalete de San Cibrao de Las",
+      "url": "https://museos.xunta.gal/es/actividade/peza-do-mes-brazalete-castro-san-cibrao",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · Museum study: first century BCE, lost-wax cast bronze decorated bracelet; possible child ornament or amulet, not confirmed function."
+    },
+    "record:maou-letras-capitulares": {
+      "name": "Composición de letras capitulares",
+      "url": "https://musarqourense.xunta.gal/gl/difusion/peza-do-mes?ano=2026",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense · January 2026 entry: cut-out initials from monastic books of the sixteenth and seventeenth centuries; ink and colour, calligraphic models."
+    },
+    "record:catedral-bouzas-flagelacion": {
+      "name": "Flagelación de Cristo",
+      "url": "https://www.museocatedraldesantiago.gal/es/2025/03/12/flagelacion-de-cristo/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago · Catalogue attributes the oil painting to Juan A. García de Bouzas, no date entered, 113 × 81 cm."
+    },
+    "record:mba-3986": {
+      "name": "Plato (escena campestre, inv. 3986)",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/plato-0",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 3986, Sargadelos third period 1845–1862, moulded and transfer-printed ceramic, pastoral scene."
+    },
+    "record:mba-1054": {
+      "name": "Salero",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/salero",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 1054, Sargadelos third period 1845–1862, cast-moulded and transfer-printed ceramic, cobalt-blue orientalizing motifs."
+    },
+    "record:mba-4180": {
+      "name": "Platillo",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/platillo",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 4180, Sargadelos fourth period 1870–1875, transfer-printed earthenware, violet landscape and birds."
+    },
+    "record:mba-4025": {
+      "name": "Plato (clavel, inv. 4025)",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/plato-5",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 4025, fourth period 1870–1875, hand-painted floral earthenware."
+    },
+    "record:abanca-810": {
+      "name": "Os titulados",
+      "url": "https://coleccion.abanca.com/collection/os-titulados/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 810, Castelao, 1922–1924, ink on paper, caricature of cultural ignorance and social status."
+    },
+    "record:abanca-867": {
+      "name": "Os emigrados",
+      "url": "https://coleccion.abanca.com/collection/os-emigrados/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 867, Castelao, 1922–1924, ink on paper, emigrant figures reading news."
+    },
+    "record:abanca-760": {
+      "name": "Conto",
+      "url": "https://coleccion.abanca.com/collection/conto/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 760, Castelao, 1922–1924, ink on paper, sequential vignette composition; published in Galicia newspaper."
+    },
+    "record:abanca-767": {
+      "name": "«Lo que pasa es que aquí todos queremos ser caciques ¿sabe?»",
+      "url": "https://coleccion.abanca.com/collection/lo-que-pasa-es-que-aqui-todos-queremos-ser-caciques-sabe/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 767, Castelao, 1922–1924, ink on paper, criticism of caciquismo."
+    },
+    "record:abanca-398": {
+      "name": "Mar de los sargazos",
+      "url": "https://coleccion.abanca.com/collection/mar-de-los-sargazos/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 398, Urbano Lugrís, 1946, oil on panel, maritime imagery and legend."
+    },
+    "record:abanca-397": {
+      "name": "Retablo marino",
+      "url": "https://coleccion.abanca.com/collection/retablo-marino/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 397, Urbano Lugrís, 1946, oil on panel, polyptych of six complementary maritime scenes."
+    },
+    "record:abanca-1604": {
+      "name": "Estrellas de mar",
+      "url": "https://coleccion.abanca.com/collection/estrellas-de-mar/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 1604, Maruja Mallo, 1952, oil on canvas, geometric composition recalling Buenos Aires mural work."
+    },
+    "record:mba-5369": {
+      "name": "Sin Título",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/sin-titulo-115",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 5369, Manuel Torres, ca.1960, watercolour on paper, popular figures; historical Galician avant-garde in catalogue."
+    },
+    "record:mba-4946": {
+      "name": "Filliña",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/fillina",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 4946, Francisco Asorey, catalogue date 1949 with history noting 1948 exhibition; wood, carving and polychromy, regionalism."
+    },
+    "record:mba-3193": {
+      "name": "Cristo de Moiá. Boceto para escultura",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/cristo-de-moia-boceto-para-escultura",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña · Inventory 3193, Francisco Asorey, ca.1952, ink on paper drawing for sculpture installed in Moià."
+    },
+    "record:abanca-1182": {
+      "name": "Sin título",
+      "url": "https://coleccion.abanca.com/collection/sin-titulo-4/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 1182, Antón Patiño, 1983, mixed-media painting, nine-part polyptych and recurring signs; Atlántica context."
+    },
+    "record:abanca-289": {
+      "name": "Arbre das dúas cabezas",
+      "url": "https://coleccion.abanca.com/collection/arbre-das-duas-cabezas/",
+      "accessed_on": "2026-12-06",
+      "note": "Colección de Arte ABANCA · Registration 289, Menchu Lamas, 1986, silkscreen on paper. Distinct from the 1985 painting of the same motif."
+    },
+    "record:commons-r014-mp-001242-001277": {
+      "name": "Pontevedra, Museo 14-16, Tesouro de Caldas.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pontevedra%2C_Museo_14-16%2C_Tesouro_de_Caldas.jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · File-page subject, creator and individual CC licence verified; byte acquisition pending."
+    },
+    "record:commons-r014-castro-san-cibrao-las": {
+      "name": "2011-06-19. Castro de San Cibran de Las - Galicia (Spain) 2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2011-06-19._Castro_de_San_Cibran_de_Las_-_Galicia_(Spain)_2.jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · File-page subject, creator and individual CC licence verified; byte acquisition pending."
+    },
+    "record:commons-r014-ferrol-casa-pereira-i": {
+      "name": "Casa Pereira I-2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_Pereira_I-2025.jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · File-page subject, creator and individual CC licence verified; byte acquisition pending."
+    },
+    "record:commons-r014-palloza-sesto": {
+      "name": "Palloza museo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Palloza_museo.jpg",
+      "accessed_on": "2026-12-06",
+      "note": "Wikimedia Commons · File-page subject, creator and individual CC licence verified; byte acquisition pending."
     }
   },
   "nodes": [
@@ -1168,7 +1366,8 @@
       "order": 3,
       "source_ids": [
         "ourense",
-        "record:mp-002635"
+        "record:mp-002635",
+        "record:mp-001242-001277"
       ],
       "examples": [
         {
@@ -1185,7 +1384,8 @@
         }
       ],
       "work_ids": [
-        "work:mp-002635"
+        "work:mp-002635",
+        "work:mp-001242-001277"
       ],
       "cross_links": [
         "gold"
@@ -1193,7 +1393,7 @@
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "coverage_notes": [
-        "O primeiro referente é un útil de bronce; faltan xoiería e obxectos de prestixio de función documentada."
+        "A cobertura inclúe agora un conxunto de ouro do Bronce Antigo e un útil de bronce; faltan datacións máis finas, contextos de prestixio e comparacións regionais."
       ]
     },
     {
@@ -1296,7 +1496,8 @@
       "source_ids": [
         "castrexa",
         "record:torques-lugo",
-        "record:torques-date"
+        "record:torques-date",
+        "record:maou-san-cibrao-brazalete"
       ],
       "examples": [
         {
@@ -1307,7 +1508,8 @@
         }
       ],
       "work_ids": [
-        "work:torques-burela"
+        "work:torques-burela",
+        "work:maou-san-cibrao-brazalete"
       ],
       "cross_links": [
         "gold"
@@ -1326,7 +1528,8 @@
       "source_ids": [
         "castrexa",
         "santome",
-        "record:maou-CE005208-117"
+        "record:maou-CE005208-117",
+        "record:maou-san-cibrao-brazalete"
       ],
       "examples": [
         {
@@ -1343,7 +1546,8 @@
         }
       ],
       "work_ids": [
-        "work:maou-CE005208-117"
+        "work:maou-CE005208-117",
+        "work:maou-san-cibrao-brazalete"
       ],
       "cross_links": [
         "clay"
@@ -2367,7 +2571,8 @@
       "source_ids": [
         "baroque-paint",
         "cathedral-paint",
-        "record:catedral-bouzas-santiago"
+        "record:catedral-bouzas-santiago",
+        "record:catedral-bouzas-flagelacion"
       ],
       "examples": [
         {
@@ -2390,7 +2595,8 @@
         }
       ],
       "work_ids": [
-        "work:catedral-bouzas-santiago"
+        "work:catedral-bouzas-santiago",
+        "work:catedral-bouzas-flagelacion"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -2533,7 +2739,11 @@
       "source_ids": [
         "sargadelos",
         "record:plate-892",
-        "record:plate-4024"
+        "record:plate-4024",
+        "record:mba-3986",
+        "record:mba-1054",
+        "record:mba-4180",
+        "record:mba-4025"
       ],
       "examples": [
         {
@@ -2561,7 +2771,11 @@
       ],
       "work_ids": [
         "work:mba-892",
-        "work:mba-4024"
+        "work:mba-4024",
+        "work:mba-3986",
+        "work:mba-1054",
+        "work:mba-4180",
+        "work:mba-4025"
       ],
       "cross_links": [
         "clay",
@@ -3131,7 +3345,11 @@
       "source_ids": [
         "mba-gal",
         "mba20",
-        "maside"
+        "maside",
+        "record:abanca-810",
+        "record:abanca-867",
+        "record:abanca-760",
+        "record:abanca-767"
       ],
       "examples": [
         {
@@ -3171,7 +3389,11 @@
         "work:mp-017883",
         "work:mba-3197",
         "work:commons-camilo-compana-1919",
-        "work:commons-camilo-ano-santo-1926"
+        "work:commons-camilo-ano-santo-1926",
+        "work:abanca-810",
+        "work:abanca-867",
+        "work:abanca-760",
+        "work:abanca-767"
       ],
       "cross_links": [
         "book"
@@ -3425,7 +3647,8 @@
         "seoane",
         "novoa",
         "maside",
-        "record:mallo-mba-bio"
+        "record:mallo-mba-bio",
+        "record:abanca-1604"
       ],
       "examples": [
         {
@@ -3462,7 +3685,8 @@
       "work_ids": [
         "work:mba-4793",
         "work:mba-4794",
-        "work:mba-4800"
+        "work:mba-4800",
+        "work:abanca-1604"
       ],
       "cross_links": [
         "diaspora",
@@ -3482,7 +3706,10 @@
       "source_ids": [
         "mba20",
         "mba-themes",
-        "record:mallo-mrs"
+        "record:mallo-mrs",
+        "record:abanca-398",
+        "record:abanca-397",
+        "record:abanca-1604"
       ],
       "examples": [
         {
@@ -3508,7 +3735,10 @@
         "work:mallo-naturaleza-viva-iii",
         "work:mallo-autorretrato-algas",
         "work:mba-4939",
-        "work:abanca-419"
+        "work:abanca-419",
+        "work:abanca-398",
+        "work:abanca-397",
+        "work:abanca-1604"
       ],
       "cross_links": [
         "ornament"
@@ -3526,7 +3756,9 @@
       "order": 3,
       "source_ids": [
         "mba-themes",
-        "mba20"
+        "mba20",
+        "record:mba-4946",
+        "record:mba-3193"
       ],
       "examples": [
         {
@@ -3556,7 +3788,9 @@
         "work:mba-6430",
         "work:mba-167",
         "work:mp-012603",
-        "work:mp-005286"
+        "work:mp-005286",
+        "work:mba-4946",
+        "work:mba-3193"
       ],
       "cross_links": [
         "renovadores"
@@ -3766,7 +4000,8 @@
       "order": 3,
       "source_ids": [
         "mba20",
-        "seoane"
+        "seoane",
+        "record:mba-5369"
       ],
       "examples": [
         {
@@ -3801,7 +4036,8 @@
         "work:mba-5222",
         "work:mba-5223",
         "work:mba-5224",
-        "work:mba-5226"
+        "work:mba-5226",
+        "work:mba-5369"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -4017,7 +4253,8 @@
       "source_ids": [
         "atlantica",
         "afundacion",
-        "record:mba-5181"
+        "record:mba-5181",
+        "record:abanca-1182"
       ],
       "examples": [
         {
@@ -4047,7 +4284,8 @@
       ],
       "work_ids": [
         "work:abanca-1183",
-        "work:mba-5181"
+        "work:mba-5181",
+        "work:abanca-1182"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -4065,7 +4303,8 @@
         "mba-themes",
         "cgac-artists",
         "afundacion",
-        "record:mba-4907"
+        "record:mba-4907",
+        "record:abanca-289"
       ],
       "examples": [
         {
@@ -4105,7 +4344,8 @@
         "work:mba-6480",
         "work:mba-6483",
         "work:mba-6477",
-        "work:mba-4907"
+        "work:mba-4907",
+        "work:abanca-289"
       ],
       "cross_links": [
         "women-art"
@@ -4723,7 +4963,12 @@
         "record:gundivos",
         "record:mba-5175",
         "record:pobo-amboa-gundivos",
-        "record:maou-CE005208-117"
+        "record:maou-CE005208-117",
+        "record:maou-cameixa-urn",
+        "record:mba-3986",
+        "record:mba-1054",
+        "record:mba-4180",
+        "record:mba-4025"
       ],
       "examples": [
         {
@@ -4748,7 +4993,12 @@
       "work_ids": [
         "work:mba-5175",
         "work:pobo-amboa-gundivos",
-        "work:maou-CE005208-117"
+        "work:maou-CE005208-117",
+        "work:maou-cameixa-urn",
+        "work:mba-3986",
+        "work:mba-1054",
+        "work:mba-4180",
+        "work:mba-4025"
       ],
       "cross_links": [
         "castro-pottery",
@@ -4886,7 +5136,9 @@
         "cathedral-gold",
         "record:catedral-cruz-ordono",
         "record:catedral-relicario-alfeo",
-        "record:catedral-relicario-paulina"
+        "record:catedral-relicario-paulina",
+        "record:mp-001242-001277",
+        "record:maou-san-cibrao-brazalete"
       ],
       "examples": [
         {
@@ -4912,7 +5164,9 @@
         "work:torques-burela",
         "work:catedral-cruz-ordono",
         "work:catedral-relicario-alfeo",
-        "work:catedral-relicario-paulina"
+        "work:catedral-relicario-paulina",
+        "work:mp-001242-001277",
+        "work:maou-san-cibrao-brazalete"
       ],
       "cross_links": [
         "castro-gold",
@@ -4943,7 +5197,8 @@
         "seoane",
         "laboratory",
         "novoa",
-        "record:ribadeo-indiano"
+        "record:ribadeo-indiano",
+        "record:abanca-867"
       ],
       "examples": [
         {
@@ -4972,7 +5227,8 @@
         }
       ],
       "work_ids": [
-        "work:casa-colorada"
+        "work:casa-colorada",
+        "work:abanca-867"
       ],
       "cross_links": [
         "indiano",
@@ -5075,7 +5331,9 @@
       "source_ids": [
         "women",
         "pobo-weave",
-        "mba20"
+        "mba20",
+        "record:abanca-1604",
+        "record:abanca-289"
       ],
       "examples": [
         {
@@ -5134,7 +5392,9 @@
         "work:mba-3197",
         "work:mba-3424",
         "work:mp-012603",
-        "work:mp-005286"
+        "work:mp-005286",
+        "work:abanca-1604",
+        "work:abanca-289"
       ],
       "cross_links": [
         "women-early",
@@ -5277,7 +5537,8 @@
         "laboratory",
         "record:mapourense-trisquel",
         "record:catedral-roseton-mateo",
-        "record:mba-4907"
+        "record:mba-4907",
+        "record:abanca-1182"
       ],
       "examples": [
         {
@@ -5302,7 +5563,8 @@
       "work_ids": [
         "work:mapourense-trisquel",
         "work:catedral-roseton-mateo",
-        "work:mba-4907"
+        "work:mba-4907",
+        "work:abanca-1182"
       ],
       "cross_links": [
         "rockart",
@@ -5417,7 +5679,14 @@
         "diaz",
         "pobo",
         "record:catedral-tombo-a",
-        "record:mba-diaz-pardo-o-burro-1980"
+        "record:mba-diaz-pardo-o-burro-1980",
+        "record:maou-letras-capitulares",
+        "record:abanca-810",
+        "record:abanca-867",
+        "record:abanca-760",
+        "record:abanca-767",
+        "record:mba-3193",
+        "record:abanca-289"
       ],
       "examples": [
         {
@@ -5450,7 +5719,14 @@
         "work:commons-camilo-ano-santo-1926",
         "work:mba-3197",
         "work:catedral-tombo-a",
-        "work:mba-diaz-pardo-o-burro-1980"
+        "work:mba-diaz-pardo-o-burro-1980",
+        "work:maou-letras-capitulares",
+        "work:abanca-810",
+        "work:abanca-867",
+        "work:abanca-760",
+        "work:abanca-767",
+        "work:mba-3193",
+        "work:abanca-289"
       ],
       "cross_links": [
         "romanesque-books",
@@ -5572,7 +5848,8 @@
         "pobo",
         "record:mpg-cfx-foto29-27",
         "record:traje-peliqueiro-laza",
-        "record:commons-fierros-romeria-1860"
+        "record:commons-fierros-romeria-1860",
+        "record:mba-4946"
       ],
       "examples": [
         {
@@ -5591,7 +5868,8 @@
       "work_ids": [
         "work:mpg-cfx-foto29-27",
         "work:traje-peliqueiro-laza",
-        "work:commons-fierros-romeria-1860"
+        "work:commons-fierros-romeria-1860",
+        "work:mba-4946"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -6146,7 +6424,11 @@
       "scope": "Gráfica e pintura de Castelao; separar medios e funcións editoriais.",
       "order": 1,
       "source_ids": [
-        "mba-gal"
+        "mba-gal",
+        "record:abanca-810",
+        "record:abanca-867",
+        "record:abanca-760",
+        "record:abanca-767"
       ],
       "examples": [
         {
@@ -6158,7 +6440,11 @@
       ],
       "work_ids": [
         "work:mp-017116",
-        "work:mp-017883"
+        "work:mp-017883",
+        "work:abanca-810",
+        "work:abanca-867",
+        "work:abanca-760",
+        "work:abanca-767"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -6166,7 +6452,7 @@
       "priority": "normal",
       "next_research_task": "Corroborar as fichas, ampliar os referentes e revisar imaxes.",
       "coverage_notes": [
-        "Os dous referentes son pinturas; faltan exemplares de gráfica editorial e caricatura."
+        "Xa hai catro debuxos individuais de Castelao en tinta; as pinturas anteriores mantéñense como contexto. Faltan outras autorías e exemplares editoriais específicos."
       ]
     },
     {
@@ -6571,6 +6857,1146 @@
       "editorial_status": "draft",
       "priority": "normal",
       "next_research_task": "Corroborar as fichas, ampliar os referentes e revisar imaxes."
+    },
+    {
+      "id": "bronze-ceramics",
+      "parent": "bronze",
+      "kind": "medium",
+      "label": "Cerámica e prácticas funerarias da Idade do Bronce",
+      "time": "III–II milenios a.C. (orientativo)",
+      "scope": "Recipientes, técnicas e decoración, con atención ao contexto de depósito e á cronoloxía.",
+      "order": 4,
+      "source_ids": [
+        "record:maou-cameixa-urn"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-cameixa-urn"
+      ],
+      "cross_links": [
+        "clay"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "megalith-architecture",
+      "parent": "megalith",
+      "kind": "medium",
+      "label": "Arquitectura funeraria megalítica",
+      "time": "Neolítico",
+      "scope": "Túmulos, cámaras e ortóstatos; distinguir fases construtivas.",
+      "order": 1,
+      "source_ids": [
+        "record:dombate"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:dombate"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "megalith-graphic",
+      "parent": "megalith",
+      "kind": "medium",
+      "label": "Pintura e gravado megalíticos",
+      "time": "Neolítico",
+      "scope": "Ornamentación nos soportes funerarios, pigmentos e conservación.",
+      "order": 2,
+      "source_ids": [
+        "record:dombate"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:dombate"
+      ],
+      "cross_links": [
+        "mural-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "A ficha describe o conxunto; faltan rexistros separados dos paneis."
+      ]
+    },
+    {
+      "id": "bronze-utilitarian",
+      "parent": "bronze-metal",
+      "kind": "medium",
+      "label": "Fundición e útiles de bronce",
+      "time": "Idade do Bronce",
+      "scope": "Forma, técnica e función dos útiles; non inferir valor cerimonial.",
+      "order": 1,
+      "source_ids": [
+        "record:mp-002635"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mp-002635"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "bronze-gold",
+      "parent": "bronze-metal",
+      "kind": "medium",
+      "label": "Ourivaría e depósitos de ouro",
+      "time": "Bronce Antigo",
+      "scope": "Obxectos de ouro e conxuntos de achado, estudar función e circulación.",
+      "order": 2,
+      "source_ids": [
+        "record:mp-001242-001277"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mp-001242-001277"
+      ],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "O tesouro é un conxunto, non unha única xoia nin unha proba automática de uso ritual."
+      ]
+    },
+    {
+      "id": "bronze-funerary-pottery",
+      "parent": "bronze-ceramics",
+      "kind": "medium",
+      "label": "Cerámica de contexto funerario",
+      "time": "Bronce Inicial",
+      "scope": "Recipientes asociados a depósitos de cremación; estudar decoración e cronoloxía.",
+      "order": 1,
+      "source_ids": [
+        "record:maou-cameixa-urn"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-cameixa-urn"
+      ],
+      "cross_links": [
+        "clay"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "bronze-domestic-pottery",
+      "parent": "bronze-ceramics",
+      "kind": "medium",
+      "label": "Cerámica doméstica e formas de uso",
+      "time": "Idade do Bronce",
+      "scope": "Distinguir contextos domésticos dos funerarios e revisar tipoloxías.",
+      "order": 2,
+      "source_ids": [
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "bronze-domestic-pottery-example-1",
+          "kind": "theme",
+          "label": "Recipientes de almacenamento e cociña",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
+      "coverage_notes": [
+        "Faltan pezas concretas verificadas."
+      ]
+    },
+    {
+      "id": "castro-defence",
+      "parent": "castro-build",
+      "kind": "theme",
+      "label": "Recintos, murallas e portas",
+      "time": "Idade do Ferro",
+      "scope": "Organización dos límites e accesos dos poboados.",
+      "order": 1,
+      "source_ids": [
+        "record:castro-san-cibrao-las"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:castro-san-cibrao-las"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "castro-domestic",
+      "parent": "castro-build",
+      "kind": "theme",
+      "label": "Trama do poboado e unidades domésticas",
+      "time": "Idade do Ferro",
+      "scope": "Rúas, vivendas e agrupacións domésticas; diversidade entre asentamentos.",
+      "order": 2,
+      "source_ids": [
+        "record:castro-san-cibrao-las"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:castro-san-cibrao-las"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "castro-torques",
+      "parent": "castro-gold",
+      "kind": "medium",
+      "label": "Torques e traballo do ouro",
+      "time": "Idade do Ferro",
+      "scope": "Formas, filigrana e técnicas de remate; función e identidade por estudar.",
+      "order": 1,
+      "source_ids": [
+        "record:torques-lugo",
+        "record:torques-date"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:torques-burela"
+      ],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "castro-bronze-adornment",
+      "parent": "castro-gold",
+      "kind": "medium",
+      "label": "Adornos persoais de bronce",
+      "time": "Idade do Ferro",
+      "scope": "Fundición, motivos e dimensións dos adornos; diferenciar hipóteses de función.",
+      "order": 2,
+      "source_ids": [
+        "record:maou-san-cibrao-brazalete"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-san-cibrao-brazalete"
+      ],
+      "cross_links": [
+        "castro-pottery"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "late-antique-christian",
+      "parent": "late-antique",
+      "kind": "theme",
+      "label": "Iconografía e epigrafía cristiás",
+      "time": "s. IV–VI",
+      "scope": "Símbolos cristiáns en soportes pétreos, con procedencia e función por precisar.",
+      "order": 1,
+      "source_ids": [
+        "record:crismon-quiroga"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:crismon-quiroga"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "late-antique-suevic",
+      "parent": "late-antique",
+      "kind": "theme",
+      "label": "Cultura material do reino suevo",
+      "time": "s. V–VI",
+      "scope": "Investigar pezas con contexto arqueolóxico e datación específica, non só coincidencia temporal.",
+      "order": 2,
+      "source_ids": [
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "late-antique-suevic-example-1",
+          "kind": "theme",
+          "label": "Obxectos e contextos funerarios da época sueva",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
+      "coverage_notes": [
+        "Non se identificou aínda unha peza atribuíble con seguridade a esta rama."
+      ]
+    },
+    {
+      "id": "gothic-reliquaries",
+      "parent": "gothic-gold",
+      "kind": "medium",
+      "label": "Relicarios e culto ás reliquias",
+      "time": "s. XIII–XV",
+      "scope": "Materiais preciosos, esmaltes e iconografía do tesouro.",
+      "order": 1,
+      "source_ids": [
+        "r014-cat-gold",
+        "record:catedral-relicario-alfeo"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-relicario-alfeo"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "gothic-pilgrim-objects",
+      "parent": "gothic-gold",
+      "kind": "medium",
+      "label": "Obxectos de peregrinación",
+      "time": "Baixa Idade Media",
+      "scope": "Insignias, pequenos obxectos e circulación devocional; verificar coleccións.",
+      "order": 2,
+      "source_ids": [
+        "cathedral-treasure"
+      ],
+      "examples": [
+        {
+          "id": "gothic-pilgrim-objects-example-1",
+          "kind": "theme",
+          "label": "Insignias e obxectos de peregrino",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
+      "coverage_notes": [
+        "Falta evidencia individual; non se deduce dos relicarios."
+      ]
+    },
+    {
+      "id": "renaissance-panel",
+      "parent": "renaissance-paint",
+      "kind": "medium",
+      "label": "Pintura sobre táboa e predelas",
+      "time": "s. XVI",
+      "scope": "Escenas e conxuntos de retablos, atribucións a obradoiros e circulación.",
+      "order": 1,
+      "source_ids": [
+        "cathedral-paint",
+        "record:catedral-triptico-pasion"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-triptico-pasion"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "renaissance-fresco",
+      "parent": "renaissance-paint",
+      "kind": "medium",
+      "label": "Fresco e decoración de capelas",
+      "time": "s. XVI",
+      "scope": "Pintura integrada no espazo arquitectónico e programas devocionais.",
+      "order": 2,
+      "source_ids": [
+        "cathedral-paint",
+        "record:catedral-lunetos-san-fernando"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-lunetos-san-fernando"
+      ],
+      "cross_links": [
+        "renaissance-wall"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "renaissance-gold-workshops",
+      "parent": "renaissance-gold",
+      "kind": "school",
+      "label": "Prateiros composteláns: encargos e obradoiros",
+      "time": "s. XVI",
+      "scope": "Circulación profesional, encargo institucional e consolidación da escola.",
+      "order": 1,
+      "source_ids": [
+        "r014-cat-gold",
+        "record:catedral-relicario-paulina"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-relicario-paulina"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "renaissance-gold-liturgy",
+      "parent": "renaissance-gold",
+      "kind": "medium",
+      "label": "Vasos litúrxicos, custodia e prataría",
+      "time": "s. XVI",
+      "scope": "Diversidade de funcións, materiais e técnicas; non confundir vaso con relicario.",
+      "order": 2,
+      "source_ids": [
+        "r014-cat-gold"
+      ],
+      "examples": [
+        {
+          "id": "renaissance-gold-liturgy-example-1",
+          "kind": "theme",
+          "label": "Custodias e cálices renacentistas",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
+      "coverage_notes": [
+        "Faltan fichas concretas desta tipoloxía."
+      ]
+    },
+    {
+      "id": "baroque-passion",
+      "parent": "baroque-paint",
+      "kind": "theme",
+      "label": "Pintura da Paixón e devoción",
+      "time": "s. XVII–XVIII",
+      "scope": "Escenas narrativas e encargos relixiosos; autoría e datación poden ser incertas.",
+      "order": 3,
+      "source_ids": [
+        "cathedral-paint",
+        "record:catedral-bouzas-flagelacion"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:catedral-bouzas-flagelacion"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "A obra está atribuída a García de Bouzas e carece de data de creación na ficha."
+      ]
+    },
+    {
+      "id": "old-sargadelos-transfer",
+      "parent": "old-sargadelos",
+      "kind": "medium",
+      "label": "Estampación e repertorios decorativos",
+      "time": "1845–1862",
+      "scope": "Produción seriada, motivos paisaxísticos, florais e modelos que circulan entre países.",
+      "order": 1,
+      "source_ids": [
+        "sargadelos",
+        "record:plate-892",
+        "record:mba-3986",
+        "record:mba-1054"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-892",
+        "work:mba-3986",
+        "work:mba-1054"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "old-sargadelos-handpaint",
+      "parent": "old-sargadelos",
+      "kind": "medium",
+      "label": "Pintura manual e motivos florais",
+      "time": "1845–1875",
+      "scope": "Comparación de motivos e técnicas entre as fases terceira e cuarta.",
+      "order": 2,
+      "source_ids": [
+        "sargadelos",
+        "record:plate-4024",
+        "record:mba-4025"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-4024",
+        "work:mba-4025"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "old-sargadelos-fourth",
+      "parent": "old-sargadelos",
+      "kind": "period",
+      "label": "Cuarta época da fábrica",
+      "time": "1870–1875",
+      "scope": "O catálogo documenta pezas tardías; non homoxeneizar os seus estilos.",
+      "order": 3,
+      "source_ids": [
+        "sargadelos",
+        "record:mba-4180",
+        "record:mba-4025"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-4180",
+        "work:mba-4025"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "symbolist-figure",
+      "parent": "symbolism",
+      "kind": "style",
+      "label": "Simbolismo, alegoría e figura",
+      "time": "comezos s. XX",
+      "scope": "Composicións figurativas e repertorios literarios, con atribución catalográfica.",
+      "order": 1,
+      "source_ids": [
+        "mba-reg",
+        "record:mba-5292",
+        "record:mba-6360"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-5292",
+        "work:mba-6360"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "impressionist-light",
+      "parent": "symbolism",
+      "kind": "style",
+      "label": "Impresionismo e estudo da luz",
+      "time": "comezos s. XX",
+      "scope": "Pincelada e luz; evitar proxectar a etiqueta sobre todas as obras do artista.",
+      "order": 2,
+      "source_ids": [
+        "mba-reg",
+        "record:mba-639"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-639"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "mallo-nature-geometry",
+      "parent": "surrealism",
+      "kind": "theme",
+      "label": "Maruja Mallo: natureza, proporción e figura",
+      "time": "anos 1930–1950",
+      "scope": "Formas orgánicas e xeometría; relacionar con etapas específicas e non cunha escola única.",
+      "order": 1,
+      "source_ids": [
+        "r014-mallo-bio",
+        "record:mallo-mrs",
+        "record:abanca-1604"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mallo-naturaleza-viva-iii",
+        "work:abanca-1604"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "granell-surrealism",
+      "parent": "surrealism",
+      "kind": "style",
+      "label": "Eugenio Granell e surrealismo",
+      "time": "s. XX",
+      "scope": "Traxectoria surrealista, exilio e experimentación narrativa.",
+      "order": 2,
+      "source_ids": [
+        "mba20"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-4939"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "lugris-maritime",
+      "parent": "surrealism",
+      "kind": "theme",
+      "label": "Urbano Lugrís: mundos mariños e lenda",
+      "time": "anos 1940–1950",
+      "scope": "Paisaxes visionarias, iconografía marítima e estruturas narrativas.",
+      "order": 3,
+      "source_ids": [
+        "r014-lugris-bio",
+        "record:abanca-398",
+        "record:abanca-397"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-398",
+        "work:abanca-397",
+        "work:abanca-419"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "A inclusión no eixe surrealista é contextual, non unha adscrición única a un movemento."
+      ]
+    },
+    {
+      "id": "exile-seoane",
+      "parent": "exile",
+      "kind": "theme",
+      "label": "Luís Seoane: memoria, pintura e exilio",
+      "time": "1936–anos 1960",
+      "scope": "Traxectoria artística transatlántica e relacións culturais, distinguir data e lugar de creación.",
+      "order": 1,
+      "source_ids": [
+        "seoane"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-4793",
+        "work:mba-4794",
+        "work:mba-4800"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "exile-mallo",
+      "parent": "exile",
+      "kind": "theme",
+      "label": "Maruja Mallo e a experiencia americana",
+      "time": "1937–1961",
+      "scope": "Transformacións durante o exilio; o catálogo relaciona Estrellas de mar cos seus murais de Bos Aires.",
+      "order": 2,
+      "source_ids": [
+        "r014-mallo-bio",
+        "record:abanca-1604"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-1604"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "Non se infire o lugar exacto de realización do cadro só a partir da data."
+      ]
+    },
+    {
+      "id": "postwar-minguillon",
+      "parent": "postwar",
+      "kind": "theme",
+      "label": "Julia Minguillón: figura, vida e paisaxe",
+      "time": "anos 1940",
+      "scope": "Pintura figurativa e escenas cotiás; estudar encargos, exposicións e recepción.",
+      "order": 1,
+      "source_ids": [
+        "mba20"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-6374",
+        "work:mp-012603",
+        "work:mp-005286"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "postwar-asorey",
+      "parent": "postwar",
+      "kind": "theme",
+      "label": "Francisco Asorey: talla e continuidade",
+      "time": "anos 1940–1950",
+      "scope": "Escultura policromada e estudo gráfico para escultura; relación co repertorio relixioso e popular.",
+      "order": 2,
+      "source_ids": [
+        "r014-asorey-bio",
+        "record:mba-4946",
+        "record:mba-3193"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-4946",
+        "work:mba-3193"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "late-torres",
+      "parent": "late-renovadores",
+      "kind": "theme",
+      "label": "Manuel Torres: acuarela e figuración",
+      "time": "mediados s. XX",
+      "scope": "Traxectoria posterior á guerra e motivos da vida cotiá.",
+      "order": 1,
+      "source_ids": [
+        "r014-torres-bio",
+        "record:mba-5369"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-5369"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "late-seoane",
+      "parent": "late-renovadores",
+      "kind": "theme",
+      "label": "Luís Seoane: cor, planos e síntese",
+      "time": "anos 1960–1970",
+      "scope": "Ampliar a análise documental da evolución persoal sen converter a xeración nun estilo homoxéneo.",
+      "order": 2,
+      "source_ids": [
+        "seoane"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-4816",
+        "work:mba-4809",
+        "work:mba-4821",
+        "work:mba-4824",
+        "work:mba-4828",
+        "work:mba-4829",
+        "work:mba-4830"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "atlantica-signs",
+      "parent": "atlantica",
+      "kind": "theme",
+      "label": "Pintura: signos, cor e expresión",
+      "time": "1980–1984",
+      "scope": "Comparación de repertorios e estruturas pictóricas en Menchu Lamas e Antón Patiño.",
+      "order": 1,
+      "source_ids": [
+        "r014-patino-bio",
+        "r014-lamas-bio",
+        "record:abanca-1182"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-1183",
+        "work:abanca-1182"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "atlantica-sculpture",
+      "parent": "atlantica",
+      "kind": "medium",
+      "label": "Escultura e materialidade no contexto de Atlántica",
+      "time": "anos 1980",
+      "scope": "Apertura do colectivo a outros medios; diferenciar asociación e pertenza.",
+      "order": 2,
+      "source_ids": [
+        "atlantica",
+        "record:mba-5181"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mba-5181"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "A fonte cataloga a actividade de Leiro no contexto de Atlántica; ampliar outros escultores."
+      ]
+    },
+    {
+      "id": "lamas-post-atlantica",
+      "parent": "late-paint",
+      "kind": "medium",
+      "label": "Menchu Lamas: síntese e gráfica posterior",
+      "time": "desde 1985",
+      "scope": "Xeometrización da figura e tránsito entre pintura e estampa.",
+      "order": 2,
+      "source_ids": [
+        "r014-lamas-bio",
+        "record:abanca-289"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-289"
+      ],
+      "cross_links": [
+        "book"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes.",
+      "coverage_notes": [
+        "A serigrafía é posterior á experiencia colectiva de Atlántica."
+      ]
+    },
+    {
+      "id": "vernacular-palloza",
+      "parent": "vernacular-building",
+      "kind": "tradition",
+      "label": "Pallozas e cubertas de colmo",
+      "time": "Transversal",
+      "scope": "Vivenda de montaña e técnicas construtivas, con atención ás fases e usos.",
+      "order": 1,
+      "source_ids": [
+        "pobo",
+        "record:palloza-sesto"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:palloza-sesto"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "vernacular-horreo",
+      "parent": "vernacular-building",
+      "kind": "tradition",
+      "label": "Hórreos e arquitectura de almacenamento",
+      "time": "Transversal",
+      "scope": "Tipoloxías, materiais e variantes locais.",
+      "order": 2,
+      "source_ids": [
+        "pobo"
+      ],
+      "examples": [
+        {
+          "id": "vernacular-horreo-example-1",
+          "kind": "theme",
+          "label": "Hórreos de pedra e madeira",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
+      "coverage_notes": [
+        "Falta unha ficha individual de hórreo."
+      ]
+    },
+    {
+      "id": "body-maternity",
+      "parent": "today-body",
+      "kind": "theme",
+      "label": "Corpo, maternidade e fotografía",
+      "time": "s. XXI",
+      "scope": "Prácticas fotográficas que revisan experiencias corporais e identidade.",
+      "order": 1,
+      "source_ids": [
+        "record:cgac-costas-via-lactea"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-costas-via-lactea"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "body-video",
+      "parent": "today-body",
+      "kind": "medium",
+      "label": "Identidade e videoarte",
+      "time": "s. XXI",
+      "scope": "O corpo como motivo e soporte da imaxe en movemento.",
+      "order": 2,
+      "source_ids": [
+        "record:cgac-dopico-narciso"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-dopico-narciso"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "body-performance",
+      "parent": "today-body",
+      "kind": "medium",
+      "label": "Performance e acción artística",
+      "time": "s. XXI",
+      "scope": "Investigar accións efémeras, documentación e autoría; distinguir vídeo e performance.",
+      "order": 3,
+      "source_ids": [
+        "cgac25",
+        "colectiva"
+      ],
+      "examples": [
+        {
+          "id": "body-performance-example-1",
+          "kind": "theme",
+          "label": "Accións e intervencións corporais",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "high",
+      "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
+      "coverage_notes": [
+        "Non se forza unha adscrición dos vídeos existentes a performance."
+      ]
+    },
+    {
+      "id": "ritual-carnival",
+      "parent": "folk-ritual",
+      "kind": "theme",
+      "label": "Entroido: máscara, indumentaria e fotografía",
+      "time": "s. XX; continuidade",
+      "scope": "Tradición ritual, traxes e documentación; distinguir data da foto e da tradición.",
+      "order": 1,
+      "source_ids": [
+        "pobo",
+        "record:mpg-cfx-foto29-27",
+        "record:traje-peliqueiro-laza"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:mpg-cfx-foto29-27",
+        "work:traje-peliqueiro-laza"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "ritual-devotion",
+      "parent": "folk-ritual",
+      "kind": "theme",
+      "label": "Romaría, ofrenda e devoción popular",
+      "time": "s. XIX–XX; continuidade",
+      "scope": "Representación pictórica e escultórica dos ritos, non documentación literal de toda a práctica.",
+      "order": 2,
+      "source_ids": [
+        "r014-asorey-bio",
+        "record:commons-fierros-romeria-1860",
+        "record:mba-4946"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:commons-fierros-romeria-1860",
+        "work:mba-4946"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "book-monastic-capitals",
+      "parent": "book",
+      "kind": "medium",
+      "label": "Caligrafía e letras capitulares monásticas",
+      "time": "s. XVI–XVII",
+      "scope": "Iluminación e tipografía manuscrita; distinguir fragmento, libro e montaxe posterior.",
+      "order": 1,
+      "source_ids": [
+        "record:maou-letras-capitulares"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:maou-letras-capitulares"
+      ],
+      "cross_links": [
+        "romanesque-books"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "book-satire",
+      "parent": "book",
+      "kind": "medium",
+      "label": "Prensa ilustrada, caricatura e viñeta",
+      "time": "anos 1920",
+      "scope": "Debuxos publicados na prensa e linguaxe gráfica de crítica social.",
+      "order": 2,
+      "source_ids": [
+        "r014-castelao-catalogue",
+        "record:abanca-810",
+        "record:abanca-867",
+        "record:abanca-760",
+        "record:abanca-767"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-810",
+        "work:abanca-867",
+        "work:abanca-760",
+        "work:abanca-767"
+      ],
+      "cross_links": [
+        "nos-drawing"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
+    },
+    {
+      "id": "book-modern-print",
+      "parent": "book",
+      "kind": "medium",
+      "label": "Serigrafía e gráfica contemporánea",
+      "time": "s. XX",
+      "scope": "Técnicas de reprodución artística e relación entre edición e obra pictórica.",
+      "order": 3,
+      "source_ids": [
+        "r014-lamas-bio",
+        "record:abanca-289"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:abanca-289"
+      ],
+      "cross_links": [
+        "lamas-post-atlantica"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft",
+      "priority": "normal",
+      "next_research_task": "Corroborar as fichas e ampliar os referentes e imaxes."
     }
   ]
 }

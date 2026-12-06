@@ -1,27 +1,20 @@
-# Roadmap
+# Roadmap — NORTHWEST, standalone historical-artistic atlas
 
-Status: research alpha. Each stage is incremental, not a gate preventing parallel experiments.
+Owner decision D006 (2026-12-06): independent project. Its research, visual archive, interface and release criteria stand on their own. External computational research is out of active scope and not a dependency. Do not reintroduce it without an explicit new request.
 
 | Stage | Output | Acceptance |
 |---|---|---|
-| 0 | Operating contract, research protocol, data model | Versioned docs, validated empty corpus |
-| 1 | Period/discipline/region source map | Explicit coverage gaps, evidence-qualified taxonomy |
-| 2 | Stratified pilot catalogue | At least 3 independently documented records in each selected pilot stratum; include anonymous and underrepresented makers; report exceptions |
-| 3 | Visual corpus | Rights and attribution checked per image; duplicates and unknowns tracked |
-| 4 | Chronomural alpha | Real records, zoom, filter, inspect source; mobile and keyboard usable |
-| 5 | Style-space experiment | Baselines, independent visual/text representations, fixed seeds, documented confounders and neighbor stability |
-| 6 | Integrated atlas | Shared selection across chronology, geography, style, network and archive; accessible fallbacks |
-| Continuous | Research expansion | Coverage dashboard, source audit, editorial reviews, reproducible releases |
+| 0 | Operating contract and data model | Versioned docs, structural tests |
+| 1 | Broad historical and transversal map | Evidence-qualified topics, explicit gaps |
+| 2 | Recursive specialized concepts and catalogue | Stable typed nodes, scoped next steps, diverse source-backed works |
+| 3 | Visual archive | Per-image rights and identity; actual acquired files, checksums, durable storage and attribution |
+| 4 | Chronomural and map | Clear chronological exploration, filters, source-linked detail, keyboard and mobile usability |
+| 5 | Historical interpretation and comparison | Contextual essays, documented workshops, regional differences and artist trajectories |
+| 6 | Integrated atlas | Shared navigation across chronology, geography, thematic and documented relationship views, searchable archive |
+| Continuous | Coverage and editorial review | Evidence quality, neglected areas, independent review and reproducible releases |
 
-Current state: documented pilot (118 works), verified bulk heritage acquisition (2,797 candidates, not promoted), 22 rights-reviewed external visual references and a static period-grouped mural with gallery mode, artist filter and adjustable density. Continue fine-art acquisition and image-rights work; evaluate prototype usability. Exact chronological axis, zoom, comparisons, geographic view and style space remain future work. Never mix synthetic fixtures with public records.
+## Current checkpoint
+208 works, 107 main topics, 78 specialized subtopics under 34 first-layer parents, 37 rights-reviewed image references. All main topics have documentary anchors; this is not historical completeness. 12 specialized nodes have no direct work anchor. 2,797 heritage candidates remain in a separate staging layer. Previous acquisition run verified 11 preview files; actual durable archive is unfinished. Pages serves the research branch; the owner confirmed an earlier version loaded. New deployments require verification.
 
-Deployment: GitHub Pages static output, initially no backend. Choose stack after pilot; keep data contract framework-independent. No public deployment until rights filtering and validation exist.
-
-## Breadth-first checkpoint
-First-layer navigation map: 16 chronological branches, 4 transversal axes and 104 topics. Use actual coverage to prioritize the next research layer. See research/MAP_PROTOCOL.md. Do not call this historically exhaustive.
-
-R00-011: 149 documented works; 72 of 106 map topics linked to one or more works; 34 gaps remain. Keep breadth-first until major branches have initial anchors.
-
-R00-012: 179 works; 106/106 topics have documentary anchors. 0 entirely empty; substantial within-topic gaps and visual scarcity remain. Begin coverage-quality audit and selective second-level expansion only after this horizontal checkpoint.
-
-R00-013: second-layer expansion began with 14 topics and 32 child nodes. Continue selective expansion and image-rights work; 6 new subtopics have no direct work anchors. Actual image acquisition and computational style-space remain separate milestones.
+## Next priorities
+Continue the second layer across the remaining historical and transversal branches; review exact claim-to-source alignment and date semantics; develop clear human-readable Galician introductions and navigation; acquire and inspect rights-reviewed image files, and pursue permissions for modern/contemporary works. Add geographic context and documented relationships as useful. No automated style classifications or external project dependency. Review and test mobile and accessibility. Never mix synthetic fixtures with public records.

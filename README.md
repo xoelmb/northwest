@@ -3,7 +3,7 @@
 **Un atlas vivo da cultura visual galega.**  
 *An evolving atlas of Galician visual culture.*
 
-NORTHWEST is an open, source-driven research project, from prehistoric material culture to contemporary art, including anonymous makers, architecture, craft, graphic design, diaspora and overlooked traditions. The eventual GitHub Pages site will be a human-first visual atlas: a continuous chronological mural, an exploratory style space, geography, networks and searchable artwork records.
+NORTHWEST is an open, source-driven research project, from prehistoric material culture to contemporary art, including anonymous makers, architecture, craft, graphic design, diaspora and overlooked traditions. The eventual GitHub Pages site will be a human-first visual atlas: a continuous chronological mural, a recursive research map, geography, documented relationships and searchable artwork records.
 
 ## Start here
 
@@ -18,7 +18,7 @@ NORTHWEST is an open, source-driven research project, from prehistoric material 
 
 ## Status
 
-Research alpha (branch `research/r00-pilot`, PR #2). 179 documented works, 81 artists/workshops, 22 style/tradition records and 22 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in local staging, not the public export. A static chronomural alpha is in `docs/`; open `docs/index.html` or follow [publication instructions](site/README.md). The owner confirmed that GitHub Pages loaded from the research branch; the new revision awaits deployment verification. Work and evidence are versioned in Git; machine validation is not human editorial review. No computed style space yet.
+Research alpha (branch `research/r00-pilot`, PR #2). 208 documented works, 85 artists/workshops, 22 style/tradition records and 37 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in staging, not the public export. A static chronomural alpha is in `docs/`. The recursive research map has 107 main topics and 78 subtopics. Earlier Pages publication confirmed by owner; current revision awaits verification. Work and evidence are versioned in Git; machine validation is not human editorial review.
 
 Galician is the proposed default public language, with English and Spanish support designed in from the beginning. Internal technical documentation is initially English to facilitate collaboration. This is a reversible editorial choice.
 
@@ -37,3 +37,6 @@ R00-012: 106/106 topics have at least one linked work; partial-coverage notes vi
 R00-013: 187 works, 33 rights-reviewed image references, 106 main topics and 32 subtopics. Recursive map now supports deeper research. Image bytes and live deployment not yet verified.
 
 R00-013 visual acquisition: 11/11 preview files downloaded via GitHub Actions; receipts in analysis/visual_receipts/R00-013.json, short-lived artifact. Binaries not yet in permanent storage.
+
+## Project scope (D006)
+NORTHWEST is an independent historical, artistic and documentary atlas. Separate research projects are not its dependencies or deliverables. Priorities: breadth and depth of documented concepts, image rights and acquisition, historical context and human-first exploration. R00-014: 46 more specialized topics and 21 new work records.
