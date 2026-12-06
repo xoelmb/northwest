@@ -13,7 +13,7 @@ const linked=new Set(union(topics)),visCount=n=>n.work_ids.filter(id=>visual.has
 const stats=[[branches.filter(b=>b.track==="chronological").length,"épocas"],[topics.length,"temas de investigación"],[topics.filter(n=>!n.work_ids.length).length,"temas sen obras"],[linked.size,"obras enlazadas"],[topics.filter(n=>visCount(n)>0).length,"temas con imaxe"]];
 for(const [v,t] of stats){const x=mk("div","map-stat");x.append(mk("strong","",String(v)),mk("span","",t));el("map-stats").append(x)}
 const yr=y=>y<0?Math.abs(y)+" a.C.":String(y);
-function dates(w){const a=w.start_year,b=w.end_year;if(a==null&&b==null)return"Sen data";return (a==null?"Ata "+yr(b):b==null||a===b?yr(a):yr(a)+"–"+yr(b))}
+function dates(w){const a=w.start_year,b=w.end_year;if(a==null&&b==null)return"Sen data";const t=a==null?"Ata "+yr(b):b==null?(/start year/i.test(w.date_precision||"")?"Desde "+yr(a):yr(a)):a===b?yr(a):yr(a)+"–"+yr(b);return /circa/i.test(w.date_precision||"")?"c. "+t:t}
 function authors(w){return (w.related_ids||[]).filter(x=>people.has(x)).map(x=>people.get(x)).join(" · ")}
 function anchor(url,text){const a=mk("a","",text);a.href=url;return a}
 function summary(n,count,images,nt){const s=mk("summary"),left=mk("div");if(n.work_ids)left.append(mk("span","node-kind",label(n.kind)+(n.evidence_status==="lead"?" · Pista":"")));left.append(mk("span","node-title",n.label),mk("span","node-time",n.time||""));const cov=mk("span","coverage");cov.append(mk("strong","",count+" obras"),mk("span","node-time",images+" con imaxe"+(nt==null?"":" · "+nt+" temas")));s.append(left,cov);return s}

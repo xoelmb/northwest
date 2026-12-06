@@ -54,12 +54,12 @@ with sync_playwright() as p:
         expect(page.locator(".era")).to_have_count(page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>n.parent===\"northwest\").length"))
         page.locator("#map-search").fill("pintura barroca")
         expect(page.locator("#baroque-paint")).to_be_visible()
-        expect(page.locator("#baroque-paint").locator(".gap-text")).to_contain_text("Sen obras")
+        expect(page.locator("#baroque-paint").locator(".leaf").filter(has_text="Santiago sedente")).to_be_visible()
         page.locator("#map-reset").click()
         page.locator("#map-filter").select_option("empty")
         assert page.locator(".topic").count()>0
         page.locator("#expand-all").click()
-        expect(page.locator("#baroque-paint")).to_be_visible()
+        expect(page.locator("#palaeo")).to_be_visible()
         page.locator("#collapse-all").click()
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"),"Map horizontal overflow"
         assert not errors,errors

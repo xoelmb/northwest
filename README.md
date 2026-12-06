@@ -18,7 +18,7 @@ NORTHWEST is an open, source-driven research project, from prehistoric material 
 
 ## Status
 
-Research alpha (branch `research/r00-pilot`, PR #2). 118 documented works, 40 artists/workshops, 20 style/tradition records and 22 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in local staging, not the public export. A static chronomural alpha is in `docs/`; open `docs/index.html` or follow [publication instructions](site/README.md). The owner confirmed that GitHub Pages loaded from the research branch; the new revision awaits deployment verification. Work and evidence are versioned in Git; machine validation is not human editorial review. No computed style space yet.
+Research alpha (branch `research/r00-pilot`, PR #2). 149 documented works, 62 artists/workshops, 22 style/tradition records and 22 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in local staging, not the public export. A static chronomural alpha is in `docs/`; open `docs/index.html` or follow [publication instructions](site/README.md). The owner confirmed that GitHub Pages loaded from the research branch; the new revision awaits deployment verification. Work and evidence are versioned in Git; machine validation is not human editorial review. No computed style space yet.
 
 Galician is the proposed default public language, with English and Spanish support designed in from the beginning. Internal technical documentation is initially English to facilitate collaboration. This is a reversible editorial choice.
 
@@ -29,3 +29,5 @@ Owner: xoelmb.
 ## Broad map / first layer
 
 [Research map](research/atlas_map.json) and [protocol](research/MAP_PROTOCOL.md). Explore `docs/map.html` on Pages; the map indexes chronological eras and transversal topics, with typed leads and live work/image coverage. It is not a complete taxonomy or a new set of canonical works.
+
+R00-011: 106 research topics, 72 with documented works and 34 without. See [broad map](research/atlas_map.json).

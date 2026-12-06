@@ -19,3 +19,5 @@ Deployment: GitHub Pages static output, initially no backend. Choose stack after
 
 ## Breadth-first checkpoint
 First-layer navigation map: 16 chronological branches, 4 transversal axes and 104 topics. Use actual coverage to prioritize the next research layer. See research/MAP_PROTOCOL.md. Do not call this historically exhaustive.
+
+R00-011: 149 documented works; 72 of 106 map topics linked to one or more works; 34 gaps remain. Keep breadth-first until major branches have initial anchors.

@@ -450,6 +450,192 @@
       "url": "https://museos.xunta.gal/es/exposicion/cesteria-camino-0",
       "accessed_on": "2026-12-06",
       "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:paar-laxe-carballos": {
+      "name": "Laxe dos Carballos",
+      "url": "https://paar.xunta.gal/gl/exposicion/salas/area-arqueoloxica-visitable",
+      "accessed_on": "2026-12-06",
+      "note": "Parque Arqueolóxico da Arte Rupestre de Campo Lameiro. Fonte consultada nesta pasada."
+    },
+    "record:mapourense-pedra-alta": {
+      "name": "Estatua-menhir da Pedra Alta",
+      "url": "https://museos.xunta.gal/es/arqueoloxico-ourense/salas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense. Fonte consultada nesta pasada."
+    },
+    "record:mapourense-trisquel": {
+      "name": "Trisquel calado de Castromao",
+      "url": "https://museos.xunta.gal/es/arqueoloxico-ourense/salas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense. Fonte consultada nesta pasada."
+    },
+    "record:mapourense-mercurio": {
+      "name": "Mercurio de Vilar de Barrio",
+      "url": "https://museos.xunta.gal/es/arqueoloxico-ourense/salas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense. Fonte consultada nesta pasada."
+    },
+    "record:unesco-lugo-987": {
+      "name": "Muralla romana de Lugo",
+      "url": "https://whc.unesco.org/en/list/987",
+      "accessed_on": "2026-12-06",
+      "note": "UNESCO World Heritage Centre. Fonte consultada nesta pasada."
+    },
+    "record:celanova-san-miguel": {
+      "name": "Capela de San Miguel de Celanova",
+      "url": "https://blog.turismo.gal/equinoccio-en-la-capilla-de-san-miguel-en-celanova/",
+      "accessed_on": "2026-12-06",
+      "note": "Turismo de Galicia. Fonte consultada nesta pasada."
+    },
+    "record:catedral-cruz-ordono": {
+      "name": "Cruz de Ordoño II",
+      "url": "https://www.museocatedraldesantiago.gal/es/2020/04/29/cruz-de-ordono-ii/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago. Fonte consultada nesta pasada."
+    },
+    "record:catedral-tombo-a": {
+      "name": "Tombo A",
+      "url": "https://www.museocatedraldesantiago.gal/2025/02/12/tombo-a/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago. Fonte consultada nesta pasada."
+    },
+    "record:pobo-pantocrator-camba": {
+      "name": "Pantocrátor de Santa Baia de Camba",
+      "url": "https://mail.museodopobo.gal/gl/coleccion?accesible=true",
+      "accessed_on": "2026-12-06",
+      "note": "Museo do Pobo Galego. Caption: Restauración do Pantocrátor de Santa Baia de Camba."
+    },
+    "record:catedral-triptico-pasion": {
+      "name": "Tríptico con escenas de la Pasión",
+      "url": "https://www.museocatedraldesantiago.gal/es/project/triptico-con-escenas-de-la-pasion/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago. Fonte consultada nesta pasada."
+    },
+    "record:catedral-lunetos-san-fernando": {
+      "name": "Lunetos da Capela de San Fernando",
+      "url": "https://www.museocatedraldesantiago.gal/2025/02/14/lunetos-da-capela-de-san-fernando/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago. Fonte consultada nesta pasada."
+    },
+    "record:ourense-coro-montederramo": {
+      "name": "Taboleiros do coro de Montederramo",
+      "url": "https://museos.xunta.gal/es/arqueoloxico-ourense/salas",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Arqueolóxico Provincial de Ourense. Fonte consultada nesta pasada."
+    },
+    "record:catedral-bouzas-santiago": {
+      "name": "Santiago sedente del Altar Mayor de la Catedral de Santiago",
+      "url": "https://www.museocatedraldesantiago.gal/es/2025/03/09/santiago-sedente-del-altar-mayor-de-la-catedral-de-santiago/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago. Fonte consultada nesta pasada."
+    },
+    "record:catedral-ferro-adultera": {
+      "name": "La mujer adúltera",
+      "url": "https://www.museocatedraldesantiago.gal/es/2025/03/09/la-mujer-adultera/",
+      "accessed_on": "2026-12-06",
+      "note": "Museo Catedral de Santiago. Fonte consultada nesta pasada."
+    },
+    "record:mba-6320": {
+      "name": "A pulga; ¡Aquí, aquí!",
+      "url": "https://museobelasartescoruna.xunta.gal/gl/coleccion/obras/pulga-aqui-aqui",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña. Fonte consultada nesta pasada."
+    },
+    "record:ferrol-casa-pereira-i": {
+      "name": "Casa Pereira I",
+      "url": "https://modernismo.visitferrol.com/19259525",
+      "accessed_on": "2026-12-06",
+      "note": "Turismo de Ferrol. Fonte consultada nesta pasada."
+    },
+    "record:docomomo-panificadora": {
+      "name": "A Panificadora",
+      "url": "https://docomomoiberico.com/pt-pt/edificios/la-panificadora/",
+      "accessed_on": "2026-12-06",
+      "note": "Fundación DOCOMOMO Ibérico. Fonte consultada nesta pasada."
+    },
+    "record:docomomo-escola-traballo": {
+      "name": "Escola de Traballo de Lugo",
+      "url": "https://docomomoiberico.com/pt-pt/edificios/escuela-de-trabajo/",
+      "accessed_on": "2026-12-06",
+      "note": "Fundación DOCOMOMO Ibérico. Fonte consultada nesta pasada."
+    },
+    "record:mba-5175": {
+      "name": "Canónigos",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/canonigos",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña. Fonte consultada nesta pasada."
+    },
+    "record:mba-4962": {
+      "name": "Sen título",
+      "url": "https://museobelasartescoruna.xunta.gal/gl/coleccion/obras/sen-titulo-34",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña. Fonte consultada nesta pasada."
+    },
+    "record:docomomo-coca-cola": {
+      "name": "Fábrica e oficinas de Coca-Cola",
+      "url": "https://docomomoiberico.com/edificios/edificio-de-fabrica-y-oficinas-de-coca-cola/",
+      "accessed_on": "2026-12-06",
+      "note": "Fundación DOCOMOMO Ibérico. Fonte consultada nesta pasada."
+    },
+    "record:docomomo-sargadelos": {
+      "name": "Fábrica de Cerámica de Sargadelos",
+      "url": "https://docomomoiberico.com/pt-pt/edificios/fabrica-de-ceramica-de-sargadelos/",
+      "accessed_on": "2026-12-06",
+      "note": "Fundación DOCOMOMO Ibérico. Fonte consultada nesta pasada."
+    },
+    "record:mba-5181": {
+      "name": "Xigante",
+      "url": "https://museobelasartescoruna.xunta.gal/gl/coleccion/obras/xigante",
+      "accessed_on": "2026-12-06",
+      "note": "Museo de Belas Artes da Coruña. Fonte consultada nesta pasada."
+    },
+    "record:pobo-amboa-gundivos": {
+      "name": "Ámboa",
+      "url": "https://mail.museodopobo.gal/gl/coleccion?accesible=true",
+      "accessed_on": "2026-12-06",
+      "note": "Museo do Pobo Galego. Caption: Ámboa."
+    },
+    "record:pobo-traxe-xenerosa": {
+      "name": "Traxe de ir a misa de Xenerosa Penabad",
+      "url": "https://mail.museodopobo.gal/gl/coleccion?accesible=true",
+      "accessed_on": "2026-12-06",
+      "note": "Museo do Pobo Galego. Caption: Traxe de ir a misa de Xenerosa Penabad."
+    },
+    "record:pobo-zanfona": {
+      "name": "Zanfona",
+      "url": "https://mail.museodopobo.gal/gl/coleccion?accesible=true",
+      "accessed_on": "2026-12-06",
+      "note": "Museo do Pobo Galego. Caption: Zanfona. Ca. 1900."
+    },
+    "record:cgac-formabesta-sen-titulo-2019": {
+      "name": "Sen título",
+      "url": "https://cgac.xunta.gal/sites/default/files/docs/exposicions/2022-03/Folleto%20cruzamentos_0.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea. PDF page 2 (zero-indexed page 1), Salvador and Juan Cidrás."
+    },
+    "record:cgac-costas-via-lactea": {
+      "name": "Vía Láctea",
+      "url": "https://cgac.xunta.gal/sites/default/files/docs/exposicions/2022-03/Folleto%20cruzamentos_0.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea. PDF page 2 (zero-indexed page 1), Andrea Costas."
+    },
+    "record:cgac-cruz-loose-fit": {
+      "name": "Loose Fit",
+      "url": "https://cgac.xunta.gal/sites/default/files/docs/exposicions/2022-03/Folleto%20cruzamentos_0.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea. PDF page 2 (zero-indexed page 1), Angela de la Cruz."
+    },
+    "record:cgac-dopico-narciso": {
+      "name": "Narciso",
+      "url": "https://cgac.xunta.gal/sites/default/files/docs/exposicions/2022-03/Folleto%20cruzamentos_0.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea. PDF pages 2–3 (zero-indexed 1–2), Patricia Dopico."
+    },
+    "record:cgac-amaya-yo-gasto": {
+      "name": "Yo gasto (in memoriam)",
+      "url": "https://cgac.xunta.gal/sites/default/files/docs/exposicions/2022-03/Folleto%20cruzamentos_0.pdf",
+      "accessed_on": "2026-12-06",
+      "note": "Centro Galego de Arte Contemporánea. PDF page 3 (zero-indexed 2), Amaya González Reyes."
     }
   },
   "nodes": [
@@ -556,7 +742,8 @@
       "scope": "Gravados sobre pedra, motivos e escenas, distribución e funcións discutidas.",
       "order": 1,
       "source_ids": [
-        "rock"
+        "rock",
+        "record:paar-laxe-carballos"
       ],
       "examples": [
         {
@@ -578,7 +765,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:paar-laxe-carballos"
+      ],
       "cross_links": [
         "ornament"
       ],
@@ -594,7 +783,8 @@
       "scope": "Representacións antropomorfas e marcas de prestixio.",
       "order": 2,
       "source_ids": [
-        "ourense-sculpt"
+        "ourense-sculpt",
+        "record:mapourense-pedra-alta"
       ],
       "examples": [
         {
@@ -604,7 +794,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mapourense-pedra-alta"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -701,7 +893,8 @@
       "order": 2,
       "source_ids": [
         "castrexa",
-        "ourense-sculpt"
+        "ourense-sculpt",
+        "record:mapourense-trisquel"
       ],
       "examples": [
         {
@@ -717,7 +910,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mapourense-trisquel"
+      ],
       "cross_links": [
         "ornament"
       ],
@@ -807,7 +1002,8 @@
       "order": 1,
       "source_ids": [
         "culture",
-        "santome"
+        "santome",
+        "record:unesco-lugo-987"
       ],
       "examples": [
         {
@@ -829,7 +1025,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:unesco-lugo-987"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -879,7 +1077,8 @@
       "order": 3,
       "source_ids": [
         "ourense-sculpt",
-        "ourense"
+        "ourense",
+        "record:mapourense-mercurio"
       ],
       "examples": [
         {
@@ -895,7 +1094,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mapourense-mercurio"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -981,7 +1182,8 @@
       "scope": "Formas de filiación islámica e tradición construtiva local.",
       "order": 2,
       "source_ids": [
-        "celanova"
+        "celanova",
+        "record:celanova-san-miguel"
       ],
       "examples": [
         {
@@ -997,7 +1199,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:celanova-san-miguel"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -1012,7 +1216,8 @@
       "order": 3,
       "source_ids": [
         "cathedral-treasure",
-        "ourense"
+        "ourense",
+        "record:catedral-cruz-ordono"
       ],
       "examples": [
         {
@@ -1022,7 +1227,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-cruz-ordono"
+      ],
       "cross_links": [
         "gold"
       ],
@@ -1092,7 +1299,8 @@
       "scope": "Igrexas e cenobios, programas de capiteis, canzorros e portadas.",
       "order": 2,
       "source_ids": [
-        "egu"
+        "egu",
+        "record:pobo-pantocrator-camba"
       ],
       "examples": [
         {
@@ -1114,7 +1322,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:pobo-pantocrator-camba"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -1129,7 +1339,8 @@
       "order": 3,
       "source_ids": [
         "cathedral-paint",
-        "cathedral-archive"
+        "cathedral-archive",
+        "record:catedral-tombo-a"
       ],
       "examples": [
         {
@@ -1145,7 +1356,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-tombo-a"
+      ],
       "cross_links": [
         "book"
       ],
@@ -1362,7 +1575,8 @@
       "scope": "Pintura sobre táboa, retablos e persistencias tardomedievais.",
       "order": 5,
       "source_ids": [
-        "cathedral-paint"
+        "cathedral-paint",
+        "record:catedral-triptico-pasion"
       ],
       "examples": [
         {
@@ -1378,7 +1592,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-triptico-pasion"
+      ],
       "cross_links": [
         "renaissance-paint"
       ],
@@ -1482,7 +1698,9 @@
       "scope": "Obradoiros, pintura de táboa e lenzo; separar encargos locais de obras importadas.",
       "order": 3,
       "source_ids": [
-        "cathedral-paint"
+        "cathedral-paint",
+        "record:catedral-triptico-pasion",
+        "record:catedral-lunetos-san-fernando"
       ],
       "examples": [
         {
@@ -1504,7 +1722,10 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-triptico-pasion",
+        "work:catedral-lunetos-san-fernando"
+      ],
       "cross_links": [
         "late-medieval-paint"
       ],
@@ -1525,7 +1746,8 @@
         "record:arante-murals",
         "record:pombeiro-murals",
         "record:nogueira-murals",
-        "record:atan-murals"
+        "record:atan-murals",
+        "record:catedral-lunetos-san-fernando"
       ],
       "examples": [
         {
@@ -1553,7 +1775,8 @@
         "work:arante-murals",
         "work:pombeiro-murals",
         "work:nogueira-murals",
-        "work:atan-murals"
+        "work:atan-murals",
+        "work:catedral-lunetos-san-fernando"
       ],
       "cross_links": [
         "mural-line"
@@ -1658,7 +1881,8 @@
       "order": 2,
       "source_ids": [
         "egu-sculpt",
-        "egu"
+        "egu",
+        "record:ourense-coro-montederramo"
       ],
       "examples": [
         {
@@ -1680,7 +1904,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:ourense-coro-montederramo"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -1740,7 +1966,8 @@
       "order": 4,
       "source_ids": [
         "baroque-paint",
-        "cathedral-paint"
+        "cathedral-paint",
+        "record:catedral-bouzas-santiago"
       ],
       "examples": [
         {
@@ -1762,7 +1989,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-bouzas-santiago"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -1863,7 +2092,8 @@
       "scope": "Academia, novas formas de encargo e transición ao Romanticismo.",
       "order": 2,
       "source_ids": [
-        "egu-contemp"
+        "egu-contemp",
+        "record:catedral-ferro-adultera"
       ],
       "examples": [
         {
@@ -1879,7 +2109,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-ferro-adultera"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -1942,7 +2174,8 @@
       "order": 4,
       "source_ids": [
         "egu",
-        "egu-contemp"
+        "egu-contemp",
+        "record:docomomo-panificadora"
       ],
       "examples": [
         {
@@ -1958,11 +2191,13 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:docomomo-panificadora"
+      ],
       "cross_links": [
         "industry"
       ],
-      "evidence_status": "lead",
+      "evidence_status": "surveyed",
       "editorial_status": "draft"
     },
     {
@@ -2125,7 +2360,8 @@
       "order": 4,
       "source_ids": [
         "mba19",
-        "egu-sculpt"
+        "egu-sculpt",
+        "record:mba-6320"
       ],
       "examples": [
         {
@@ -2141,7 +2377,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mba-6320"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -2372,7 +2610,8 @@
       "order": 3,
       "source_ids": [
         "egu",
-        "ferrol"
+        "ferrol",
+        "record:ferrol-casa-pereira-i"
       ],
       "examples": [
         {
@@ -2412,7 +2651,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:ferrol-casa-pereira-i"
+      ],
       "cross_links": [
         "ornament"
       ],
@@ -2587,7 +2828,8 @@
       "order": 7,
       "source_ids": [
         "asorey",
-        "maside"
+        "maside",
+        "record:mba-5175"
       ],
       "examples": [
         {
@@ -2603,7 +2845,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mba-5175"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -2617,7 +2861,8 @@
       "scope": "Forma, función, estrutura e novas tipoloxías urbanas.",
       "order": 8,
       "source_ids": [
-        "docomomo30"
+        "docomomo30",
+        "record:docomomo-escola-traballo"
       ],
       "examples": [
         {
@@ -2647,7 +2892,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:docomomo-escola-traballo"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -2984,7 +3231,8 @@
       "source_ids": [
         "mba20",
         "mba-themes",
-        "novoa"
+        "novoa",
+        "record:mba-4962"
       ],
       "examples": [
         {
@@ -3018,7 +3266,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mba-4962"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -3134,7 +3384,8 @@
       "order": 4,
       "source_ids": [
         "laboratory",
-        "diaz"
+        "diaz",
+        "record:docomomo-sargadelos"
       ],
       "examples": [
         {
@@ -3162,7 +3413,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:docomomo-sargadelos"
+      ],
       "cross_links": [
         "old-sargadelos",
         "book",
@@ -3181,7 +3434,8 @@
       "order": 5,
       "source_ids": [
         "sargadelos",
-        "laboratory"
+        "laboratory",
+        "record:docomomo-sargadelos"
       ],
       "examples": [
         {
@@ -3199,7 +3453,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:docomomo-sargadelos"
+      ],
       "cross_links": [
         "forms"
       ],
@@ -3259,7 +3515,9 @@
       "source_ids": [
         "modern-arch",
         "docomomo",
-        "egu-arch"
+        "egu-arch",
+        "record:docomomo-coca-cola",
+        "record:docomomo-sargadelos"
       ],
       "examples": [
         {
@@ -3289,7 +3547,10 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:docomomo-coca-cola",
+        "work:docomomo-sargadelos"
+      ],
       "cross_links": [
         "industry"
       ],
@@ -3316,7 +3577,8 @@
       "order": 1,
       "source_ids": [
         "atlantica",
-        "afundacion"
+        "afundacion",
+        "record:mba-5181"
       ],
       "examples": [
         {
@@ -3345,7 +3607,8 @@
         }
       ],
       "work_ids": [
-        "work:abanca-1183"
+        "work:abanca-1183",
+        "work:mba-5181"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -3420,7 +3683,8 @@
       "source_ids": [
         "mba-themes",
         "cgac25",
-        "acisclo"
+        "acisclo",
+        "record:mba-5181"
       ],
       "examples": [
         {
@@ -3448,7 +3712,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mba-5181"
+      ],
       "cross_links": [],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -3627,7 +3893,8 @@
       "source_ids": [
         "afundacion",
         "cgac-shows",
-        "misha"
+        "misha",
+        "record:cgac-cruz-loose-fit"
       ],
       "examples": [
         {
@@ -3644,7 +3911,8 @@
         }
       ],
       "work_ids": [
-        "work:mba-6278"
+        "work:mba-6278",
+        "work:cgac-cruz-loose-fit"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -3661,7 +3929,9 @@
       "source_ids": [
         "cgac-shows",
         "misha",
-        "record:cgac-page1"
+        "record:cgac-page1",
+        "record:cgac-formabesta-sen-titulo-2019",
+        "record:cgac-amaya-yo-gasto"
       ],
       "examples": [
         {
@@ -3685,7 +3955,9 @@
       ],
       "work_ids": [
         "work:cgac-cuerpo-luz",
-        "work:cgac-unknown-artists"
+        "work:cgac-unknown-artists",
+        "work:cgac-formabesta-sen-titulo-2019",
+        "work:cgac-amaya-yo-gasto"
       ],
       "cross_links": [],
       "evidence_status": "surveyed",
@@ -3702,7 +3974,9 @@
       "source_ids": [
         "cgac25",
         "women",
-        "colectiva"
+        "colectiva",
+        "record:cgac-costas-via-lactea",
+        "record:cgac-dopico-narciso"
       ],
       "examples": [
         {
@@ -3724,7 +3998,10 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:cgac-costas-via-lactea",
+        "work:cgac-dopico-narciso"
+      ],
       "cross_links": [
         "women-art"
       ],
@@ -3741,7 +4018,9 @@
       "order": 4,
       "source_ids": [
         "cgac-media",
-        "cgac-shows"
+        "cgac-shows",
+        "record:cgac-costas-via-lactea",
+        "record:cgac-dopico-narciso"
       ],
       "examples": [
         {
@@ -3763,7 +4042,10 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:cgac-costas-via-lactea",
+        "work:cgac-dopico-narciso"
+      ],
       "cross_links": [
         "photo-line"
       ],
@@ -3959,7 +4241,9 @@
       "order": 3,
       "source_ids": [
         "pobo",
-        "record:gundivos"
+        "record:gundivos",
+        "record:mba-5175",
+        "record:pobo-amboa-gundivos"
       ],
       "examples": [
         {
@@ -3981,11 +4265,15 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mba-5175",
+        "work:pobo-amboa-gundivos"
+      ],
       "cross_links": [
         "castro-pottery",
         "old-sargadelos",
-        "new-sargadelos"
+        "new-sargadelos",
+        "today-textile"
       ],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -4001,7 +4289,9 @@
       "source_ids": [
         "pobo",
         "pobo-weave",
-        "record:encaixe"
+        "record:encaixe",
+        "record:pobo-traxe-xenerosa",
+        "record:cgac-formabesta-sen-titulo-2019"
       ],
       "examples": [
         {
@@ -4023,9 +4313,13 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:pobo-traxe-xenerosa",
+        "work:cgac-formabesta-sen-titulo-2019"
+      ],
       "cross_links": [
-        "baroque-craft"
+        "baroque-craft",
+        "today-textile"
       ],
       "evidence_status": "surveyed",
       "editorial_status": "draft"
@@ -4103,7 +4397,8 @@
       "order": 7,
       "source_ids": [
         "castrexa",
-        "cathedral-gold"
+        "cathedral-gold",
+        "record:catedral-cruz-ordono"
       ],
       "examples": [
         {
@@ -4126,7 +4421,8 @@
         }
       ],
       "work_ids": [
-        "work:torques-burela"
+        "work:torques-burela",
+        "work:catedral-cruz-ordono"
       ],
       "cross_links": [
         "castro-gold",
@@ -4351,7 +4647,10 @@
       "source_ids": [
         "laboratory",
         "modern-arch",
-        "sargadelos"
+        "sargadelos",
+        "record:docomomo-panificadora",
+        "record:docomomo-coca-cola",
+        "record:docomomo-sargadelos"
       ],
       "examples": [
         {
@@ -4373,7 +4672,11 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:docomomo-panificadora",
+        "work:docomomo-coca-cola",
+        "work:docomomo-sargadelos"
+      ],
       "cross_links": [
         "old-sargadelos",
         "new-sargadelos",
@@ -4463,7 +4766,8 @@
         "rock",
         "castrexa",
         "atlantica",
-        "laboratory"
+        "laboratory",
+        "record:mapourense-trisquel"
       ],
       "examples": [
         {
@@ -4485,7 +4789,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:mapourense-trisquel"
+      ],
       "cross_links": [
         "rockart",
         "castro-sculpt",
@@ -4506,7 +4812,8 @@
       "order": 3,
       "source_ids": [
         "cathedral-paint",
-        "ourense"
+        "ourense",
+        "record:catedral-lunetos-san-fernando"
       ],
       "examples": [
         {
@@ -4531,7 +4838,8 @@
         "work:arante-murals",
         "work:pombeiro-murals",
         "work:nogueira-murals",
-        "work:atan-murals"
+        "work:atan-murals",
+        "work:catedral-lunetos-san-fernando"
       ],
       "cross_links": [
         "roman-wall",
@@ -4552,7 +4860,8 @@
       "source_ids": [
         "egu-sculpt",
         "baroque",
-        "cathedral-paint"
+        "cathedral-paint",
+        "record:catedral-triptico-pasion"
       ],
       "examples": [
         {
@@ -4568,7 +4877,9 @@
           "status": "lead"
         }
       ],
-      "work_ids": [],
+      "work_ids": [
+        "work:catedral-triptico-pasion"
+      ],
       "cross_links": [
         "renaissance-retablo",
         "baroque-retablo"
@@ -4588,7 +4899,8 @@
         "cathedral-paint",
         "seoane",
         "diaz",
-        "pobo"
+        "pobo",
+        "record:catedral-tombo-a"
       ],
       "examples": [
         {
@@ -4619,7 +4931,8 @@
       "work_ids": [
         "work:commons-villaamil-toledo-print",
         "work:commons-camilo-ano-santo-1926",
-        "work:mba-3197"
+        "work:mba-3197",
+        "work:catedral-tombo-a"
       ],
       "cross_links": [
         "romanesque-books",
@@ -4641,7 +4954,9 @@
       "source_ids": [
         "pacheco",
         "cgac-media",
-        "afundacion"
+        "afundacion",
+        "record:cgac-costas-via-lactea",
+        "record:cgac-dopico-narciso"
       ],
       "examples": [
         {
@@ -4665,7 +4980,9 @@
       ],
       "work_ids": [
         "work:anderson-lechera",
-        "work:mallo-autorretrato-algas"
+        "work:mallo-autorretrato-algas",
+        "work:cgac-costas-via-lactea",
+        "work:cgac-dopico-narciso"
       ],
       "cross_links": [
         "early-photo",
@@ -4808,6 +5125,47 @@
       "work_ids": [],
       "cross_links": [],
       "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "musical-objects",
+      "parent": "popular",
+      "kind": "medium",
+      "label": "Instrumentos musicais e deseño do son",
+      "time": "Transversal",
+      "scope": "A forma visual, materiais e fabricación dos instrumentos; diferenciar a historia musical da cultura material.",
+      "order": 8,
+      "source_ids": [
+        "record:pobo-zanfona"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:pobo-zanfona"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-textile",
+      "parent": "contemporary",
+      "kind": "medium",
+      "label": "Arte téxtil e cerámica contemporáneas",
+      "time": "s. XXI",
+      "scope": "Prácticas artísticas que investigan materiais, procesos de oficio e a relación entre artesanía, deseño e escultura.",
+      "order": 8,
+      "source_ids": [
+        "record:cgac-formabesta-sen-titulo-2019"
+      ],
+      "examples": [],
+      "work_ids": [
+        "work:cgac-formabesta-sen-titulo-2019"
+      ],
+      "cross_links": [
+        "textiles",
+        "clay"
+      ],
+      "evidence_status": "surveyed",
       "editorial_status": "draft"
     }
   ]

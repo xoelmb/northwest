@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — R00-011 horizontal anchors
+- 31 documented works/ensembles; 2 new topics; 33 more topics with work links.
+- Broadened archaeological, historical painting, modern architecture, folk objects and contemporary media coverage.
+- Fixed display of open-ended and approximate dates, expanded discipline filters; no new images.
+
 ## 2026-12-06 — R00-010 broad map
 - 16 chronological branches, 4 transversal axes, 104 topics and 291 typed leads.
 - Added expandable map view, topic search, coverage filters and source/corpus links; build and browser checks extended.
