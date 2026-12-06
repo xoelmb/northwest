@@ -24,4 +24,4 @@ Continue the second layer across the 73 remaining first-layer branches and resol
 223 works, 110 specialized subtopics, 48 main branches expanded, 59 unexpanded; 12 subtopics lack direct work links. 41 reviewed visual references; prior 37 acquired, 4 pending acquisition.
 
 ## R00-016 checkpoint
-243 works; 68/108 main branches expanded; 151 child topics, 9 without direct records. 44 visual references, prior 41 preserved; three new pending. Continue the remaining 40 branches and preserve exact provenance.
+243 works; 68/108 main branches expanded; 151 child topics, 9 without direct records. 44 reviewed visual references, all preserved as credited preview files. Continue the remaining 40 branches, review nine specialized gaps, and preserve exact provenance.

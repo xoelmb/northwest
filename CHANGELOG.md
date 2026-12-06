@@ -2,7 +2,7 @@
 
 ## 2026-12-06 / R00-016
 - 20 new work records, 41 child topics, new jet-carving branch; six prior gaps anchored.
-- 3 new rights-reviewed file references; acquisition pending.
+- 3 new rights-reviewed file references, acquired and archived; 44 unique verified preview files total. Structural and browser CI passed on a76d35a.
 - Kept inscription, acquisition, archaeological phase and creation dates distinct; preserved disputed attributions.
 
 ## 2026-12-06 — R00-015 broader second layer

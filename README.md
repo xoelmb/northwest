@@ -45,4 +45,4 @@ R00-014 visual result: all 37 currently approved visual references have acquired
 
 R00-015: 15 more documented works, 32 new subtopics, 41 visual references. See [R00-015](research/batches/R00-015.md).
 
-R00-016: 243 works, 108 main themes, 151 specialized subtopics, 68 expanded branches, 44 individually reviewed visual references; 41 previously archived files. [Batch evidence](research/batches/R00-016.md).
+R00-016: 243 works, 108 main themes, 151 specialized subtopics, 68 expanded branches, 44 individually reviewed visual references; all 44 preview files permanently preserved with checksums and credits. [Batch evidence](research/batches/R00-016.md).
