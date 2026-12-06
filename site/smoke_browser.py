@@ -50,6 +50,19 @@ with sync_playwright() as p:
         assert not errors,errors
         page.evaluate("window.scrollTo(0,0)")
         page.screenshot(path=str(out/(label+".png")),full_page=False)
+        page.goto((ROOT/"docs"/"map.html").as_uri(),wait_until="load")
+        expect(page.locator(".era")).to_have_count(page.evaluate("window.NORTHWEST_MAP.nodes.filter(n=>n.parent===\"northwest\").length"))
+        page.locator("#map-search").fill("pintura barroca")
+        expect(page.locator("#baroque-paint")).to_be_visible()
+        expect(page.locator("#baroque-paint").locator(".gap-text")).to_contain_text("Sen obras")
+        page.locator("#map-reset").click()
+        page.locator("#map-filter").select_option("empty")
+        assert page.locator(".topic").count()>0
+        page.locator("#expand-all").click()
+        expect(page.locator("#baroque-paint")).to_be_visible()
+        page.locator("#collapse-all").click()
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"),"Map horizontal overflow"
+        assert not errors,errors
         context.close()
     browser.close()
 print("Browser smoke: desktop and mobile interactions passed (network blocked).")

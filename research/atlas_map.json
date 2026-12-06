@@ -1,0 +1,4814 @@
+{
+  "version": "0.1",
+  "title": "Primeira capa / Mapa de investigación",
+  "note": "Árbore de navegación provisional. Non é unha ontoloxía histórica exclusiva. Os exemplos son pistas de investigación, non novos rexistros catalogados. As obras enlazadas proceden do corpus existente. Os límites de época son orientativos; ramas transversais non teñen orde temporal única.",
+  "sources": {
+    "culture": {
+      "name": "Cultura de Galicia — Historia da cultura galega",
+      "url": "https://www.cultura.gal/gl/historia-cultura-galega",
+      "accessed_on": "2026-12-06"
+    },
+    "egu": {
+      "name": "Enciclopedia Galega Universal — Galicia",
+      "url": "https://egu.xunta.gal/es/termo/128916",
+      "accessed_on": "2026-12-06"
+    },
+    "egu-sculpt": {
+      "name": "Enciclopedia Galega Universal — Escultura",
+      "url": "https://egu.xunta.gal/es/termo/121737/escultura",
+      "accessed_on": "2026-12-06"
+    },
+    "egu-arch": {
+      "name": "Enciclopedia Galega Universal — Arquitectura",
+      "url": "https://egu.xunta.gal/es/termo/78511",
+      "accessed_on": "2026-12-06"
+    },
+    "egu-contemp": {
+      "name": "Enciclopedia Galega Universal — Contemporáneo",
+      "url": "https://egu.xunta.gal/es/termo/104736/contemporaneo",
+      "accessed_on": "2026-12-06"
+    },
+    "ourense": {
+      "name": "Museo Arqueolóxico Provincial de Ourense — Colección",
+      "url": "https://museos.xunta.gal/es/museos/museo-arqueoloxico-provincial-ourense",
+      "accessed_on": "2026-12-06"
+    },
+    "ourense-sculpt": {
+      "name": "Museo Arqueolóxico Provincial de Ourense — Escolma de escultura",
+      "url": "https://museos.xunta.gal/es/arqueoloxico-ourense/salas",
+      "accessed_on": "2026-12-06"
+    },
+    "castrexa": {
+      "name": "Museo Arqueolóxico Provincial de Ourense — Plástica castrexa",
+      "url": "https://museos.xunta.gal/es/exposicion/plastica-castrexa",
+      "accessed_on": "2026-12-06"
+    },
+    "rock": {
+      "name": "Parque Arqueolóxico da Arte Rupestre — Área visitable",
+      "url": "https://paar.xunta.gal/es/exposicion/salas/area-arqueologica-visitable",
+      "accessed_on": "2026-12-06"
+    },
+    "santome": {
+      "name": "Museo Arqueolóxico de Ourense — Santomé",
+      "url": "https://museos.xunta.gal/es/exposicion/santome-conjunto-arqueologico-natural",
+      "accessed_on": "2026-12-06"
+    },
+    "celanova": {
+      "name": "Vázquez Rozas — Análise construtiva de S. Miguel de Celanova",
+      "url": "https://revistas.uvigo.es/index.php/mns/article/view/3151",
+      "accessed_on": "2026-12-06"
+    },
+    "cathedral": {
+      "name": "Museo Catedral de Santiago — Colección permanente",
+      "url": "https://www.museocatedraldesantiago.gal/es/coleccion-permanente-es/",
+      "accessed_on": "2026-12-06"
+    },
+    "cathedral-paint": {
+      "name": "Fundación Catedral — Historia Pinxit",
+      "url": "https://www.museocatedraldesantiago.gal/es/historia-pinxit-presentacion-es/",
+      "accessed_on": "2026-12-06"
+    },
+    "cathedral-gold": {
+      "name": "Museo Catedral — Orfebrería e artes decorativas",
+      "url": "https://www.museocatedraldesantiago.gal/es/orfebreria-y-artes-decorativas/",
+      "accessed_on": "2026-12-06"
+    },
+    "cathedral-treasure": {
+      "name": "Museo Catedral — Tesouro",
+      "url": "https://www.museocatedraldesantiago.gal/es/tesoro/",
+      "accessed_on": "2026-12-06"
+    },
+    "cathedral-archive": {
+      "name": "Catedral — Arquivo, biblioteca e visitas",
+      "url": "https://catedraldesantiago.es/visitas/",
+      "accessed_on": "2026-12-06"
+    },
+    "mendicant": {
+      "name": "UDC — Arquitectura das ordes mendicantes en Galicia",
+      "url": "https://portalinvestigacion.udc.gal/documentos/5d1df65729995204f766920a",
+      "accessed_on": "2026-12-06"
+    },
+    "baroque": {
+      "name": "Iván Rega Castro — Barroco aportuguesado, Quintana",
+      "url": "https://revistas.usc.gal/index.php/quintana/article/view/668",
+      "accessed_on": "2026-12-06"
+    },
+    "baroque-paint": {
+      "name": "Monterroso Montero — La pintura barroca en Galicia: 1620–1750, USC",
+      "url": "https://investigacion.usc.es/documentos/5d1df66529995204f766ace8",
+      "accessed_on": "2026-12-06"
+    },
+    "mba19": {
+      "name": "Museo de Belas Artes da Coruña — Colección do século XIX",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/salas/la-coleccion-del-siglo-xix",
+      "accessed_on": "2026-12-06"
+    },
+    "mba-reg": {
+      "name": "Museo de Belas Artes — Pintura galega do XIX e principios do XX",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/salas/pintura-gallega-del-xix-y-principios-del-xx",
+      "accessed_on": "2026-12-06"
+    },
+    "mba20": {
+      "name": "Museo de Belas Artes — O século XX",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/salas/el-siglo-xx",
+      "accessed_on": "2026-12-06"
+    },
+    "mba-themes": {
+      "name": "Museo de Belas Artes — Temas da colección",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/temas/temas-de-la-coleccion",
+      "accessed_on": "2026-12-06"
+    },
+    "mba-gal": {
+      "name": "Museo de Belas Artes — A arte galega no museo",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/temas/temas-de-la-coleccion/el-arte-gallego-en-el-museo",
+      "accessed_on": "2026-12-06"
+    },
+    "maside": {
+      "name": "Decreto BIC Museo Carlos Maside e colección (2025)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-19106",
+      "accessed_on": "2026-12-06"
+    },
+    "asorey": {
+      "name": "Museo de Belas Artes — Francisco Asorey",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/autores/asorey-francisco",
+      "accessed_on": "2026-12-06"
+    },
+    "novoa": {
+      "name": "Museo de Belas Artes — Leopoldo Nóvoa",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/autores/novoa-garcia-leopoldo",
+      "accessed_on": "2026-12-06"
+    },
+    "ferrol": {
+      "name": "Turismo de Ferrol — Ruta do modernismo",
+      "url": "https://visitferrol.com/ruta-del-modernismo/",
+      "accessed_on": "2026-12-06"
+    },
+    "docomomo30": {
+      "name": "DOCOMOMO — Arquitectura racionalista en Galicia nos anos trinta",
+      "url": "https://docomomoiberico.com/tesis/la-composicion-arquitectonica-racionalista-en-galicia-forma-de-la-arquitectura-gallega-de-los-anos-treinta/",
+      "accessed_on": "2026-12-06"
+    },
+    "modern-arch": {
+      "name": "Arquia — Recuperación da modernidade na arquitectura galega",
+      "url": "https://centro-documentacion.arquia.es/es/tesis/la-recuperacion-de-la-modernidad-en-la-arquitectura-gallega",
+      "accessed_on": "2026-12-06"
+    },
+    "docomomo": {
+      "name": "DOCOMOMO — O oco de fachada na arquitectura moderna galega",
+      "url": "https://docomomoiberico.com/en/thesis/el-hueco-de-fachada-en-la-arquitectura-moderna-de-galicia/",
+      "accessed_on": "2026-12-06"
+    },
+    "laboratory": {
+      "name": "Río Vázquez — El Laboratorio de Formas de Galicia, ZARCH",
+      "url": "https://papiro.unizar.es/ojs/index.php/zarch/es/article/view/9185",
+      "accessed_on": "2026-12-06"
+    },
+    "sargadelos": {
+      "name": "Museo de Belas Artes — Sargadelos",
+      "url": "https://museobelasartescoruna.xunta.gal/es/a-barca-de-caronte/sargadelos",
+      "accessed_on": "2026-12-06"
+    },
+    "diaz": {
+      "name": "Isaac Díaz Pardo — Laboratorio de Formas",
+      "url": "https://www.isaacdiazpardo.gal/es/laboratorio-de-formas",
+      "accessed_on": "2026-12-06"
+    },
+    "seoane": {
+      "name": "Fundación Luís Seoane — Identidade, memoria histórica e movementos sociais",
+      "url": "https://fundacionluisseoane.gal/es/exposiciones/luis-seoane/",
+      "accessed_on": "2026-12-06"
+    },
+    "acisclo": {
+      "name": "Museo de Pontevedra — Acisclo en 66 obras",
+      "url": "https://museo.depo.gal/es/-/exposicion-acisclo-manzano",
+      "accessed_on": "2026-12-06"
+    },
+    "atlantica": {
+      "name": "Enciclopedia Galega Universal — Atlántica",
+      "url": "https://egu.xunta.gal/es/termo/80212/atlantica",
+      "accessed_on": "2026-12-06"
+    },
+    "pacheco": {
+      "name": "Concello de Vigo — Arquivo fotográfico Pacheco",
+      "url": "https://hoxe.vigo.org/conecenos/m_pacheco.php?lang=cas",
+      "accessed_on": "2026-12-06"
+    },
+    "cgac": {
+      "name": "Museos de Galicia — CGAC",
+      "url": "https://museos.xunta.gal/es/cgac",
+      "accessed_on": "2026-12-06"
+    },
+    "cgac25": {
+      "name": "Cultura de Galicia — Colección CGAC 25",
+      "url": "https://www.cultura.gal/es/nova/45229/la-muestra-coleccion-cgac-25-recorre-el-primer-cuarto-de-siglo-de-historia-del-museo",
+      "accessed_on": "2026-12-06"
+    },
+    "cgac-media": {
+      "name": "CGAC — Releer la colección",
+      "url": "https://cgac.xunta.gal/es/exposiciones/releer-la-coleccion",
+      "accessed_on": "2026-12-06"
+    },
+    "cgac-shows": {
+      "name": "CGAC — Exposicións",
+      "url": "https://cgac.xunta.gal/es/exposiciones",
+      "accessed_on": "2026-12-06"
+    },
+    "cgac-artists": {
+      "name": "Turismo de Santiago — CGAC, artistas e exposicións",
+      "url": "https://www.santiagoturismo.com/galeria-fotografica/cgac-centro-galego-de-arte-contemporanea",
+      "accessed_on": "2026-12-06"
+    },
+    "misha": {
+      "name": "Museos de Galicia — Misha Bies Golas",
+      "url": "https://museos.xunta.gal/es/exposicion/misha-bies-golas",
+      "accessed_on": "2026-12-06"
+    },
+    "colectiva": {
+      "name": "A Colectiva — Asociación Profesional de Artistas de Galicia",
+      "url": "https://acolectiva.org/",
+      "accessed_on": "2026-12-06"
+    },
+    "women": {
+      "name": "Consello da Cultura Galega — Mulleres e artes visuais (índice indexado)",
+      "url": "https://consellodacultura.gal/monografias-tematicas/monografia.php?m=10496",
+      "accessed_on": "2026-12-06"
+    },
+    "pobo": {
+      "name": "Museos de Galicia — Museo do Pobo Galego",
+      "url": "https://museos.xunta.gal/es/museos/museo-do-pobo-galego",
+      "accessed_on": "2026-12-06"
+    },
+    "pobo-weave": {
+      "name": "Museo do Pobo Galego — Tecido",
+      "url": "https://webantiga.museodopobo.gal/web/expo-sala-oficios-tecedeiras.php?lang=es",
+      "accessed_on": "2026-12-06"
+    },
+    "pobo-sea": {
+      "name": "Museo do Pobo Galego — O mar",
+      "url": "https://webantiga.museodopobo.gal/web/expo-sala-mar.php?lang=es",
+      "accessed_on": "2026-12-06"
+    },
+    "afundacion": {
+      "name": "Afundación — Colección de arte",
+      "url": "https://bus.afundacion.org/es/coleccion",
+      "accessed_on": "2026-12-06"
+    },
+    "record:dombate": {
+      "name": "Dolmen de Dombate",
+      "url": "https://www.dacoruna.gal/patrimonio/dolmen-dombate",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:torques-lugo": {
+      "name": "Torques de Burela",
+      "url": "https://www.museolugo.org/documentos.asp?id=469&mat=12",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:torques-date": {
+      "name": "Torques de Burela, el tesoro de la Provincia",
+      "url": "https://turismo.deputacionlugo.gal/es/conece/lugoinedito/torques",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:boveda": {
+      "name": "Conservation at Santa Eulalia de Bóveda",
+      "url": "https://www.cultura.gal/es/nova/116418",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:bande": {
+      "name": "Lugares para descubrir: Santa Comba",
+      "url": "https://concellobande.com/es_es/lugares-para-descubrir/",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:portico": {
+      "name": "Pórtico de la Gloria",
+      "url": "https://catedraldesantiago.es/portico-de-la-gloria/",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:betanzos-san-francisco": {
+      "name": "Iglesia y Convento de San Francisco",
+      "url": "https://mapas.betanzos.es/es/patrimonio-religioso/resource/iglesia-y-convento-de-san-francisco",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:vilar-donas-murals": {
+      "name": "Pinturas murais da cabeceira de Vilar de Donas",
+      "url": "https://www.cultura.gal/es/node/41368",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:rubias-murals": {
+      "name": "Pinturas murais de Santiago de Rubiás",
+      "url": "https://www.cultura.gal/es/nova/1715/xesus-vazquez-abad-asiste-al-nombramiento-de-los-jueces-honorarios-del-couto-mixto-en-la-iglesia-de-santiago-de-rubias-en-ourense",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:monforte-bic": {
+      "name": "Decreto 41/2021, BIC Colegio de Nuestra Señora de la Antigua",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-7133",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:moraime-murals": {
+      "name": "Pinturas murais de San Xiao de Moraime",
+      "url": "https://www.cultura.gal/es/restauracion-pinturas-murales-iglesia-monasterio-san-xiao-moraime",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:vilares-murals": {
+      "name": "Pinturas murais de San Vicenzo dos Vilares",
+      "url": "https://www.cultura.gal/es/nova/105021",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:arante-murals": {
+      "name": "Pinturas murais do santuario de Arante",
+      "url": "https://www.cultura.gal/es/nova/84632/a-xunta-inicia-as-obras-de-restauracion-do-santuario-de-arante-en-ribadeo-cun-investimento-de-preto-de-185.000-euros",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:pombeiro-murals": {
+      "name": "Pinturas murais de San Vicenzo de Pombeiro",
+      "url": "https://www.cultura.gal/es/nova/74371",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:nogueira-murals": {
+      "name": "Pinturas murais de Santa María de Nogueira",
+      "url": "https://www.cultura.gal/es/node/110937",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:atan-murals": {
+      "name": "Pinturas murais de Santo Estevo de Atán",
+      "url": "https://www.cultura.gal/es/node/110937",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:obradoiro": {
+      "name": "Facade of the Obradoiro",
+      "url": "https://artsandculture.google.com/asset/fachada-del-obradoiro-0001-y-0002/kwFW-RjKMsNsrQ",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:plate-892": {
+      "name": "Plato, inventory 892",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/plato",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:plate-4024": {
+      "name": "Plato, inventory 4024",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/plato-4",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mba-5292": {
+      "name": "La dama del papagayo — 5292",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/la-dama-del-papagayo",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mba-6360": {
+      "name": "Ofelia aldeana — 6360",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/ofelia-aldeana",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mba-639": {
+      "name": "Mujer saliendo del baño — 639",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/mujer-saliendo-del-bano",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:ribadeo-indiano": {
+      "name": "Legado indiano",
+      "url": "https://turismoribadeo.gal/descubre-ribadeo/legado-indiano/",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:hispanic-anderson": {
+      "name": "Collection highlights",
+      "url": "https://hispanicsociety.org/es/",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mba-4926": {
+      "name": "Desnudo de niña con los brazos cruzados — 4926",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/desnudo-de-nina-con-los-brazos-cruzados",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mba-3424": {
+      "name": "Retrato de Doña Herminia Rodríguez-Borrell Feijóo — 3424",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/retrato-de-dona-herminia-rodriguez-borrell-feijoo",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mallo-mba-bio": {
+      "name": "Mallo, Maruja",
+      "url": "https://museobelasartescoruna.xunta.gal/es/coleccion/autores/mallo-maruja",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:mallo-mrs": {
+      "name": "Maruja Mallo: Máscara y compás",
+      "url": "https://www.museoreinasofia.es/prensa/nota-de-prensa/maruja-mallo-mascara-y-compas-redescubre-en-el-reina-sofia-una-de-las-figuras/",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:cgac-page1": {
+      "name": "Collection listing page 1",
+      "url": "https://cgac.xunta.gal/en/node?page=1",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:palloza-sesto": {
+      "name": "Palloza Casa do Sesto",
+      "url": "https://museos.xunta.gal/gl/museos/palloza-casa-do-sesto",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:gundivos": {
+      "name": "Rectoral de Gundivós",
+      "url": "https://rectoraldegundivos.es/",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:encaixe": {
+      "name": "Museo del Encaje de Camariñas",
+      "url": "https://guia.turismocamarinas.net/es/etapa-camarinas-muxia_296/resource/r/museo-del-encaje-de-camariNas",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    },
+    "record:cesteria-cebreiro": {
+      "name": "Cestería en el Camino, III Encuentro",
+      "url": "https://museos.xunta.gal/es/exposicion/cesteria-camino-0",
+      "accessed_on": "2026-12-06",
+      "note": "Fonte do corpus previo; non reauditada neste lote."
+    }
+  },
+  "nodes": [
+    {
+      "id": "northwest",
+      "parent": null,
+      "kind": "root",
+      "label": "Cultura visual galega",
+      "time": "Da prehistoria á actualidade",
+      "scope": "Mapa de investigación aberto, non clasificación definitiva.",
+      "order": 0
+    },
+    {
+      "id": "prehistory",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Prehistoria e primeiras formas",
+      "time": "Paleolítico–Neolítico",
+      "scope": "Materialidade, representación e arquitecturas funerarias antes da escritura.",
+      "order": 1,
+      "track": "chronological"
+    },
+    {
+      "id": "palaeo",
+      "parent": "prehistory",
+      "kind": "period",
+      "label": "Paleolítico e primeiros obxectos",
+      "time": "Paleolítico",
+      "scope": "Utillaxe tallada, obxectos e posibles representacións; distinguir tecnoloxía de produción artística.",
+      "order": 1,
+      "source_ids": [
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "palaeo-example-1",
+          "kind": "collection",
+          "label": "Colección paleolítica de Ourense",
+          "status": "lead"
+        },
+        {
+          "id": "palaeo-example-2",
+          "kind": "theme",
+          "label": "Forma e función da pedra",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "megalith",
+      "parent": "prehistory",
+      "kind": "tradition",
+      "label": "Megalitismo atlántico",
+      "time": "Neolítico",
+      "scope": "Mámoas, cámaras funerarias e tratamento visual dos ortóstatos.",
+      "order": 2,
+      "source_ids": [
+        "culture",
+        "record:dombate"
+      ],
+      "examples": [
+        {
+          "id": "megalith-example-1",
+          "kind": "work",
+          "label": "Dolmen de Dombate",
+          "status": "lead"
+        },
+        {
+          "id": "megalith-example-2",
+          "kind": "theme",
+          "label": "Pintura e gravado megalítico",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:dombate"
+      ],
+      "cross_links": [
+        "stone"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "bronze",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Calcolítico e Idade do Bronce",
+      "time": "III–II milenios a.C. (orientativo)",
+      "scope": "Arte rupestre e novas formas materiais; cronoloxías a precisar por xacemento.",
+      "order": 2,
+      "track": "chronological"
+    },
+    {
+      "id": "rockart",
+      "parent": "bronze",
+      "kind": "tradition",
+      "label": "Arte rupestre galega",
+      "time": "Prehistoria recente",
+      "scope": "Gravados sobre pedra, motivos e escenas, distribución e funcións discutidas.",
+      "order": 1,
+      "source_ids": [
+        "rock"
+      ],
+      "examples": [
+        {
+          "id": "rockart-example-1",
+          "kind": "place",
+          "label": "Campo Lameiro",
+          "status": "lead"
+        },
+        {
+          "id": "rockart-example-2",
+          "kind": "work",
+          "label": "Laxe dos Carballos",
+          "status": "lead"
+        },
+        {
+          "id": "rockart-example-3",
+          "kind": "work",
+          "label": "Outeiro dos Cogoludos",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "ornament"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "bronze-statues",
+      "parent": "bronze",
+      "kind": "medium",
+      "label": "Estelas e estatuas-menhir",
+      "time": "Idade do Bronce",
+      "scope": "Representacións antropomorfas e marcas de prestixio.",
+      "order": 2,
+      "source_ids": [
+        "ourense-sculpt"
+      ],
+      "examples": [
+        {
+          "id": "bronze-statues-example-1",
+          "kind": "work",
+          "label": "Estatua-menhir da Pedra Alta",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "bronze-metal",
+      "parent": "bronze",
+      "kind": "medium",
+      "label": "Metalurxia, xoiería e obxectos de prestixio",
+      "time": "Idade do Bronce",
+      "scope": "Bronce, ouro e circulación de formas; revisar tipoloxías e cronoloxías.",
+      "order": 3,
+      "source_ids": [
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "bronze-metal-example-1",
+          "kind": "theme",
+          "label": "Machados e armas cerimoniais",
+          "status": "lead"
+        },
+        {
+          "id": "bronze-metal-example-2",
+          "kind": "theme",
+          "label": "Tesouros e adornos",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "iron",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Cultura castrexa",
+      "time": "Idade do Ferro–romanización",
+      "scope": "Asentamentos, arte e cultura material do noroeste peninsular; non unha etnia estética homoxénea.",
+      "order": 3,
+      "track": "chronological"
+    },
+    {
+      "id": "castro-build",
+      "parent": "iron",
+      "kind": "tradition",
+      "label": "Arquitectura e urbanismo castrexos",
+      "time": "Idade do Ferro",
+      "scope": "Organización dos poboados, muros e dispositivos construtivos.",
+      "order": 1,
+      "source_ids": [
+        "culture",
+        "santome"
+      ],
+      "examples": [
+        {
+          "id": "castro-build-example-1",
+          "kind": "place",
+          "label": "Santomé",
+          "status": "lead"
+        },
+        {
+          "id": "castro-build-example-2",
+          "kind": "place",
+          "label": "San Cibrao de Las",
+          "status": "lead"
+        },
+        {
+          "id": "castro-build-example-3",
+          "kind": "place",
+          "label": "Castromao",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "stone",
+        "vernacular-building"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "castro-sculpt",
+      "parent": "iron",
+      "kind": "style",
+      "label": "Plástica castrexa en pedra",
+      "time": "Idade do Ferro tardía",
+      "scope": "Figuración, guerreiros, sedentes, ornamento arquitectónico e relacións formais.",
+      "order": 2,
+      "source_ids": [
+        "castrexa",
+        "ourense-sculpt"
+      ],
+      "examples": [
+        {
+          "id": "castro-sculpt-example-1",
+          "kind": "work",
+          "label": "Guerreiros galaicos",
+          "status": "lead"
+        },
+        {
+          "id": "castro-sculpt-example-2",
+          "kind": "work",
+          "label": "Trisquel calado de Castromao",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "ornament"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "castro-gold",
+      "parent": "iron",
+      "kind": "medium",
+      "label": "Orfebrería castrexa",
+      "time": "Idade do Ferro",
+      "scope": "Torques, adornos e técnicas de filigrana; investigar uso e circulación.",
+      "order": 3,
+      "source_ids": [
+        "castrexa",
+        "record:torques-lugo",
+        "record:torques-date"
+      ],
+      "examples": [
+        {
+          "id": "castro-gold-example-1",
+          "kind": "work",
+          "label": "Torques de Burela",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:torques-burela"
+      ],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "castro-pottery",
+      "parent": "iron",
+      "kind": "tradition",
+      "label": "Cerámica e metalurxia castrexas",
+      "time": "Idade do Ferro",
+      "scope": "Recipientes, patróns decorativos e obxectos de uso.",
+      "order": 4,
+      "source_ids": [
+        "castrexa",
+        "santome"
+      ],
+      "examples": [
+        {
+          "id": "castro-pottery-example-1",
+          "kind": "theme",
+          "label": "Cerámica decorada",
+          "status": "lead"
+        },
+        {
+          "id": "castro-pottery-example-2",
+          "kind": "theme",
+          "label": "Elementos de bronce",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "clay"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "roman",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Gallaecia romana e Antigüidade tardía",
+      "time": "s. II a.C.–s. VI d.C. (orientativo)",
+      "scope": "Romanización gradual, formas locais, relixión e transformación do territorio.",
+      "order": 4,
+      "track": "chronological"
+    },
+    {
+      "id": "roman-building",
+      "parent": "roman",
+      "kind": "tradition",
+      "label": "Arquitectura, enxeñaría e urbanismo romano",
+      "time": "Época romana",
+      "scope": "Cidade, infraestruturas e espazos domésticos.",
+      "order": 1,
+      "source_ids": [
+        "culture",
+        "santome"
+      ],
+      "examples": [
+        {
+          "id": "roman-building-example-1",
+          "kind": "work",
+          "label": "Muralla de Lugo",
+          "status": "lead"
+        },
+        {
+          "id": "roman-building-example-2",
+          "kind": "work",
+          "label": "Torre de Hércules",
+          "status": "lead"
+        },
+        {
+          "id": "roman-building-example-3",
+          "kind": "place",
+          "label": "Santomé",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "roman-wall",
+      "parent": "roman",
+      "kind": "medium",
+      "label": "Pintura mural e mosaico",
+      "time": "Época romana e tardía",
+      "scope": "Decoración de interiores e cronoloxía discutida de determinados conxuntos.",
+      "order": 2,
+      "source_ids": [
+        "santome",
+        "record:boveda"
+      ],
+      "examples": [
+        {
+          "id": "roman-wall-example-1",
+          "kind": "work",
+          "label": "Santa Eulalia de Bóveda",
+          "status": "lead"
+        },
+        {
+          "id": "roman-wall-example-2",
+          "kind": "theme",
+          "label": "Mosaico galaicorromano",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:boveda"
+      ],
+      "cross_links": [
+        "mural-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "roman-sculpt",
+      "parent": "roman",
+      "kind": "medium",
+      "label": "Escultura, epigrafía e bronces",
+      "time": "Época romana",
+      "scope": "Iconografía, inscricións e pequenos bronces.",
+      "order": 3,
+      "source_ids": [
+        "ourense-sculpt",
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "roman-sculpt-example-1",
+          "kind": "work",
+          "label": "Mercurio de Vilar de Barrio",
+          "status": "lead"
+        },
+        {
+          "id": "roman-sculpt-example-2",
+          "kind": "work",
+          "label": "Tábula de hospitalidade de Castromao",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "late-antique",
+      "parent": "roman",
+      "kind": "period",
+      "label": "Cristianismo antigo e mundo suevo",
+      "time": "Antigüidade tardía",
+      "scope": "Transición das materialidades e primeiras arquitecturas cristiás; clasificar con cautela.",
+      "order": 4,
+      "source_ids": [
+        "ourense",
+        "culture"
+      ],
+      "examples": [
+        {
+          "id": "late-antique-example-1",
+          "kind": "theme",
+          "label": "Epigrafía cristiá",
+          "status": "lead"
+        },
+        {
+          "id": "late-antique-example-2",
+          "kind": "theme",
+          "label": "Arte e cultura material sueva",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "early-christian"
+      ],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "early-medieval",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Alta Idade Media",
+      "time": "s. VI–XI (orientativo)",
+      "scope": "Cristianismo, mosteiros e formas prerrománicas; transicións non lineais.",
+      "order": 5,
+      "track": "chronological"
+    },
+    {
+      "id": "early-christian",
+      "parent": "early-medieval",
+      "kind": "style",
+      "label": "Arquitectura prerrománica",
+      "time": "s. VII–X",
+      "scope": "Espazos abovedados, tradición construtiva e diferentes filiacións.",
+      "order": 1,
+      "source_ids": [
+        "ourense",
+        "record:bande"
+      ],
+      "examples": [
+        {
+          "id": "early-christian-example-1",
+          "kind": "work",
+          "label": "Santa Comba de Bande",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:santa-comba"
+      ],
+      "cross_links": [
+        "late-antique"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "mozarabic",
+      "parent": "early-medieval",
+      "kind": "style",
+      "label": "Influencias mozárabes e arte de repoboación",
+      "time": "s. X",
+      "scope": "Formas de filiación islámica e tradición construtiva local.",
+      "order": 2,
+      "source_ids": [
+        "celanova"
+      ],
+      "examples": [
+        {
+          "id": "mozarabic-example-1",
+          "kind": "work",
+          "label": "San Miguel de Celanova",
+          "status": "lead"
+        },
+        {
+          "id": "mozarabic-example-2",
+          "kind": "person",
+          "label": "San Rosendo (promotor)",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "early-metal",
+      "parent": "early-medieval",
+      "kind": "medium",
+      "label": "Artes suntuarias e obxecto litúrxico",
+      "time": "Alta Idade Media",
+      "scope": "Cruces, reliquias e obxectos que atravesan o período; datar peza por peza.",
+      "order": 3,
+      "source_ids": [
+        "cathedral-treasure",
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "early-metal-example-1",
+          "kind": "work",
+          "label": "Cruz de Ordoño II",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "romanesque",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Románico",
+      "time": "finais s. XI–s. XIII (solapado)",
+      "scope": "O Camiño, o monacato e as redes de obra transforman a arquitectura e a escultura.",
+      "order": 6,
+      "track": "chronological"
+    },
+    {
+      "id": "romanesque-compostela",
+      "parent": "romanesque",
+      "kind": "school",
+      "label": "Obradoiros composteláns e Mestre Mateo",
+      "time": "s. XI–XIII",
+      "scope": "Construción e escultura da catedral, obradoiros e proxección.",
+      "order": 1,
+      "source_ids": [
+        "egu",
+        "cathedral",
+        "record:portico"
+      ],
+      "examples": [
+        {
+          "id": "romanesque-compostela-example-1",
+          "kind": "person",
+          "label": "Mestre Mateo",
+          "status": "lead"
+        },
+        {
+          "id": "romanesque-compostela-example-2",
+          "kind": "work",
+          "label": "Pórtico da Gloria",
+          "time": "Inscrición de 1188",
+          "sort_year": 1188,
+          "status": "lead"
+        },
+        {
+          "id": "romanesque-compostela-example-3",
+          "kind": "work",
+          "label": "Coro pétreo",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:portico-gloria"
+      ],
+      "cross_links": [
+        "stone"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "romanesque-rural",
+      "parent": "romanesque",
+      "kind": "tradition",
+      "label": "Románico rural e monástico",
+      "time": "s. XI–XIII",
+      "scope": "Igrexas e cenobios, programas de capiteis, canzorros e portadas.",
+      "order": 2,
+      "source_ids": [
+        "egu"
+      ],
+      "examples": [
+        {
+          "id": "romanesque-rural-example-1",
+          "kind": "place",
+          "label": "San Martiño de Mondoñedo",
+          "status": "lead"
+        },
+        {
+          "id": "romanesque-rural-example-2",
+          "kind": "place",
+          "label": "San Antoíño de Toques",
+          "status": "lead"
+        },
+        {
+          "id": "romanesque-rural-example-3",
+          "kind": "theme",
+          "label": "Mosteiros e igrexas parroquiais",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "romanesque-books",
+      "parent": "romanesque",
+      "kind": "medium",
+      "label": "Miniatura e manuscrito iluminado",
+      "time": "Idade Media central",
+      "scope": "Imaxe, texto e memoria institucional.",
+      "order": 3,
+      "source_ids": [
+        "cathedral-paint",
+        "cathedral-archive"
+      ],
+      "examples": [
+        {
+          "id": "romanesque-books-example-1",
+          "kind": "work",
+          "label": "Tumbo A",
+          "status": "lead"
+        },
+        {
+          "id": "romanesque-books-example-2",
+          "kind": "work",
+          "label": "Códice Calixtino",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "book"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "romanesque-civil",
+      "parent": "romanesque",
+      "kind": "medium",
+      "label": "Arquitectura civil e artes do poder",
+      "time": "Idade Media central",
+      "scope": "Pazos e arquitectura institucional vinculados á cidade medieval.",
+      "order": 4,
+      "source_ids": [
+        "cathedral"
+      ],
+      "examples": [
+        {
+          "id": "romanesque-civil-example-1",
+          "kind": "work",
+          "label": "Pazo de Xelmírez",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "romanesque-polychrome",
+      "parent": "romanesque",
+      "kind": "medium",
+      "label": "Policromía e imaxinería románicas",
+      "time": "s. XI–XIII",
+      "scope": "Revisión de materiais, pigmentos e restauración; non asumir pedra espida orixinal.",
+      "order": 5,
+      "source_ids": [
+        "cathedral"
+      ],
+      "examples": [
+        {
+          "id": "romanesque-polychrome-example-1",
+          "kind": "theme",
+          "label": "Escultura policromada",
+          "status": "lead"
+        },
+        {
+          "id": "romanesque-polychrome-example-2",
+          "kind": "theme",
+          "label": "Restos de pintura mural",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "mural-line"
+      ],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "gothic",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Gótico e Baixa Idade Media",
+      "time": "s. XIII–XV (solapado)",
+      "scope": "Ordes mendicantes, cidades, escultura funeraria e novas imaxes devocionais.",
+      "order": 7,
+      "track": "chronological"
+    },
+    {
+      "id": "mendicant",
+      "parent": "gothic",
+      "kind": "school",
+      "label": "Arquitectura mendicante",
+      "time": "s. XIII–XV",
+      "scope": "Conventos franciscanos e dominicos, tipoloxías e deseño espacial.",
+      "order": 1,
+      "source_ids": [
+        "mendicant"
+      ],
+      "examples": [
+        {
+          "id": "mendicant-example-1",
+          "kind": "place",
+          "label": "San Francisco de Ourense",
+          "status": "lead"
+        },
+        {
+          "id": "mendicant-example-2",
+          "kind": "place",
+          "label": "San Francisco de Pontevedra",
+          "status": "lead"
+        },
+        {
+          "id": "mendicant-example-3",
+          "kind": "place",
+          "label": "San Francisco de Betanzos",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "gothic-tombs",
+      "parent": "gothic",
+      "kind": "medium",
+      "label": "Escultura funeraria e devocional",
+      "time": "s. XIV–XV",
+      "scope": "Sepulcros, relevos, xacentes e repertorios de igrexa.",
+      "order": 2,
+      "source_ids": [
+        "egu-sculpt",
+        "record:betanzos-san-francisco"
+      ],
+      "examples": [
+        {
+          "id": "gothic-tombs-example-1",
+          "kind": "work",
+          "label": "Sepulcro de Fernán Pérez de Andrade",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:sepulcro-andrade"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "gothic-wall",
+      "parent": "gothic",
+      "kind": "medium",
+      "label": "Pintura mural gótica e tardogótica",
+      "time": "s. XIV–XVI",
+      "scope": "Ciclos pictóricos de igrexas, cronoloxía e narración relixiosa.",
+      "order": 3,
+      "source_ids": [
+        "cathedral-paint",
+        "record:vilar-donas-murals",
+        "record:rubias-murals"
+      ],
+      "examples": [
+        {
+          "id": "gothic-wall-example-1",
+          "kind": "work",
+          "label": "Vilar de Donas",
+          "time": "1434",
+          "sort_year": 1434,
+          "status": "lead"
+        },
+        {
+          "id": "gothic-wall-example-2",
+          "kind": "work",
+          "label": "Santiago de Rubiás",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:vilar-donas-murals",
+        "work:rubias-murals"
+      ],
+      "cross_links": [
+        "mural-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "gothic-gold",
+      "parent": "gothic",
+      "kind": "school",
+      "label": "Tesouro, orfebrería e imaxe de peregrinación",
+      "time": "Baixa Idade Media",
+      "scope": "Devoción, doazóns e pezas de circulación suprarrexional.",
+      "order": 4,
+      "source_ids": [
+        "cathedral-treasure",
+        "cathedral-gold"
+      ],
+      "examples": [
+        {
+          "id": "gothic-gold-example-1",
+          "kind": "collection",
+          "label": "Tesouro compostelán",
+          "status": "lead"
+        },
+        {
+          "id": "gothic-gold-example-2",
+          "kind": "theme",
+          "label": "Cruces e relicarios",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "late-medieval-paint",
+      "parent": "gothic",
+      "kind": "style",
+      "label": "Tradición hispanoflamenga e transición",
+      "time": "finais s. XV–s. XVI",
+      "scope": "Pintura sobre táboa, retablos e persistencias tardomedievais.",
+      "order": 5,
+      "source_ids": [
+        "cathedral-paint"
+      ],
+      "examples": [
+        {
+          "id": "late-medieval-paint-example-1",
+          "kind": "person",
+          "label": "Maestre Fadrique",
+          "status": "lead"
+        },
+        {
+          "id": "late-medieval-paint-example-2",
+          "kind": "person",
+          "label": "Pedro Noble",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "renaissance-paint"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renaissance",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Renacemento e manierismo",
+      "time": "s. XVI–comezos s. XVII",
+      "scope": "Recepción de formas italianizantes, continuidade gótica, encargos e obradoiros.",
+      "order": 8,
+      "track": "chronological"
+    },
+    {
+      "id": "renaissance-arch",
+      "parent": "renaissance",
+      "kind": "style",
+      "label": "Plateresco, clasicismo e herreriano",
+      "time": "s. XVI–XVII",
+      "scope": "Programas civís, relixiosos e educativos, con fases construtivas superpostas.",
+      "order": 1,
+      "source_ids": [
+        "egu",
+        "cathedral-archive",
+        "record:monforte-bic"
+      ],
+      "examples": [
+        {
+          "id": "renaissance-arch-example-1",
+          "kind": "work",
+          "label": "Hospital Real",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-arch-example-2",
+          "kind": "work",
+          "label": "Claustro da Catedral",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-arch-example-3",
+          "kind": "work",
+          "label": "Colexio de Fonseca",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-arch-example-4",
+          "kind": "work",
+          "label": "Colexio da Nosa Señora da Antiga",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:colexio-antiga"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renaissance-retablo",
+      "parent": "renaissance",
+      "kind": "school",
+      "label": "Retablística e escultura renacentistas",
+      "time": "s. XVI",
+      "scope": "Talla, arquitectura do retablo, imaxinería e autores itinerantes.",
+      "order": 2,
+      "source_ids": [
+        "egu-sculpt"
+      ],
+      "examples": [
+        {
+          "id": "renaissance-retablo-example-1",
+          "kind": "person",
+          "label": "Cornielles de Holanda",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-retablo-example-2",
+          "kind": "person",
+          "label": "Juan Bautista Celma",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "retablo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renaissance-paint",
+      "parent": "renaissance",
+      "kind": "medium",
+      "label": "Pintura renacentista e manierista",
+      "time": "s. XVI",
+      "scope": "Obradoiros, pintura de táboa e lenzo; separar encargos locais de obras importadas.",
+      "order": 3,
+      "source_ids": [
+        "cathedral-paint"
+      ],
+      "examples": [
+        {
+          "id": "renaissance-paint-example-1",
+          "kind": "person",
+          "label": "Sixto de Frisia",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-paint-example-2",
+          "kind": "person",
+          "label": "Juan Bautista Celma",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-paint-example-3",
+          "kind": "theme",
+          "label": "Capelas compostelás",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "late-medieval-paint"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renaissance-wall",
+      "parent": "renaissance",
+      "kind": "medium",
+      "label": "Pintura mural renacentista",
+      "time": "s. XVI",
+      "scope": "Ciclos parroquiais e monásticos, distintos niveis de conservación.",
+      "order": 4,
+      "source_ids": [
+        "record:moraime-murals",
+        "record:vilares-murals",
+        "record:arante-murals",
+        "record:pombeiro-murals",
+        "record:nogueira-murals",
+        "record:atan-murals"
+      ],
+      "examples": [
+        {
+          "id": "renaissance-wall-example-1",
+          "kind": "work",
+          "label": "Moraime",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-wall-example-2",
+          "kind": "work",
+          "label": "San Vicenzo dos Vilares",
+          "status": "lead"
+        },
+        {
+          "id": "renaissance-wall-example-3",
+          "kind": "work",
+          "label": "Arante",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:moraime-murals",
+        "work:vilares-murals",
+        "work:arante-murals",
+        "work:pombeiro-murals",
+        "work:nogueira-murals",
+        "work:atan-murals"
+      ],
+      "cross_links": [
+        "mural-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renaissance-gold",
+      "parent": "renaissance",
+      "kind": "school",
+      "label": "Escola de ourives composteláns",
+      "time": "s. XVI en diante",
+      "scope": "Consolidación de obradoiros e encargo litúrxico.",
+      "order": 5,
+      "source_ids": [
+        "cathedral-gold"
+      ],
+      "examples": [
+        {
+          "id": "renaissance-gold-example-1",
+          "kind": "collection",
+          "label": "Orfebrería da Catedral",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "baroque",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Barroco galego e rococó",
+      "time": "s. XVII–XVIII",
+      "scope": "Conxunción de arquitectura, retablo, escultura e pintura; múltiples centros.",
+      "order": 9,
+      "track": "chronological"
+    },
+    {
+      "id": "baroque-compostela",
+      "parent": "baroque",
+      "kind": "school",
+      "label": "Barroco compostelán",
+      "time": "s. XVII–XVIII",
+      "scope": "Fachadas, torres, volume e decoración arquitectónica, con distintas xeracións.",
+      "order": 1,
+      "source_ids": [
+        "egu",
+        "baroque",
+        "egu-sculpt",
+        "record:obradoiro"
+      ],
+      "examples": [
+        {
+          "id": "baroque-compostela-example-1",
+          "kind": "person",
+          "label": "Domingo de Andrade",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-compostela-example-2",
+          "kind": "person",
+          "label": "Fernando de Casas Novoa",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-compostela-example-3",
+          "kind": "person",
+          "label": "Simón Rodríguez",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-compostela-example-4",
+          "kind": "work",
+          "label": "Fachada do Obradoiro",
+          "time": "1738–1750",
+          "sort_year": 1738,
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:obradoiro"
+      ],
+      "cross_links": [
+        "stone"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "baroque-other",
+      "parent": "baroque",
+      "kind": "place",
+      "label": "Barroco monástico, rural e urbano",
+      "time": "s. XVII–XVIII",
+      "scope": "Comparar Compostela con outros centros, mosteiros e pazos; non reducir Galicia á capital.",
+      "order": 2,
+      "source_ids": [
+        "egu-sculpt",
+        "egu"
+      ],
+      "examples": [
+        {
+          "id": "baroque-other-example-1",
+          "kind": "place",
+          "label": "Celanova",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-other-example-2",
+          "kind": "place",
+          "label": "San Martiño Pinario",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-other-example-3",
+          "kind": "theme",
+          "label": "Pazos e xardíns",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "baroque-retablo",
+      "parent": "baroque",
+      "kind": "school",
+      "label": "Retablo dourado e imaxinería barroca",
+      "time": "s. XVII–XVIII",
+      "scope": "Escultura, talla e redes de talleres, incluídas relacións co norte de Portugal.",
+      "order": 3,
+      "source_ids": [
+        "egu-sculpt",
+        "baroque"
+      ],
+      "examples": [
+        {
+          "id": "baroque-retablo-example-1",
+          "kind": "person",
+          "label": "Francisco de Moure",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-retablo-example-2",
+          "kind": "person",
+          "label": "Mateo de Prado",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-retablo-example-3",
+          "kind": "person",
+          "label": "Francisco de Castro Canseco",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-retablo-example-4",
+          "kind": "person",
+          "label": "Xosé Gambino",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "retablo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "baroque-paint",
+      "parent": "baroque",
+      "kind": "style",
+      "label": "Pintura barroca e rococó",
+      "time": "s. XVII–XVIII",
+      "scope": "A pintura local merece unha rama propia; investigación inicial sobre os seus repertorios.",
+      "order": 4,
+      "source_ids": [
+        "baroque-paint",
+        "cathedral-paint"
+      ],
+      "examples": [
+        {
+          "id": "baroque-paint-example-1",
+          "kind": "person",
+          "label": "Juan Antonio García de Bouzas",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-paint-example-2",
+          "kind": "theme",
+          "label": "Manierismo tardío e tenebrismo",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-paint-example-3",
+          "kind": "theme",
+          "label": "Pintura rococó",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "baroque-craft",
+      "parent": "baroque",
+      "kind": "medium",
+      "label": "Artes decorativas, tesouros e tecidos",
+      "time": "s. XVII–XVIII",
+      "scope": "Obxectos de culto, prataría, mobiliario e tapizaría; distinguir produción local e importación.",
+      "order": 5,
+      "source_ids": [
+        "cathedral-gold",
+        "cathedral"
+      ],
+      "examples": [
+        {
+          "id": "baroque-craft-example-1",
+          "kind": "collection",
+          "label": "Tesouro compostelán",
+          "status": "lead"
+        },
+        {
+          "id": "baroque-craft-example-2",
+          "kind": "collection",
+          "label": "Artes téxtiles da Catedral",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "gold",
+        "textiles"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "enlightenment",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Ilustración, neoclasicismo e industria",
+      "time": "c. 1750–1850 (solapado)",
+      "scope": "Racionalidade construtiva, novas institucións e fabricación seriada.",
+      "order": 10,
+      "track": "chronological"
+    },
+    {
+      "id": "neo-arch",
+      "parent": "enlightenment",
+      "kind": "style",
+      "label": "Neoclasicismo e urbanismo ilustrado",
+      "time": "s. XVIII–XIX",
+      "scope": "Arquitectura pública, enxeñeiros militares e transformación urbana.",
+      "order": 1,
+      "source_ids": [
+        "egu",
+        "egu-contemp"
+      ],
+      "examples": [
+        {
+          "id": "neo-arch-example-1",
+          "kind": "person",
+          "label": "Domingos Lois Monteagudo",
+          "status": "lead"
+        },
+        {
+          "id": "neo-arch-example-2",
+          "kind": "person",
+          "label": "Miguel Ferro Caaveiro",
+          "status": "lead"
+        },
+        {
+          "id": "neo-arch-example-3",
+          "kind": "person",
+          "label": "Melchor de Prado Mariño",
+          "status": "lead"
+        },
+        {
+          "id": "neo-arch-example-4",
+          "kind": "place",
+          "label": "Ferrol: A Magdalena e Arsenal",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "neo-sculpt",
+      "parent": "enlightenment",
+      "kind": "style",
+      "label": "Escultura e pintura neoclásicas",
+      "time": "finais s. XVIII–s. XIX",
+      "scope": "Academia, novas formas de encargo e transición ao Romanticismo.",
+      "order": 2,
+      "source_ids": [
+        "egu-contemp"
+      ],
+      "examples": [
+        {
+          "id": "neo-sculpt-example-1",
+          "kind": "person",
+          "label": "Xosé Ferreiro",
+          "status": "lead"
+        },
+        {
+          "id": "neo-sculpt-example-2",
+          "kind": "person",
+          "label": "Gregorio Ferro Requeijo",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "old-sargadelos",
+      "parent": "enlightenment",
+      "kind": "institution",
+      "label": "Primeiro Sargadelos e deseño industrial",
+      "time": "s. XVIII–XIX",
+      "scope": "Fundición, louza e decoración en serie; etapas industriais, non un estilo único.",
+      "order": 3,
+      "source_ids": [
+        "sargadelos",
+        "record:plate-892",
+        "record:plate-4024"
+      ],
+      "examples": [
+        {
+          "id": "old-sargadelos-example-1",
+          "kind": "person",
+          "label": "Antonio Raimundo Ibáñez",
+          "status": "lead"
+        },
+        {
+          "id": "old-sargadelos-example-2",
+          "kind": "work",
+          "label": "Prato Góndola",
+          "time": "1845–1862",
+          "sort_year": 1845,
+          "status": "lead"
+        },
+        {
+          "id": "old-sargadelos-example-3",
+          "kind": "work",
+          "label": "Prato de caravel",
+          "time": "1845–1862",
+          "sort_year": 1845,
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-892",
+        "work:mba-4024"
+      ],
+      "cross_links": [
+        "clay",
+        "forms"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "industrial-heritage",
+      "parent": "enlightenment",
+      "kind": "theme",
+      "label": "Patrimonio industrial e tecnoloxía",
+      "time": "s. XVIII–XX",
+      "scope": "Arsenais, fábricas, infraestruturas e paisaxes de produción; fonte patrimonial masiva por revisar.",
+      "order": 4,
+      "source_ids": [
+        "egu",
+        "egu-contemp"
+      ],
+      "examples": [
+        {
+          "id": "industrial-heritage-example-1",
+          "kind": "theme",
+          "label": "Ferrocarril, pontes e fundicións",
+          "status": "lead"
+        },
+        {
+          "id": "industrial-heritage-example-2",
+          "kind": "theme",
+          "label": "Instalacións conserveiras",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "industry"
+      ],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "nineteenth",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Romanticismo, realismos e Rexurdimento",
+      "time": "s. XIX",
+      "scope": "Pintura, escultura, urbanismo e construción dunha imaxe cultural de Galicia.",
+      "order": 11,
+      "track": "chronological"
+    },
+    {
+      "id": "romantic",
+      "parent": "nineteenth",
+      "kind": "style",
+      "label": "Romanticismo, paisaxe fantástica e retrato",
+      "time": "s. XIX",
+      "scope": "Paisaxes arquitectónicas, escenas históricas e retrato romántico.",
+      "order": 1,
+      "source_ids": [
+        "mba19",
+        "egu-contemp"
+      ],
+      "examples": [
+        {
+          "id": "romantic-example-1",
+          "kind": "person",
+          "label": "Jenaro Pérez Villaamil",
+          "status": "lead"
+        },
+        {
+          "id": "romantic-example-2",
+          "kind": "person",
+          "label": "Dionisio Fierros",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-3201",
+        "work:mba-4936",
+        "work:mba-2946",
+        "work:mba-2947",
+        "work:commons-villaamil-corpus",
+        "work:commons-villaamil-gradas",
+        "work:commons-villaamil-toledo-print"
+      ],
+      "cross_links": [
+        "landscape"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "realist",
+      "parent": "nineteenth",
+      "kind": "style",
+      "label": "Realismo e paisaxe naturalista",
+      "time": "s. XIX–inicios s. XX",
+      "scope": "Observación do territorio, pintura ao aire libre e novos estudos da luz.",
+      "order": 2,
+      "source_ids": [
+        "mba19",
+        "afundacion"
+      ],
+      "examples": [
+        {
+          "id": "realist-example-1",
+          "kind": "person",
+          "label": "Serafín Avendaño",
+          "status": "lead"
+        },
+        {
+          "id": "realist-example-2",
+          "kind": "person",
+          "label": "Ovidio Murguía",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-63",
+        "work:mp-000849",
+        "work:afundacion-873",
+        "work:afundacion-874",
+        "work:abanca-1539",
+        "work:abanca-1540",
+        "work:abanca-1541",
+        "work:abanca-1542",
+        "work:commons-murguia-cabeza-monxe",
+        "work:commons-avendano-campesina",
+        "work:prado-p005665"
+      ],
+      "cross_links": [
+        "landscape"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "doliente",
+      "parent": "nineteenth",
+      "kind": "generation",
+      "label": "Xeración Doliente",
+      "time": "finais s. XIX–comezos s. XX",
+      "scope": "Agrupación historiográfica de artistas de curta traxectoria; non escola uniforme.",
+      "order": 3,
+      "source_ids": [
+        "mba19",
+        "mba-reg",
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "doliente-example-1",
+          "kind": "person",
+          "label": "Ovidio Murguía",
+          "status": "lead"
+        },
+        {
+          "id": "doliente-example-2",
+          "kind": "person",
+          "label": "Joaquín Vaamonde",
+          "status": "lead"
+        },
+        {
+          "id": "doliente-example-3",
+          "kind": "person",
+          "label": "Ramón Parada Justel",
+          "status": "lead"
+        },
+        {
+          "id": "doliente-example-4",
+          "kind": "person",
+          "label": "Jenaro Carrero",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-63",
+        "work:mp-010514",
+        "work:abanca-1539",
+        "work:abanca-1540",
+        "work:abanca-1541",
+        "work:abanca-1542",
+        "work:commons-murguia-cabeza-monxe"
+      ],
+      "cross_links": [
+        "realist"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "regional-sculpt",
+      "parent": "nineteenth",
+      "kind": "medium",
+      "label": "Escultura, retrato e pintura de historia",
+      "time": "s. XIX",
+      "scope": "Academias, clientes burgueses, tipos populares e temas históricos.",
+      "order": 4,
+      "source_ids": [
+        "mba19",
+        "egu-sculpt"
+      ],
+      "examples": [
+        {
+          "id": "regional-sculpt-example-1",
+          "kind": "person",
+          "label": "Isidoro Brocos",
+          "status": "lead"
+        },
+        {
+          "id": "regional-sculpt-example-2",
+          "kind": "person",
+          "label": "Román Navarro",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "historicist",
+      "parent": "nineteenth",
+      "kind": "style",
+      "label": "Historicismos, eclecticismo e cidade burguesa",
+      "time": "s. XIX",
+      "scope": "Ensanches, arquitectura pública e uso do ferro e vidro.",
+      "order": 5,
+      "source_ids": [
+        "egu",
+        "egu-contemp"
+      ],
+      "examples": [
+        {
+          "id": "historicist-example-1",
+          "kind": "person",
+          "label": "Alexandre Rodríguez Sesmero",
+          "status": "lead"
+        },
+        {
+          "id": "historicist-example-2",
+          "kind": "person",
+          "label": "Nemesio Cobreros",
+          "status": "lead"
+        },
+        {
+          "id": "historicist-example-3",
+          "kind": "theme",
+          "label": "Galerías acristaladas",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "vernacular-building"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "early-print",
+      "parent": "nineteenth",
+      "kind": "medium",
+      "label": "Imprenta, gravado, libro e prensa do Rexurdimento",
+      "time": "s. XIX",
+      "scope": "Cultura editorial e representación visual ligada á lingua e ás novas publicacións.",
+      "order": 6,
+      "source_ids": [
+        "pobo",
+        "culture"
+      ],
+      "examples": [
+        {
+          "id": "early-print-example-1",
+          "kind": "theme",
+          "label": "Prensa ilustrada",
+          "status": "lead"
+        },
+        {
+          "id": "early-print-example-2",
+          "kind": "theme",
+          "label": "Tipografía e libro galego",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:commons-villaamil-toledo-print"
+      ],
+      "cross_links": [
+        "book"
+      ],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "early-photo",
+      "parent": "nineteenth",
+      "kind": "medium",
+      "label": "Primeiras redes fotográficas",
+      "time": "finais s. XIX–s. XX",
+      "scope": "Estudos e arquivos de retrato e documentación urbana.",
+      "order": 7,
+      "source_ids": [
+        "pacheco"
+      ],
+      "examples": [
+        {
+          "id": "early-photo-example-1",
+          "kind": "institution",
+          "label": "Arquivo Pacheco",
+          "status": "lead"
+        },
+        {
+          "id": "early-photo-example-2",
+          "kind": "theme",
+          "label": "Estudos fotográficos e postais",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "photo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "first-modernity",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Primeiras modernidades",
+      "time": "c. 1890–1936",
+      "scope": "Rexionalismo, vanguardas, ilustración, modernismo urbano e experimentación fotográfica.",
+      "order": 12,
+      "track": "chronological"
+    },
+    {
+      "id": "regionalism",
+      "parent": "first-modernity",
+      "kind": "style",
+      "label": "Rexionalismo e Xeración Triunfante",
+      "time": "c. 1890–1930",
+      "scope": "Paisaxe, tipos populares e olladas sobre o país, con linguaxes persoais.",
+      "order": 1,
+      "source_ids": [
+        "mba-reg",
+        "mba19"
+      ],
+      "examples": [
+        {
+          "id": "regionalism-example-1",
+          "kind": "person",
+          "label": "Francisco Lloréns",
+          "status": "lead"
+        },
+        {
+          "id": "regionalism-example-2",
+          "kind": "person",
+          "label": "Fernando Álvarez de Sotomayor",
+          "status": "lead"
+        },
+        {
+          "id": "regionalism-example-3",
+          "kind": "person",
+          "label": "Carlos Sobrino",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mp-005326",
+        "work:mba-5819",
+        "work:mba-4903",
+        "work:mp-000398",
+        "work:mp-005259",
+        "work:mp-000559",
+        "work:mp-005244",
+        "work:mba-855",
+        "work:mba-6427",
+        "work:mba-3526",
+        "work:mba-6432",
+        "work:mba-3527",
+        "work:mba-6438",
+        "work:mba-6439",
+        "work:mba-4944",
+        "work:mba-6579"
+      ],
+      "cross_links": [
+        "landscape"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "symbolism",
+      "parent": "first-modernity",
+      "kind": "style",
+      "label": "Simbolismo, impresionismos e itinerarios individuais",
+      "time": "c. 1900–1936",
+      "scope": "Linguaxes non reducibles ao rexionalismo, conexións e formación internacional.",
+      "order": 2,
+      "source_ids": [
+        "mba-reg",
+        "record:mba-5292",
+        "record:mba-6360",
+        "record:mba-639"
+      ],
+      "examples": [
+        {
+          "id": "symbolism-example-1",
+          "kind": "person",
+          "label": "Xesús Corredoyra",
+          "status": "lead"
+        },
+        {
+          "id": "symbolism-example-2",
+          "kind": "person",
+          "label": "Germán Taibo",
+          "status": "lead"
+        },
+        {
+          "id": "symbolism-example-3",
+          "kind": "person",
+          "label": "Juan Luis López García",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-5292",
+        "work:mba-639",
+        "work:mba-6360",
+        "work:commons-taibo-autorretrato"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "modernism-arch",
+      "parent": "first-modernity",
+      "kind": "style",
+      "label": "Modernismo e Art Nouveau",
+      "time": "c. 1900–1925",
+      "scope": "Ornamentación, ferro, vidro, deseño de fachada e variantes urbanas.",
+      "order": 3,
+      "source_ids": [
+        "egu",
+        "ferrol"
+      ],
+      "examples": [
+        {
+          "id": "modernism-arch-example-1",
+          "kind": "person",
+          "label": "Rodolfo Ucha",
+          "status": "lead"
+        },
+        {
+          "id": "modernism-arch-example-2",
+          "kind": "person",
+          "label": "Julio Galán",
+          "status": "lead"
+        },
+        {
+          "id": "modernism-arch-example-3",
+          "kind": "person",
+          "label": "Ricardo Boán",
+          "status": "lead"
+        },
+        {
+          "id": "modernism-arch-example-4",
+          "kind": "place",
+          "label": "A Coruña",
+          "status": "lead"
+        },
+        {
+          "id": "modernism-arch-example-5",
+          "kind": "place",
+          "label": "Ferrol",
+          "status": "lead"
+        },
+        {
+          "id": "modernism-arch-example-6",
+          "kind": "place",
+          "label": "Vigo",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "ornament"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "indiano",
+      "parent": "first-modernity",
+      "kind": "tradition",
+      "label": "Arquitectura indiana e transferencias atlánticas",
+      "time": "finais s. XIX–s. XX",
+      "scope": "Retorno migratorio, vivendas, xardíns e repertorios transatlánticos.",
+      "order": 4,
+      "source_ids": [
+        "record:ribadeo-indiano"
+      ],
+      "examples": [
+        {
+          "id": "indiano-example-1",
+          "kind": "work",
+          "label": "Casa Colorada",
+          "time": "1919",
+          "sort_year": 1919,
+          "status": "lead"
+        },
+        {
+          "id": "indiano-example-2",
+          "kind": "work",
+          "label": "Casa Place Margarita",
+          "time": "1926",
+          "sort_year": 1926,
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:casa-colorada",
+        "work:casa-place-margarita"
+      ],
+      "cross_links": [
+        "diaspora"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "nos",
+      "parent": "first-modernity",
+      "kind": "generation",
+      "label": "Xeración Nós e cultura gráfica",
+      "time": "c. 1916–1936",
+      "scope": "Ilustración, caricatura, cartel e edición; non tratar unha xeración cultural como estilo puro.",
+      "order": 5,
+      "source_ids": [
+        "mba-gal",
+        "mba20",
+        "maside"
+      ],
+      "examples": [
+        {
+          "id": "nos-example-1",
+          "kind": "person",
+          "label": "Castelao",
+          "status": "lead"
+        },
+        {
+          "id": "nos-example-2",
+          "kind": "person",
+          "label": "Camilo Díaz Baliño",
+          "status": "lead"
+        },
+        {
+          "id": "nos-example-3",
+          "kind": "person",
+          "label": "Dolores Díaz Baliño",
+          "status": "lead"
+        },
+        {
+          "id": "nos-example-4",
+          "kind": "person",
+          "label": "Álvaro Cebreiro",
+          "status": "lead"
+        },
+        {
+          "id": "nos-example-5",
+          "kind": "institution",
+          "label": "Revista Nós",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-5284",
+        "work:mp-017116",
+        "work:mp-017883",
+        "work:mba-3197",
+        "work:commons-camilo-compana-1919",
+        "work:commons-camilo-ano-santo-1926"
+      ],
+      "cross_links": [
+        "book"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renovadores",
+      "parent": "first-modernity",
+      "kind": "movement",
+      "label": "Os Novos / Os Renovadores",
+      "time": "c. 1925–1936, con continuidades",
+      "scope": "Modernización plástica e relacións coas vangardas europeas.",
+      "order": 6,
+      "source_ids": [
+        "mba20",
+        "maside"
+      ],
+      "examples": [
+        {
+          "id": "renovadores-example-1",
+          "kind": "person",
+          "label": "Carlos Maside",
+          "status": "lead"
+        },
+        {
+          "id": "renovadores-example-2",
+          "kind": "person",
+          "label": "Manuel Colmeiro",
+          "status": "lead"
+        },
+        {
+          "id": "renovadores-example-3",
+          "kind": "person",
+          "label": "Manuel Torres",
+          "status": "lead"
+        },
+        {
+          "id": "renovadores-example-4",
+          "kind": "person",
+          "label": "Arturo Souto",
+          "status": "lead"
+        },
+        {
+          "id": "renovadores-example-5",
+          "kind": "person",
+          "label": "Laxeiro",
+          "status": "lead"
+        },
+        {
+          "id": "renovadores-example-6",
+          "kind": "person",
+          "label": "Luís Seoane",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-4941"
+      ],
+      "cross_links": [
+        "exile",
+        "postwar"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "modern-sculpt",
+      "parent": "first-modernity",
+      "kind": "medium",
+      "label": "Escultura moderna e rexionalista",
+      "time": "c. 1900–1936",
+      "scope": "Novos usos da talla e da figuración, diálogo co románico e o popular.",
+      "order": 7,
+      "source_ids": [
+        "asorey",
+        "maside"
+      ],
+      "examples": [
+        {
+          "id": "modern-sculpt-example-1",
+          "kind": "person",
+          "label": "Francisco Asorey",
+          "status": "lead"
+        },
+        {
+          "id": "modern-sculpt-example-2",
+          "kind": "theme",
+          "label": "Escultura popular monumentalizada",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "rationalism",
+      "parent": "first-modernity",
+      "kind": "style",
+      "label": "Racionalismo arquitectónico",
+      "time": "anos 1920–1930",
+      "scope": "Forma, función, estrutura e novas tipoloxías urbanas.",
+      "order": 8,
+      "source_ids": [
+        "docomomo30"
+      ],
+      "examples": [
+        {
+          "id": "rationalism-example-1",
+          "kind": "person",
+          "label": "Eloy Maquieira",
+          "status": "lead"
+        },
+        {
+          "id": "rationalism-example-2",
+          "kind": "person",
+          "label": "Francisco Castro Represas",
+          "status": "lead"
+        },
+        {
+          "id": "rationalism-example-3",
+          "kind": "person",
+          "label": "Antonio Tenreiro",
+          "status": "lead"
+        },
+        {
+          "id": "rationalism-example-4",
+          "kind": "work",
+          "label": "Escola de Traballo de Lugo",
+          "time": "1934",
+          "sort_year": 1934,
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "photo-document",
+      "parent": "first-modernity",
+      "kind": "medium",
+      "label": "Fotografía documental, retrato e territorio",
+      "time": "primeiro terzo s. XX",
+      "scope": "Arquivos e miradas internas e externas; distinguir autoría, procedencia e obxecto representado.",
+      "order": 9,
+      "source_ids": [
+        "pacheco",
+        "record:hispanic-anderson"
+      ],
+      "examples": [
+        {
+          "id": "photo-document-example-1",
+          "kind": "person",
+          "label": "Ruth Matilda Anderson",
+          "status": "lead"
+        },
+        {
+          "id": "photo-document-example-2",
+          "kind": "institution",
+          "label": "Arquivo Pacheco",
+          "status": "lead"
+        },
+        {
+          "id": "photo-document-example-3",
+          "kind": "person",
+          "label": "Ksado",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:anderson-lechera"
+      ],
+      "cross_links": [
+        "photo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "women-early",
+      "parent": "first-modernity",
+      "kind": "theme",
+      "label": "Pintoras e formación artística",
+      "time": "s. XIX–1936",
+      "scope": "Acceso desigual á formación, exposición e profesionalización; investigación non separada por estilo.",
+      "order": 10,
+      "source_ids": [
+        "women",
+        "record:mba-4926",
+        "record:mba-3424"
+      ],
+      "examples": [
+        {
+          "id": "women-early-example-1",
+          "kind": "person",
+          "label": "María Roesset Mosquera",
+          "status": "lead"
+        },
+        {
+          "id": "women-early-example-2",
+          "kind": "person",
+          "label": "Elena Olmos Mesa",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-4926",
+        "work:mba-3424"
+      ],
+      "cross_links": [
+        "women-art"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "exile-era",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Guerra, exilio e posguerra",
+      "time": "1936–c. 1960",
+      "scope": "Rupturas e continuidades entre Galicia, diáspora e redes artísticas internacionais.",
+      "order": 13,
+      "track": "chronological"
+    },
+    {
+      "id": "exile",
+      "parent": "exile-era",
+      "kind": "context",
+      "label": "Exilio republicano e redes transatlánticas",
+      "time": "1936–anos 1960",
+      "scope": "Circulación de persoas, publicacións e linguaxes artísticas, especialmente en América.",
+      "order": 1,
+      "source_ids": [
+        "mba20",
+        "seoane",
+        "novoa",
+        "maside",
+        "record:mallo-mba-bio"
+      ],
+      "examples": [
+        {
+          "id": "exile-example-1",
+          "kind": "place",
+          "label": "Bos Aires",
+          "status": "lead"
+        },
+        {
+          "id": "exile-example-2",
+          "kind": "person",
+          "label": "Luís Seoane",
+          "status": "lead"
+        },
+        {
+          "id": "exile-example-3",
+          "kind": "person",
+          "label": "Maruja Mallo",
+          "status": "lead"
+        },
+        {
+          "id": "exile-example-4",
+          "kind": "person",
+          "label": "Arturo Souto",
+          "status": "lead"
+        },
+        {
+          "id": "exile-example-5",
+          "kind": "person",
+          "label": "Manuel Colmeiro",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-4793",
+        "work:mba-4794",
+        "work:mba-4800"
+      ],
+      "cross_links": [
+        "diaspora",
+        "forms"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "surrealism",
+      "parent": "exile-era",
+      "kind": "style",
+      "label": "Surrealismos e mundos fantásticos",
+      "time": "s. XX",
+      "scope": "Traxectorias diferenciadas, non unha escola única.",
+      "order": 2,
+      "source_ids": [
+        "mba20",
+        "mba-themes",
+        "record:mallo-mrs"
+      ],
+      "examples": [
+        {
+          "id": "surrealism-example-1",
+          "kind": "person",
+          "label": "Maruja Mallo",
+          "status": "lead"
+        },
+        {
+          "id": "surrealism-example-2",
+          "kind": "person",
+          "label": "Eugenio Granell",
+          "status": "lead"
+        },
+        {
+          "id": "surrealism-example-3",
+          "kind": "person",
+          "label": "Urbano Lugrís",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mallo-naturaleza-viva-iii",
+        "work:mallo-autorretrato-algas",
+        "work:mba-4939",
+        "work:abanca-419"
+      ],
+      "cross_links": [
+        "ornament"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "postwar",
+      "parent": "exile-era",
+      "kind": "style",
+      "label": "Figuración e continuidades dos Renovadores",
+      "time": "1936–anos 1960",
+      "scope": "Persistencias, reformulacións e linguaxes persoais na posguerra.",
+      "order": 3,
+      "source_ids": [
+        "mba-themes",
+        "mba20"
+      ],
+      "examples": [
+        {
+          "id": "postwar-example-1",
+          "kind": "person",
+          "label": "Isaac Díaz Pardo",
+          "status": "lead"
+        },
+        {
+          "id": "postwar-example-2",
+          "kind": "person",
+          "label": "Laxeiro",
+          "status": "lead"
+        },
+        {
+          "id": "postwar-example-3",
+          "kind": "person",
+          "label": "Julia Minguillón",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-6374",
+        "work:mp-008094",
+        "work:mba-5336",
+        "work:mba-6580",
+        "work:mba-6430",
+        "work:mba-167",
+        "work:mp-012603",
+        "work:mp-005286"
+      ],
+      "cross_links": [
+        "renovadores"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "postwar-arch",
+      "parent": "exile-era",
+      "kind": "style",
+      "label": "Arquitectura institucional e recuperación moderna",
+      "time": "1936–anos 1950",
+      "scope": "Revisión crítica da monumentalidade, autarquía e novas formas modernas.",
+      "order": 4,
+      "source_ids": [
+        "egu-arch",
+        "modern-arch"
+      ],
+      "examples": [
+        {
+          "id": "postwar-arch-example-1",
+          "kind": "theme",
+          "label": "Monumentalismo de posguerra",
+          "status": "lead"
+        },
+        {
+          "id": "postwar-arch-example-2",
+          "kind": "person",
+          "label": "Alejandro de la Sota",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "modern-arch"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "postwar-photo",
+      "parent": "exile-era",
+      "kind": "medium",
+      "label": "Fotografía de estudo, rural e social",
+      "time": "1940–1960 (continuidade posterior)",
+      "scope": "Documentación da vida e cambios sociais; arquivos locais por identificar.",
+      "order": 5,
+      "source_ids": [
+        "pacheco"
+      ],
+      "examples": [
+        {
+          "id": "postwar-photo-example-1",
+          "kind": "person",
+          "label": "Virxilio Viéitez",
+          "status": "lead"
+        },
+        {
+          "id": "postwar-photo-example-2",
+          "kind": "person",
+          "label": "José Suárez",
+          "status": "lead"
+        },
+        {
+          "id": "postwar-photo-example-3",
+          "kind": "person",
+          "label": "Manuel Ferrol",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "photo-line"
+      ],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "renewal",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Renovación, abstracción e deseño",
+      "time": "c. 1960–1979",
+      "scope": "Novos materiais, experiencias colectivas, deseño e recuperación da modernidade.",
+      "order": 14,
+      "track": "chronological"
+    },
+    {
+      "id": "informalism",
+      "parent": "renewal",
+      "kind": "style",
+      "label": "Informalismo e abstracción matérica",
+      "time": "anos 1950–1970",
+      "scope": "Recepción de linguaxes internacionais, materia, espazo e xesto.",
+      "order": 1,
+      "source_ids": [
+        "mba20",
+        "mba-themes",
+        "novoa"
+      ],
+      "examples": [
+        {
+          "id": "informalism-example-1",
+          "kind": "person",
+          "label": "Manuel Mampaso",
+          "status": "lead"
+        },
+        {
+          "id": "informalism-example-2",
+          "kind": "person",
+          "label": "Alberto Datas",
+          "status": "lead"
+        },
+        {
+          "id": "informalism-example-3",
+          "kind": "person",
+          "label": "Luis Caruncho",
+          "status": "lead"
+        },
+        {
+          "id": "informalism-example-4",
+          "kind": "person",
+          "label": "Leopoldo Nóvoa",
+          "status": "lead"
+        },
+        {
+          "id": "informalism-example-5",
+          "kind": "person",
+          "label": "José María de Labra",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "new-figuration",
+      "parent": "renewal",
+      "kind": "style",
+      "label": "Novas figuracións e linguaxes líricas",
+      "time": "anos 1960–1980",
+      "scope": "Linguaxes figurativas, interiores, paisaxe e reinterpretación da tradición.",
+      "order": 2,
+      "source_ids": [
+        "mba20",
+        "mba-themes"
+      ],
+      "examples": [
+        {
+          "id": "new-figuration-example-1",
+          "kind": "person",
+          "label": "María Antonia Dans",
+          "status": "lead"
+        },
+        {
+          "id": "new-figuration-example-2",
+          "kind": "person",
+          "label": "María Victoria de la Fuente",
+          "status": "lead"
+        },
+        {
+          "id": "new-figuration-example-3",
+          "kind": "person",
+          "label": "Elena Gago",
+          "status": "lead"
+        },
+        {
+          "id": "new-figuration-example-4",
+          "kind": "person",
+          "label": "Antonio Lago Rivera",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-6582",
+        "work:mp-016602",
+        "work:mba-5251",
+        "work:mba-6581"
+      ],
+      "cross_links": [
+        "women-art"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "late-renovadores",
+      "parent": "renewal",
+      "kind": "theme",
+      "label": "Traxectorias tardías dos Renovadores",
+      "time": "anos 1960–1970",
+      "scope": "Continuidades individuais, experimentación e evolución dentro dun mesmo autor.",
+      "order": 3,
+      "source_ids": [
+        "mba20",
+        "seoane"
+      ],
+      "examples": [
+        {
+          "id": "late-renovadores-example-1",
+          "kind": "person",
+          "label": "Luís Seoane",
+          "status": "lead"
+        },
+        {
+          "id": "late-renovadores-example-2",
+          "kind": "person",
+          "label": "Laxeiro",
+          "status": "lead"
+        },
+        {
+          "id": "late-renovadores-example-3",
+          "kind": "person",
+          "label": "Manuel Colmeiro",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-4816",
+        "work:mba-4809",
+        "work:mba-5217",
+        "work:mba-4821",
+        "work:mba-4824",
+        "work:mba-4828",
+        "work:mba-4829",
+        "work:mba-4830",
+        "work:mba-5225",
+        "work:mba-5222",
+        "work:mba-5223",
+        "work:mba-5224",
+        "work:mba-5226"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "forms",
+      "parent": "renewal",
+      "kind": "institution",
+      "label": "Laboratorio de Formas",
+      "time": "1963 en diante",
+      "scope": "Proxecto de memoria, deseño, arquitectura, investigación e industria.",
+      "order": 4,
+      "source_ids": [
+        "laboratory",
+        "diaz"
+      ],
+      "examples": [
+        {
+          "id": "forms-example-1",
+          "kind": "person",
+          "label": "Isaac Díaz Pardo",
+          "status": "lead"
+        },
+        {
+          "id": "forms-example-2",
+          "kind": "person",
+          "label": "Luís Seoane",
+          "status": "lead"
+        },
+        {
+          "id": "forms-example-3",
+          "kind": "institution",
+          "label": "Museo Carlos Maside",
+          "status": "lead"
+        },
+        {
+          "id": "forms-example-4",
+          "kind": "institution",
+          "label": "Ediciós do Castro",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "old-sargadelos",
+        "book",
+        "clay"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "new-sargadelos",
+      "parent": "renewal",
+      "kind": "tradition",
+      "label": "Cerámica do Castro e novo Sargadelos",
+      "time": "1949 en diante; nova fábrica 1970",
+      "scope": "Deseño industrial, módulos e recuperación crítica de formas.",
+      "order": 5,
+      "source_ids": [
+        "sargadelos",
+        "laboratory"
+      ],
+      "examples": [
+        {
+          "id": "new-sargadelos-example-1",
+          "kind": "work",
+          "label": "Fábrica circular de Sargadelos",
+          "time": "1970",
+          "sort_year": 1970,
+          "status": "lead"
+        },
+        {
+          "id": "new-sargadelos-example-2",
+          "kind": "person",
+          "label": "Andrés Fernández-Albalat",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "forms"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "artistinas",
+      "parent": "renewal",
+      "kind": "collective",
+      "label": "Os Artistiñas e redes de Ourense",
+      "time": "anos 1960",
+      "scope": "Tertulias, experimentación e contextos de oposición cultural.",
+      "order": 6,
+      "source_ids": [
+        "acisclo"
+      ],
+      "examples": [
+        {
+          "id": "artistinas-example-1",
+          "kind": "person",
+          "label": "Acisclo Manzano",
+          "status": "lead"
+        },
+        {
+          "id": "artistinas-example-2",
+          "kind": "person",
+          "label": "Xaime Quesada",
+          "status": "lead"
+        },
+        {
+          "id": "artistinas-example-3",
+          "kind": "person",
+          "label": "José Luis de Dios",
+          "status": "lead"
+        },
+        {
+          "id": "artistinas-example-4",
+          "kind": "place",
+          "label": "O Tucho",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "modern-arch",
+      "parent": "renewal",
+      "kind": "style",
+      "label": "Arquitectura moderna, racionalismo e organicismo",
+      "time": "c. 1954–1973",
+      "scope": "Industria, espazo, materialidade e relación co lugar.",
+      "order": 7,
+      "source_ids": [
+        "modern-arch",
+        "docomomo",
+        "egu-arch"
+      ],
+      "examples": [
+        {
+          "id": "modern-arch-example-1",
+          "kind": "person",
+          "label": "Xosé Bar Boo",
+          "status": "lead"
+        },
+        {
+          "id": "modern-arch-example-2",
+          "kind": "person",
+          "label": "Andrés Fernández-Albalat",
+          "status": "lead"
+        },
+        {
+          "id": "modern-arch-example-3",
+          "kind": "person",
+          "label": "Alejandro de la Sota",
+          "status": "lead"
+        },
+        {
+          "id": "modern-arch-example-4",
+          "kind": "work",
+          "label": "Fábrica Coca-Cola da Coruña",
+          "time": "1960",
+          "sort_year": 1960,
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "industry"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "eighties",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Atlántica e pluralización",
+      "time": "c. 1980–1999",
+      "scope": "Retorno á pintura, novos medios, institucionalización e variedade de traxectorias.",
+      "order": 15,
+      "track": "chronological"
+    },
+    {
+      "id": "atlantica",
+      "parent": "eighties",
+      "kind": "movement",
+      "label": "Atlántica",
+      "time": "1980 en diante",
+      "scope": "Proposta colectiva de renovación; signos, xesto e novas redes expositivas.",
+      "order": 1,
+      "source_ids": [
+        "atlantica",
+        "afundacion"
+      ],
+      "examples": [
+        {
+          "id": "atlantica-example-1",
+          "kind": "person",
+          "label": "Menchu Lamas",
+          "status": "lead"
+        },
+        {
+          "id": "atlantica-example-2",
+          "kind": "person",
+          "label": "Antón Patiño",
+          "status": "lead"
+        },
+        {
+          "id": "atlantica-example-3",
+          "kind": "person",
+          "label": "Ánxel Huete",
+          "status": "lead"
+        },
+        {
+          "id": "atlantica-example-4",
+          "kind": "person",
+          "label": "Guillerme Monroy",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:abanca-1183"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "late-paint",
+      "parent": "eighties",
+      "kind": "style",
+      "label": "Pintura e abstracción despois de 1980",
+      "time": "1980–1999",
+      "scope": "Diversidade de linguaxes individuais, figurativas e abstractas.",
+      "order": 2,
+      "source_ids": [
+        "mba-themes",
+        "cgac-artists",
+        "afundacion"
+      ],
+      "examples": [
+        {
+          "id": "late-paint-example-1",
+          "kind": "person",
+          "label": "Berta Cáccamo",
+          "status": "lead"
+        },
+        {
+          "id": "late-paint-example-2",
+          "kind": "person",
+          "label": "Antón Lamazares",
+          "status": "lead"
+        },
+        {
+          "id": "late-paint-example-3",
+          "kind": "person",
+          "label": "Antonio Murado",
+          "status": "lead"
+        },
+        {
+          "id": "late-paint-example-4",
+          "kind": "person",
+          "label": "Elena Gago",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-6512",
+        "work:mp-013516",
+        "work:mba-6277",
+        "work:mba-6484",
+        "work:mba-6485",
+        "work:mba-6476",
+        "work:mba-6481",
+        "work:mba-6474",
+        "work:mba-6480",
+        "work:mba-6483",
+        "work:mba-6477"
+      ],
+      "cross_links": [
+        "women-art"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "late-sculpt",
+      "parent": "eighties",
+      "kind": "medium",
+      "label": "Escultura contemporánea e materialidade",
+      "time": "1980–1999",
+      "scope": "Obxecto, talla, instalación e desprazamento das formas tradicionais.",
+      "order": 3,
+      "source_ids": [
+        "mba-themes",
+        "cgac25",
+        "acisclo"
+      ],
+      "examples": [
+        {
+          "id": "late-sculpt-example-1",
+          "kind": "person",
+          "label": "Francisco Leiro",
+          "status": "lead"
+        },
+        {
+          "id": "late-sculpt-example-2",
+          "kind": "person",
+          "label": "Paco Pestana",
+          "status": "lead"
+        },
+        {
+          "id": "late-sculpt-example-3",
+          "kind": "person",
+          "label": "Acisclo Manzano",
+          "status": "lead"
+        },
+        {
+          "id": "late-sculpt-example-4",
+          "kind": "person",
+          "label": "Xavier Toubes",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "photo-biennial",
+      "parent": "eighties",
+      "kind": "medium",
+      "label": "Fotografía artística e novos circuítos",
+      "time": "anos 1980–1990",
+      "scope": "Fotografía como práctica artística e arquivo; investigar redes e bienais.",
+      "order": 4,
+      "source_ids": [
+        "afundacion",
+        "cgac-artists"
+      ],
+      "examples": [
+        {
+          "id": "photo-biennial-example-1",
+          "kind": "person",
+          "label": "Vari Caramés",
+          "status": "lead"
+        },
+        {
+          "id": "photo-biennial-example-2",
+          "kind": "person",
+          "label": "Manuel Vilariño",
+          "status": "lead"
+        },
+        {
+          "id": "photo-biennial-example-3",
+          "kind": "theme",
+          "label": "Fotobienal de Vigo",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "photo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "conceptual",
+      "parent": "eighties",
+      "kind": "medium",
+      "label": "Instalación, vídeo e conceptualismos",
+      "time": "anos 1980–1990",
+      "scope": "Novos formatos e intervencións, en diálogo con institucións e espazos.",
+      "order": 5,
+      "source_ids": [
+        "cgac25",
+        "cgac-media",
+        "cgac-artists"
+      ],
+      "examples": [
+        {
+          "id": "conceptual-example-1",
+          "kind": "person",
+          "label": "Pamen Pereira",
+          "status": "lead"
+        },
+        {
+          "id": "conceptual-example-2",
+          "kind": "person",
+          "label": "Xoán Anleo",
+          "status": "lead"
+        },
+        {
+          "id": "conceptual-example-3",
+          "kind": "person",
+          "label": "Jorge Barbi",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "cgac-network",
+      "parent": "eighties",
+      "kind": "institution",
+      "label": "CGAC e institucionalización da arte contemporánea",
+      "time": "1993 en diante",
+      "scope": "Museo, colección e circuíto internacional; separar artistas do país e convidados.",
+      "order": 6,
+      "source_ids": [
+        "cgac",
+        "cgac25"
+      ],
+      "examples": [
+        {
+          "id": "cgac-network-example-1",
+          "kind": "institution",
+          "label": "CGAC",
+          "time": "1993",
+          "sort_year": 1993,
+          "status": "lead"
+        },
+        {
+          "id": "cgac-network-example-2",
+          "kind": "person",
+          "label": "Álvaro Siza (arquitecto)",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "late-arch",
+      "parent": "eighties",
+      "kind": "style",
+      "label": "Arquitectura contemporánea e novos regionalismos",
+      "time": "1980–1999",
+      "scope": "Pluralidade formal, territorio, materiais e equipamento público.",
+      "order": 7,
+      "source_ids": [
+        "egu-arch",
+        "docomomo"
+      ],
+      "examples": [
+        {
+          "id": "late-arch-example-1",
+          "kind": "person",
+          "label": "Manuel Gallego",
+          "status": "lead"
+        },
+        {
+          "id": "late-arch-example-2",
+          "kind": "person",
+          "label": "César Portela",
+          "status": "lead"
+        },
+        {
+          "id": "late-arch-example-3",
+          "kind": "person",
+          "label": "Pascuala Campos",
+          "status": "lead"
+        },
+        {
+          "id": "late-arch-example-4",
+          "kind": "person",
+          "label": "Alberto Noguerol",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "contemporary",
+      "parent": "northwest",
+      "kind": "period",
+      "label": "Creación contemporánea",
+      "time": "2000–actualidade",
+      "scope": "Cartografía aberta: redes independentes, institucións, prácticas e linguaxes emerxentes.",
+      "order": 16,
+      "track": "chronological"
+    },
+    {
+      "id": "today-paint",
+      "parent": "contemporary",
+      "kind": "medium",
+      "label": "Pintura contemporánea e expansión da imaxe",
+      "time": "s. XXI",
+      "scope": "Continuidades e prácticas recentes; non asumir un movemento único.",
+      "order": 1,
+      "source_ids": [
+        "afundacion",
+        "cgac-shows",
+        "misha"
+      ],
+      "examples": [
+        {
+          "id": "today-paint-example-1",
+          "kind": "person",
+          "label": "Misha Bies Golas",
+          "status": "lead"
+        },
+        {
+          "id": "today-paint-example-2",
+          "kind": "theme",
+          "label": "Pintura expandida",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-6278"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-install",
+      "parent": "contemporary",
+      "kind": "medium",
+      "label": "Instalación, obxecto e arte conceptual",
+      "time": "s. XXI",
+      "scope": "Espazo, arquivo, materialidade e intervención.",
+      "order": 2,
+      "source_ids": [
+        "cgac-shows",
+        "misha",
+        "record:cgac-page1"
+      ],
+      "examples": [
+        {
+          "id": "today-install-example-1",
+          "kind": "person",
+          "label": "Pamen Pereira",
+          "status": "lead"
+        },
+        {
+          "id": "today-install-example-2",
+          "kind": "person",
+          "label": "Suso Fandiño",
+          "status": "lead"
+        },
+        {
+          "id": "today-install-example-3",
+          "kind": "person",
+          "label": "Misha Bies Golas",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:cgac-cuerpo-luz",
+        "work:cgac-unknown-artists"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-body",
+      "parent": "contemporary",
+      "kind": "theme",
+      "label": "Corpo, performance e discursos feministas",
+      "time": "s. XXI",
+      "scope": "Prácticas do corpo e da identidade, sexualidade e crítica institucional.",
+      "order": 3,
+      "source_ids": [
+        "cgac25",
+        "women",
+        "colectiva"
+      ],
+      "examples": [
+        {
+          "id": "today-body-example-1",
+          "kind": "person",
+          "label": "Uqui Permui",
+          "status": "lead"
+        },
+        {
+          "id": "today-body-example-2",
+          "kind": "person",
+          "label": "Xoán Anleo",
+          "status": "lead"
+        },
+        {
+          "id": "today-body-example-3",
+          "kind": "theme",
+          "label": "Asuntos internos",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "women-art"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-photo",
+      "parent": "contemporary",
+      "kind": "medium",
+      "label": "Fotografía, audiovisual e arquivo",
+      "time": "s. XXI",
+      "scope": "Ensaio visual, memoria, territorio e experiencias documentais.",
+      "order": 4,
+      "source_ids": [
+        "cgac-media",
+        "cgac-shows"
+      ],
+      "examples": [
+        {
+          "id": "today-photo-example-1",
+          "kind": "person",
+          "label": "Andrea Costas",
+          "status": "lead"
+        },
+        {
+          "id": "today-photo-example-2",
+          "kind": "person",
+          "label": "Ariadna Silva Fernández",
+          "status": "lead"
+        },
+        {
+          "id": "today-photo-example-3",
+          "kind": "theme",
+          "label": "Vídeo e arquivo",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "photo-line"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-networks",
+      "parent": "contemporary",
+      "kind": "collective",
+      "label": "Colectivos, espazos independentes e emerxencia",
+      "time": "s. XXI",
+      "scope": "Investigar produción fóra dos grandes museos, redes locais e precariedade.",
+      "order": 5,
+      "source_ids": [
+        "colectiva",
+        "cgac"
+      ],
+      "examples": [
+        {
+          "id": "today-networks-example-1",
+          "kind": "institution",
+          "label": "A Colectiva",
+          "status": "lead"
+        },
+        {
+          "id": "today-networks-example-2",
+          "kind": "theme",
+          "label": "Obradoiros e espazos autoxestionados",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-arch",
+      "parent": "contemporary",
+      "kind": "medium",
+      "label": "Arquitectura, deseño e urbanismo actuais",
+      "time": "s. XXI",
+      "scope": "Prácticas contemporáneas, paisaxe, rehabilitación e materiais; ampliar fontes profesionais.",
+      "order": 6,
+      "source_ids": [
+        "egu-arch"
+      ],
+      "examples": [
+        {
+          "id": "today-arch-example-1",
+          "kind": "theme",
+          "label": "Rehabilitación e patrimonio",
+          "status": "lead"
+        },
+        {
+          "id": "today-arch-example-2",
+          "kind": "theme",
+          "label": "Arquitectura rural contemporánea",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "today-digital",
+      "parent": "contemporary",
+      "kind": "medium",
+      "label": "Arte dixital, novos medios e prácticas híbridas",
+      "time": "s. XXI",
+      "scope": "Arte de rede, tecnoloxía, animación e experimentación; primeira pista, non unha escola.",
+      "order": 7,
+      "source_ids": [
+        "afundacion",
+        "cgac-media"
+      ],
+      "examples": [
+        {
+          "id": "today-digital-example-1",
+          "kind": "theme",
+          "label": "Arte interactiva e xerativa",
+          "status": "lead"
+        },
+        {
+          "id": "today-digital-example-2",
+          "kind": "theme",
+          "label": "Videoxogo e animación",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "popular",
+      "parent": "northwest",
+      "kind": "theme",
+      "label": "Arte popular e cultura material",
+      "time": "Transversal",
+      "scope": "Tradicións que atravesan épocas, con cronoloxías e contextos propios.",
+      "order": 17,
+      "track": "transversal"
+    },
+    {
+      "id": "vernacular-building",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Arquitectura vernácula e hábitat",
+      "time": "Transversal",
+      "scope": "Vivendas, pallozas, hórreos, galerías, construción e adaptación ao lugar.",
+      "order": 1,
+      "source_ids": [
+        "pobo",
+        "record:palloza-sesto"
+      ],
+      "examples": [
+        {
+          "id": "vernacular-building-example-1",
+          "kind": "work",
+          "label": "Palloza Casa do Sesto",
+          "status": "lead"
+        },
+        {
+          "id": "vernacular-building-example-2",
+          "kind": "theme",
+          "label": "Hórreos, casas e conxuntos rurais",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:palloza-sesto"
+      ],
+      "cross_links": [
+        "castro-build",
+        "historicist"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "stone",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Cantería, cruceiros e memoria en pedra",
+      "time": "Transversal",
+      "scope": "Oficios, técnica e formas de pedra; estudar cada tradición sen asumir continuidade automática.",
+      "order": 2,
+      "source_ids": [
+        "pobo",
+        "egu-sculpt"
+      ],
+      "examples": [
+        {
+          "id": "stone-example-1",
+          "kind": "theme",
+          "label": "Cruceiros",
+          "status": "lead"
+        },
+        {
+          "id": "stone-example-2",
+          "kind": "theme",
+          "label": "Peto de ánimas",
+          "status": "lead"
+        },
+        {
+          "id": "stone-example-3",
+          "kind": "theme",
+          "label": "Pedra e obradoiro",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "megalith",
+        "romanesque-compostela",
+        "baroque-compostela"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "clay",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Olaría e cerámica",
+      "time": "Transversal",
+      "scope": "Técnicas, formas, obradoiros e usos cotiáns.",
+      "order": 3,
+      "source_ids": [
+        "pobo",
+        "record:gundivos"
+      ],
+      "examples": [
+        {
+          "id": "clay-example-1",
+          "kind": "place",
+          "label": "Gundivós",
+          "status": "lead"
+        },
+        {
+          "id": "clay-example-2",
+          "kind": "place",
+          "label": "Buño",
+          "status": "lead"
+        },
+        {
+          "id": "clay-example-3",
+          "kind": "theme",
+          "label": "Olaría de uso doméstico",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "castro-pottery",
+        "old-sargadelos",
+        "new-sargadelos"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "textiles",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Tecido, indumentaria e encaixe",
+      "time": "Transversal",
+      "scope": "Materiais, traballo e deseño, diferenciando usos e épocas.",
+      "order": 4,
+      "source_ids": [
+        "pobo",
+        "pobo-weave",
+        "record:encaixe"
+      ],
+      "examples": [
+        {
+          "id": "textiles-example-1",
+          "kind": "place",
+          "label": "Camariñas",
+          "status": "lead"
+        },
+        {
+          "id": "textiles-example-2",
+          "kind": "theme",
+          "label": "Liño e la",
+          "status": "lead"
+        },
+        {
+          "id": "textiles-example-3",
+          "kind": "theme",
+          "label": "Traxe e ornamento",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "baroque-craft"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "baskets",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Cestaría, madeira e oficios",
+      "time": "Transversal",
+      "scope": "Técnica, utilidade e variacións locais; autoria artesanal cando consta.",
+      "order": 5,
+      "source_ids": [
+        "pobo",
+        "record:cesteria-cebreiro"
+      ],
+      "examples": [
+        {
+          "id": "baskets-example-1",
+          "kind": "person",
+          "label": "Luísa da Silva Seijas",
+          "status": "lead"
+        },
+        {
+          "id": "baskets-example-2",
+          "kind": "theme",
+          "label": "Cestaría e carpintaría",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:bolso-luisa-silva"
+      ],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "marine",
+      "parent": "popular",
+      "kind": "tradition",
+      "label": "Cultura material do mar",
+      "time": "Transversal",
+      "scope": "Embarcacións, carpintaría de ribeira, aparellos, deseño e usos.",
+      "order": 6,
+      "source_ids": [
+        "pobo-sea"
+      ],
+      "examples": [
+        {
+          "id": "marine-example-1",
+          "kind": "theme",
+          "label": "Carpintaría de ribeira",
+          "status": "lead"
+        },
+        {
+          "id": "marine-example-2",
+          "kind": "theme",
+          "label": "Embarcacións tradicionais",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "gold",
+      "parent": "popular",
+      "kind": "medium",
+      "label": "Ourivaría, xoiería e prataría",
+      "time": "Transversal",
+      "scope": "Comparar técnicas, materiais e funcións entre épocas, sen postular unha xenealoxía única.",
+      "order": 7,
+      "source_ids": [
+        "castrexa",
+        "cathedral-gold"
+      ],
+      "examples": [
+        {
+          "id": "gold-example-1",
+          "kind": "theme",
+          "label": "Filigrana",
+          "status": "lead"
+        },
+        {
+          "id": "gold-example-2",
+          "kind": "theme",
+          "label": "Ourivaría relixiosa",
+          "status": "lead"
+        },
+        {
+          "id": "gold-example-3",
+          "kind": "theme",
+          "label": "Xoiería popular",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:torques-burela"
+      ],
+      "cross_links": [
+        "castro-gold",
+        "renaissance-gold"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "crossings",
+      "parent": "northwest",
+      "kind": "theme",
+      "label": "Circulación, lugares e redes",
+      "time": "Transversal",
+      "scope": "Unha obra pode pertencer a varios mapas: xeografía, migración, formación e encargo.",
+      "order": 18,
+      "track": "transversal"
+    },
+    {
+      "id": "diaspora",
+      "parent": "crossings",
+      "kind": "context",
+      "label": "Diáspora, exilio e retornos",
+      "time": "Transversal",
+      "scope": "América, Portugal e outros circuítos; distinguir migración, formación, autoría e influencia.",
+      "order": 1,
+      "source_ids": [
+        "seoane",
+        "laboratory",
+        "novoa",
+        "record:ribadeo-indiano"
+      ],
+      "examples": [
+        {
+          "id": "diaspora-example-1",
+          "kind": "place",
+          "label": "Bos Aires",
+          "status": "lead"
+        },
+        {
+          "id": "diaspora-example-2",
+          "kind": "place",
+          "label": "Montevideo",
+          "status": "lead"
+        },
+        {
+          "id": "diaspora-example-3",
+          "kind": "theme",
+          "label": "Arquitectura indiana",
+          "status": "lead"
+        },
+        {
+          "id": "diaspora-example-4",
+          "kind": "theme",
+          "label": "Edición no exilio",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "indiano",
+        "exile",
+        "forms"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "centers",
+      "parent": "crossings",
+      "kind": "place",
+      "label": "Centros urbanos e escolas locais",
+      "time": "Transversal",
+      "scope": "Compostela, Coruña, Vigo, Lugo, Ourense, Pontevedra, Ferrol e vilas; cartografía non xerárquica de prestixio.",
+      "order": 2,
+      "source_ids": [
+        "egu",
+        "pacheco",
+        "acisclo"
+      ],
+      "examples": [
+        {
+          "id": "centers-example-1",
+          "kind": "place",
+          "label": "Compostela",
+          "status": "lead"
+        },
+        {
+          "id": "centers-example-2",
+          "kind": "place",
+          "label": "Ourense",
+          "status": "lead"
+        },
+        {
+          "id": "centers-example-3",
+          "kind": "place",
+          "label": "Vigo",
+          "status": "lead"
+        },
+        {
+          "id": "centers-example-4",
+          "kind": "place",
+          "label": "Lugo",
+          "status": "lead"
+        },
+        {
+          "id": "centers-example-5",
+          "kind": "place",
+          "label": "A Coruña",
+          "status": "lead"
+        },
+        {
+          "id": "centers-example-6",
+          "kind": "place",
+          "label": "Pontevedra",
+          "status": "lead"
+        },
+        {
+          "id": "centers-example-7",
+          "kind": "place",
+          "label": "Ferrol",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "romanesque-compostela",
+        "baroque-compostela",
+        "artistinas",
+        "modernism-arch"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "women-art",
+      "parent": "crossings",
+      "kind": "theme",
+      "label": "Mulleres artistas, autoría e invisibilización",
+      "time": "Transversal",
+      "scope": "Lectura crítica da formación, redes, profesión e coleccións; incorporar autorías anónimas e oficios.",
+      "order": 3,
+      "source_ids": [
+        "women",
+        "pobo-weave",
+        "mba20"
+      ],
+      "examples": [
+        {
+          "id": "women-art-example-1",
+          "kind": "person",
+          "label": "Julia Minguillón",
+          "status": "lead"
+        },
+        {
+          "id": "women-art-example-2",
+          "kind": "person",
+          "label": "María Antonia Dans",
+          "status": "lead"
+        },
+        {
+          "id": "women-art-example-3",
+          "kind": "person",
+          "label": "Maruja Mallo",
+          "status": "lead"
+        },
+        {
+          "id": "women-art-example-4",
+          "kind": "person",
+          "label": "Elena Gago",
+          "status": "lead"
+        },
+        {
+          "id": "women-art-example-5",
+          "kind": "person",
+          "label": "Berta Cáccamo",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-6582",
+        "work:abanca-1183",
+        "work:mba-6374",
+        "work:mallo-naturaleza-viva-iii",
+        "work:mallo-autorretrato-algas",
+        "work:mp-016602",
+        "work:mp-013516",
+        "work:mba-6277",
+        "work:mba-6484",
+        "work:mba-6485",
+        "work:mba-6476",
+        "work:mba-6481",
+        "work:mba-6474",
+        "work:mba-6480",
+        "work:mba-6483",
+        "work:mba-6278",
+        "work:mba-6477",
+        "work:mba-5251",
+        "work:mba-6581",
+        "work:mba-4926",
+        "work:mba-6580",
+        "work:mba-3197",
+        "work:mba-3424",
+        "work:mp-012603",
+        "work:mp-005286"
+      ],
+      "cross_links": [
+        "women-early",
+        "today-body"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "industry",
+      "parent": "crossings",
+      "kind": "theme",
+      "label": "Industria, deseño e paisaxe produtiva",
+      "time": "Transversal",
+      "scope": "Relacionar deseño, arquitectura e técnica industrial; fonte litoral por reconciliar.",
+      "order": 4,
+      "source_ids": [
+        "laboratory",
+        "modern-arch",
+        "sargadelos"
+      ],
+      "examples": [
+        {
+          "id": "industry-example-1",
+          "kind": "institution",
+          "label": "Sargadelos",
+          "status": "lead"
+        },
+        {
+          "id": "industry-example-2",
+          "kind": "theme",
+          "label": "Arsenais, fábricas, conserveiras",
+          "status": "lead"
+        },
+        {
+          "id": "industry-example-3",
+          "kind": "theme",
+          "label": "Diseño de produto",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "old-sargadelos",
+        "new-sargadelos",
+        "modern-arch"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "visual-languages",
+      "parent": "northwest",
+      "kind": "theme",
+      "label": "Linguaxes visuais e comparación formal",
+      "time": "Transversal",
+      "scope": "Preguntas comparativas, non movementos históricos nin influencias xa demostradas.",
+      "order": 19,
+      "track": "transversal"
+    },
+    {
+      "id": "landscape",
+      "parent": "visual-languages",
+      "kind": "theme",
+      "label": "Paisaxe, luz, mar e territorio",
+      "time": "Transversal",
+      "scope": "Comparar modos de representar o lugar e os cambios de mirada.",
+      "order": 1,
+      "source_ids": [
+        "mba19",
+        "mba-reg",
+        "afundacion"
+      ],
+      "examples": [
+        {
+          "id": "landscape-example-1",
+          "kind": "theme",
+          "label": "Paisaxe romántica",
+          "status": "lead"
+        },
+        {
+          "id": "landscape-example-2",
+          "kind": "theme",
+          "label": "Paisaxe naturalista",
+          "status": "lead"
+        },
+        {
+          "id": "landscape-example-3",
+          "kind": "theme",
+          "label": "Costas e territorio urbano",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:mba-63",
+        "work:mp-000849",
+        "work:mba-5819",
+        "work:mba-4903",
+        "work:mba-855",
+        "work:mba-4944",
+        "work:mba-6579",
+        "work:afundacion-873",
+        "work:afundacion-874",
+        "work:abanca-1539",
+        "work:abanca-1540",
+        "work:abanca-1541",
+        "work:abanca-1542",
+        "work:commons-murguia-cabeza-monxe",
+        "work:commons-avendano-campesina",
+        "work:prado-p005665"
+      ],
+      "cross_links": [
+        "romantic",
+        "realist",
+        "regionalism"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "ornament",
+      "parent": "visual-languages",
+      "kind": "theme",
+      "label": "Xeometría, signos e ornamento",
+      "time": "Transversal",
+      "scope": "Comparar trazos formais de períodos e soportes distintos; a similitude non proba influencia.",
+      "order": 2,
+      "source_ids": [
+        "rock",
+        "castrexa",
+        "atlantica",
+        "laboratory"
+      ],
+      "examples": [
+        {
+          "id": "ornament-example-1",
+          "kind": "theme",
+          "label": "Espiral, entrelazo e trisquel",
+          "status": "lead"
+        },
+        {
+          "id": "ornament-example-2",
+          "kind": "theme",
+          "label": "Ornamento arquitectónico",
+          "status": "lead"
+        },
+        {
+          "id": "ornament-example-3",
+          "kind": "theme",
+          "label": "Abstracción xeométrica",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "rockart",
+        "castro-sculpt",
+        "modernism-arch",
+        "forms",
+        "atlantica"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "mural-line",
+      "parent": "visual-languages",
+      "kind": "medium",
+      "label": "Pintura mural e policromía",
+      "time": "Transversal",
+      "scope": "Técnicas, pigmentos, espazo e conservación, do monumento prehistórico á pintura recente.",
+      "order": 3,
+      "source_ids": [
+        "cathedral-paint",
+        "ourense"
+      ],
+      "examples": [
+        {
+          "id": "mural-line-example-1",
+          "kind": "theme",
+          "label": "Pigmentos e estratigrafía",
+          "status": "lead"
+        },
+        {
+          "id": "mural-line-example-2",
+          "kind": "theme",
+          "label": "Murais relixiosos",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:boveda",
+        "work:vilar-donas-murals",
+        "work:moraime-murals",
+        "work:rubias-murals",
+        "work:vilares-murals",
+        "work:arante-murals",
+        "work:pombeiro-murals",
+        "work:nogueira-murals",
+        "work:atan-murals"
+      ],
+      "cross_links": [
+        "roman-wall",
+        "gothic-wall",
+        "renaissance-wall"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "retablo-line",
+      "parent": "visual-languages",
+      "kind": "medium",
+      "label": "Retablo, imaxe e espazo litúrxico",
+      "time": "Transversal",
+      "scope": "Escultura, pintura e arquitectura como conxunto, con programas e obradoiros.",
+      "order": 4,
+      "source_ids": [
+        "egu-sculpt",
+        "baroque",
+        "cathedral-paint"
+      ],
+      "examples": [
+        {
+          "id": "retablo-line-example-1",
+          "kind": "theme",
+          "label": "Retablo medieval",
+          "status": "lead"
+        },
+        {
+          "id": "retablo-line-example-2",
+          "kind": "theme",
+          "label": "Retablo renacentista e barroco",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [
+        "renaissance-retablo",
+        "baroque-retablo"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "book",
+      "parent": "visual-languages",
+      "kind": "medium",
+      "label": "Libro, tipografía, ilustración e gráfica",
+      "time": "Transversal",
+      "scope": "Manuscrito, gravado, prensa, cartel e deseño editorial, diferenciando técnica e autoría.",
+      "order": 5,
+      "source_ids": [
+        "cathedral-paint",
+        "seoane",
+        "diaz",
+        "pobo"
+      ],
+      "examples": [
+        {
+          "id": "book-example-1",
+          "kind": "theme",
+          "label": "Códices iluminados",
+          "status": "lead"
+        },
+        {
+          "id": "book-example-2",
+          "kind": "person",
+          "label": "Castelao",
+          "status": "lead"
+        },
+        {
+          "id": "book-example-3",
+          "kind": "person",
+          "label": "Camilo Díaz Baliño",
+          "status": "lead"
+        },
+        {
+          "id": "book-example-4",
+          "kind": "person",
+          "label": "Luís Seoane",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:commons-villaamil-toledo-print",
+        "work:commons-camilo-ano-santo-1926",
+        "work:mba-3197"
+      ],
+      "cross_links": [
+        "romanesque-books",
+        "early-print",
+        "nos",
+        "forms"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "photo-line",
+      "parent": "visual-languages",
+      "kind": "medium",
+      "label": "Fotografía e imaxe en movemento",
+      "time": "Transversal",
+      "scope": "Retrato, arquivo, reportaxe, vídeo e prácticas contemporáneas; roles de autoría separados.",
+      "order": 6,
+      "source_ids": [
+        "pacheco",
+        "cgac-media",
+        "afundacion"
+      ],
+      "examples": [
+        {
+          "id": "photo-line-example-1",
+          "kind": "institution",
+          "label": "Arquivo Pacheco",
+          "status": "lead"
+        },
+        {
+          "id": "photo-line-example-2",
+          "kind": "person",
+          "label": "Virxilio Viéitez",
+          "status": "lead"
+        },
+        {
+          "id": "photo-line-example-3",
+          "kind": "person",
+          "label": "Vari Caramés",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [
+        "work:anderson-lechera",
+        "work:mallo-autorretrato-algas"
+      ],
+      "cross_links": [
+        "early-photo",
+        "photo-document",
+        "postwar-photo",
+        "photo-biennial",
+        "today-photo"
+      ],
+      "evidence_status": "surveyed",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "frontiers",
+      "parent": "northwest",
+      "kind": "theme",
+      "label": "Fronteiras da investigación",
+      "time": "Transversal",
+      "scope": "Ámbitos que non deben quedar excluídos pola dependencia de catálogos de pintura.",
+      "order": 20,
+      "track": "transversal"
+    },
+    {
+      "id": "street",
+      "parent": "frontiers",
+      "kind": "medium",
+      "label": "Arte pública, popular urbana e intervención",
+      "time": "Transversal",
+      "scope": "Monumentos, muralismo recente, graffiti e creación no espazo público; fontes por buscar.",
+      "order": 1,
+      "source_ids": [],
+      "examples": [
+        {
+          "id": "street-example-1",
+          "kind": "theme",
+          "label": "Muralismo e arte urbana",
+          "status": "lead"
+        },
+        {
+          "id": "street-example-2",
+          "kind": "theme",
+          "label": "Monumentos e memoria pública",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "folk-ritual",
+      "parent": "frontiers",
+      "kind": "theme",
+      "label": "Imaxes do ritual, festa e cultura efémera",
+      "time": "Transversal",
+      "scope": "Máscaras, festas, decorados e obxectos efémeros; non deducir cronoloxía a partir da tradición actual.",
+      "order": 2,
+      "source_ids": [
+        "pobo"
+      ],
+      "examples": [
+        {
+          "id": "folk-ritual-example-1",
+          "kind": "theme",
+          "label": "Entroido e máscaras",
+          "status": "lead"
+        },
+        {
+          "id": "folk-ritual-example-2",
+          "kind": "theme",
+          "label": "Exvotos e arte efémera",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "scene",
+      "parent": "frontiers",
+      "kind": "medium",
+      "label": "Escenografía, cinema e cultura visual sonora",
+      "time": "Transversal",
+      "scope": "Cartaces, deseño escénico e imaxe cinematográfica; delimitar relación co atlas visual.",
+      "order": 3,
+      "source_ids": [],
+      "examples": [
+        {
+          "id": "scene-example-1",
+          "kind": "theme",
+          "label": "Escenografía",
+          "status": "lead"
+        },
+        {
+          "id": "scene-example-2",
+          "kind": "theme",
+          "label": "Cinema galego e cartaces",
+          "status": "lead"
+        },
+        {
+          "id": "scene-example-3",
+          "kind": "theme",
+          "label": "Videoclips e cubertas discográficas",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    },
+    {
+      "id": "minor",
+      "parent": "frontiers",
+      "kind": "theme",
+      "label": "Patrimonio menor, coleccións locais e autoría anónima",
+      "time": "Transversal",
+      "scope": "Ampliar por parroquias, comarcas e institucións pequenas; non substituír a diversidade por volume.",
+      "order": 4,
+      "source_ids": [
+        "ourense",
+        "pobo"
+      ],
+      "examples": [
+        {
+          "id": "minor-example-1",
+          "kind": "theme",
+          "label": "Obradoiros parroquiais",
+          "status": "lead"
+        },
+        {
+          "id": "minor-example-2",
+          "kind": "theme",
+          "label": "Coleccións municipais e comarcais",
+          "status": "lead"
+        }
+      ],
+      "work_ids": [],
+      "cross_links": [],
+      "evidence_status": "lead",
+      "editorial_status": "draft"
+    }
+  ]
+}

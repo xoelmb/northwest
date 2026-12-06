@@ -16,3 +16,6 @@ Status: research alpha. Each stage is incremental, not a gate preventing paralle
 Current state: documented pilot (118 works), verified bulk heritage acquisition (2,797 candidates, not promoted), 22 rights-reviewed external visual references and a static period-grouped mural with gallery mode, artist filter and adjustable density. Continue fine-art acquisition and image-rights work; evaluate prototype usability. Exact chronological axis, zoom, comparisons, geographic view and style space remain future work. Never mix synthetic fixtures with public records.
 
 Deployment: GitHub Pages static output, initially no backend. Choose stack after pilot; keep data contract framework-independent. No public deployment until rights filtering and validation exist.
+
+## Breadth-first checkpoint
+First-layer navigation map: 16 chronological branches, 4 transversal axes and 104 topics. Use actual coverage to prioritize the next research layer. See research/MAP_PROTOCOL.md. Do not call this historically exhaustive.

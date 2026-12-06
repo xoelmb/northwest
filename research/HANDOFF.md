@@ -13,3 +13,6 @@ Date: 2026-12-06. Scope: repository operating system, not art-historical extract
 ## R00-009 — Current handoff
 
 Owner confirmed Pages alpha 0.1 loaded. Alpha 0.2 adds 13 works and 14 image references, bringing the totals to 118 works / 22 images / 522 structured records. Gallery mode, artist filter and tile-size control added. Confirm CI and Pages deployment; actual external image delivery still unverified. Next: more diverse creators, particularly women and 20th/21st century, permissions from institutions, high-resolution cached local image manifest and stable visual comparison. See R00-009 report. No embeddings or candidate promotions.
+
+## R00-010 — Broad investigation layer
+{"branches":20,"chronological":16,"transversal":4,"topics":104,"examples":291,"sources":83,"surveyed":92,"leads":12,"with_works":39,"with_images":17,"unique_linked_works":118,"total_works":118,"unlinked_works":[]}. Map lives in research/atlas_map.json; docs/map.html renders it. Do not deepen all topics in one sprint. Review uncovered topics across periods and select a balanced subset, inspect specialized sources and add verified records. Existing work references are editorial navigation, not proof of movement membership. Index source women was discoverable via search but direct crawl blocked. No new canonical records. CI pending.

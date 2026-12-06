@@ -25,3 +25,7 @@ Galician is the proposed default public language, with English and Spanish suppo
 Do not infer a single timeless Galician aesthetic. Treat similarity, influence, provenance and cultural identity as distinct research questions. Respect rights in every image and text.
 
 Owner: xoelmb.
+
+## Broad map / first layer
+
+[Research map](research/atlas_map.json) and [protocol](research/MAP_PROTOCOL.md). Explore `docs/map.html` on Pages; the map indexes chronological eras and transversal topics, with typed leads and live work/image coverage. It is not a complete taxonomy or a new set of canonical works.

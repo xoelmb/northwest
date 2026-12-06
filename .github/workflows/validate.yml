@@ -17,3 +17,5 @@ jobs:
       - run: python pipelines/coverage.py
       - run: python site/build.py --check
       - run: node --check docs/app.js
+      - run: python site/build_map.py --check
+      - run: node --check docs/map.js

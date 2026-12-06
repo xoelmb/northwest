@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — R00-010 broad map
+- 16 chronological branches, 4 transversal axes, 104 topics and 291 typed leads.
+- Added expandable map view, topic search, coverage filters and source/corpus links; build and browser checks extended.
+- No new canonical artworks or images. Explicitly expose documentary/visual gaps and remaining unmapped works.
+
 ## 2026-12-06 — R00 visual alpha 0.2
 - 13 new works, 14 new rights-reviewed file references; 118 works, 22 images total.
 - Visual-only gallery mode, adjustable tile density, artist filter, new hero selection.

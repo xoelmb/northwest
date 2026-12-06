@@ -21,3 +21,6 @@ Every batch records task ID, commit/PR, date, sources, records added/changed, va
 
 ## Definition of done
 Traceable claims, no fabricated evidence, rights clearance for every published image, machine validation, accessible reviewable presentation, and an honest summary. Machine-passed is not human-reviewed. Do not mark work human-approved without actual owner/editor review.
+
+## Breadth-first map
+Read research/MAP_PROTOCOL.md and research/atlas_map.json before starting a new historical batch. Choose gaps by coverage and evidence, not just famous artists or volume. Add typed topics and example leads at the correct depth, keep cross-links distinct from historical relations, and attach existing canonical work IDs where appropriate. Regenerate and validate the map export, update the handoff and preserve stable IDs. Do not turn unverified leads into canonical records.
