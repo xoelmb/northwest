@@ -35,3 +35,5 @@ R00-011: 106 research topics, 72 with documented works and 34 without. See [broa
 R00-012: 106/106 topics have at least one linked work; partial-coverage notes visible. This does not imply completeness.
 
 R00-013: 187 works, 33 rights-reviewed image references, 106 main topics and 32 subtopics. Recursive map now supports deeper research. Image bytes and live deployment not yet verified.
+
+R00-013 visual acquisition: 11/11 preview files downloaded via GitHub Actions; receipts in analysis/visual_receipts/R00-013.json, short-lived artifact. Binaries not yet in permanent storage.
