@@ -9,7 +9,10 @@
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
       "attribution": "Xunta de Galicia, Consellería de Cultura, Lingua e Xuventude",
       "license_scope": "dataset metadata, not images",
-      "max_bytes": 3000000
+      "max_bytes": 3000000,
+      "redirect_urls": [
+        "https://ficheiros-web.xunta.gal/patrimonio/bic/relacion_bics.ods"
+      ]
     },
     {
       "id": "xunta-litoral",
@@ -19,7 +22,10 @@
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
       "attribution": "Xunta de Galicia, Consellería de Medio Ambiente e Cambio Climático",
       "license_scope": "dataset metadata, not images",
-      "max_bytes": 5000000
+      "max_bytes": 5000000,
+      "redirect_urls": [
+        "https://ficheiros-web.xunta.gal/abertos/litoral/catalogo-bens-valor-cultural-litoral-Galicia.xlsx"
+      ]
     }
   ],
   "deferred": [

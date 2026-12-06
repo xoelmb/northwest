@@ -14,14 +14,15 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "pipelines/providers.json").read_text())
-HOSTS = {"abertos.xunta.gal"}
+APPROVED_URLS = frozenset(url for p in CONFIG["datasets"]
+                         for url in [p["url"], *p.get("redirect_urls", [])])
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         check_url(newurl)
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 def check_url(url):
     p = urllib.parse.urlsplit(url)
-    if p.scheme != "https" or p.hostname not in HOSTS or p.username or p.password or p.port not in (None,443):
+    if p.scheme != "https" or url not in APPROVED_URLS or p.username or p.password or p.port not in (None,443):
         raise ValueError(f"Unapproved download URL: {url}")
 def fetch(provider, out, refresh=False):
     check_url(provider["url"])
