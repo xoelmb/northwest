@@ -154,6 +154,25 @@
       "visual_kind": "photograph"
     },
     {
+      "id": "image:catedral-calixtino-commons-r016",
+      "work_id": "work:catedral-calixtino",
+      "file": "images/03d8289a5e51d6f869a73561.jpg",
+      "sha256": "69215201624ade02cece5e6942c334e4a1954ea1a0ccd723c3e10bc07c1121f2",
+      "bytes": 139090,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Calixtinus_(Liber_Sancti_Jacobi)_F162v_siglo_XII.jpg",
+      "requested_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Calixtinus_(Liber_Sancti_Jacobi)_F162v_siglo_XII.jpg?width=640",
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Codex_Calixtinus_%28Liber_Sancti_Jacobi%29_F162v_siglo_XII.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "attribution": "Autoría medieval anónima · Arquivo Catedral de Santiago / Wikimedia Commons (Georg-hessen)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_checked_on": "2026-12-06",
+      "downloaded_at": "2026-12-06T10:25:33.183158+00:00",
+      "modifications": "Wikimedia-served preview derivative; no further transformation.",
+      "width": 526,
+      "height": 572,
+      "license_label": "Dominio público (PDM)",
+      "visual_kind": "detail reproduction"
+    },
+    {
       "id": "image:catedral-custodia-arfe-commons-r015",
       "work_id": "work:catedral-custodia-arfe",
       "file": "images/81f64945c990549da319ca48.jpg",
@@ -171,6 +190,25 @@
       "height": 1479,
       "license_label": "CC BY-SA 4.0",
       "visual_kind": "historical photograph"
+    },
+    {
+      "id": "image:catedral-sepulcro-xoana-commons-r016",
+      "work_id": "work:catedral-sepulcro-xoana",
+      "file": "images/4b84e6d2000ae658aefa5ef5.jpg",
+      "sha256": "7fd13a6e807808ba046ccf31eb437f379e0512821e0b2807b0671751f53d1633",
+      "bytes": 145700,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sepulcro_de_la_reina_Juana_de_Castro%2C_segunda_esposa_de_Pedro_I_el_Cruel%2C_rey_de_Castilla_y_Le%C3%B3n_(Catedral_de_Santiago_de_Compostela).jpg",
+      "requested_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sepulcro_de_la_reina_Juana_de_Castro%2C_segunda_esposa_de_Pedro_I_el_Cruel%2C_rey_de_Castilla_y_Le%C3%B3n_(Catedral_de_Santiago_de_Compostela).jpg?width=640",
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sepulcro_de_la_reina_Juana_de_Castro%2C_segunda_esposa_de_Pedro_I_el_Cruel%2C_rey_de_Castilla_y_Le%C3%B3n_%28Catedral_de_Santiago_de_Compostela%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "attribution": "Lancastermerrin88",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_checked_on": "2026-12-06",
+      "downloaded_at": "2026-12-06T10:25:34.980195+00:00",
+      "modifications": "Wikimedia-served preview derivative; no further transformation.",
+      "width": 940,
+      "height": 579,
+      "license_label": "CC BY-SA 4.0",
+      "visual_kind": "photograph"
     },
     {
       "id": "image:catedral-tombo-a-commons-r013",
@@ -627,6 +665,25 @@
       "height": 640,
       "license_label": "CC BY-SA 4.0",
       "visual_kind": "detail photograph"
+    },
+    {
+      "id": "image:pinario-retablo-maior-commons-r016",
+      "work_id": "work:pinario-retablo-maior",
+      "file": "images/c8934f9126e845cefc27c86d.jpg",
+      "sha256": "086af5628cc35a849a39cee2ddc9b970f9bcf90f0e862457acda861bc85aacb9",
+      "bytes": 385382,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Mart%C3%ADn_Pinario_(Santiago_de_Compostela)._Retablo_mayor.jpg",
+      "requested_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monasterio_de_San_Mart%C3%ADn_Pinario_(Santiago_de_Compostela)._Retablo_mayor.jpg?width=640",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Monasterio_de_San_Mart%C3%ADn_Pinario_%28Santiago_de_Compostela%29._Retablo_mayor.jpg/960px-Monasterio_de_San_Mart%C3%ADn_Pinario_%28Santiago_de_Compostela%29._Retablo_mayor.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "attribution": "José Luis Filpo Cabana",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "rights_checked_on": "2026-12-06",
+      "downloaded_at": "2026-12-06T10:25:36.847282+00:00",
+      "modifications": "Wikimedia-served preview derivative; no further transformation.",
+      "width": 960,
+      "height": 960,
+      "license_label": "CC BY 3.0",
+      "visual_kind": "photograph"
     },
     {
       "id": "image:portico-gloria-commons-r013",
