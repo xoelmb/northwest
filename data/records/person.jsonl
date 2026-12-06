@@ -14,7 +14,7 @@
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:perez-villaamil","type":"person","name":"Jenaro Pérez Villaamil","source_ids":["source:mba-3201","source:mba-4936"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:jenaro-carrero","type":"person","name":"Jenaro Carrero Fernández","source_ids":["source:mp-010514"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:adolfo-vazquez-vidal","type":"person","name":"Adolfo Vázquez Vidal","source_ids":["source:mp-005326"],"kind":"individual"}
-{"evidence_status":"sourced","editorial_status":"draft","id":"person:serafin-avendano","type":"person","name":"Serafín Avendaño Martínez","source_ids":["source:mp-000849"],"kind":"individual"}
+{"evidence_status":"sourced","editorial_status":"draft","id":"person:serafin-avendano","type":"person","name":"Serafín Avendaño Martínez","source_ids":["source:mp-000849","source:afundacion-873","source:afundacion-874"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:francisco-llorens","type":"person","name":"Francisco Lloréns","source_ids":["source:mba-5819","source:mba-4903","source:mba-855"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:xesus-corredoyra","type":"person","name":"Xesús Corredoyra","source_ids":["source:mba-5292"],"kind":"individual"}
 {"evidence_status":"sourced","editorial_status":"draft","id":"person:carlos-sobrino","type":"person","name":"Carlos Sobrino Buhigas","source_ids":["source:mp-000398","source:mp-005259","source:mp-000559","source:mp-005244","source:mp-008094"],"kind":"individual"}

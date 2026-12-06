@@ -15,3 +15,5 @@ jobs:
       - run: python pipelines/validate.py
       - run: python -m unittest discover -s pipelines -p 'test_*.py'
       - run: python pipelines/coverage.py
+      - run: python site/build.py --check
+      - run: node --check docs/app.js

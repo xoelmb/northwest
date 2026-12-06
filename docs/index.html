@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="gl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NORTHWEST, un atlas vivo da cultura visual galega. Edición de investigación.">
+<title>NORTHWEST — Atlas da cultura visual galega</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#mural">Saltar ao mural</a>
+<header class="masthead"><a class="wordmark" href="./">NORTHWEST<span> / </span></a><span class="edition">ATLAS VIVO · ALFA 0.1</span><nav aria-label="Principal"><a href="#mural">Mural</a><a href="#about">Sobre o atlas</a><a href="https://github.com/xoelmb/northwest">Arquivo aberto ↗</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="heading"><div class="hero-copy"><p class="eyebrow">GALICIA · CULTURA VISUAL · PATRIMONIO</p><h1 id="heading">A memoria<br>das formas<span>.</span></h1><p class="intro">Un atlas vivo da cultura visual galega, da prehistoria á creación contemporánea. Explora as obras, as súas relacións e as fontes que nos permiten coñecelas.</p><div class="stats" id="stats" aria-label="Cobertura do corpus"></div><a class="primary" href="#mural">Explorar o atlas ↓</a></div><div class="hero-art" id="hero-art" aria-label="Obras destacadas"></div></section>
+<section class="section" id="mural" aria-labelledby="mural-title"><div class="section-head"><div><p class="eyebrow">01 / EXPLORACIÓN</p><h2 id="mural-title">Un mural no tempo</h2></div><p>As épocas son agrupacións provisionais, non intervalos proporcionais. As datas dubidosas permanecen visibles.</p></div>
+<div class="filters"><label class="search">Busca<input type="search" id="search" placeholder="Obra, artista, lugar, estilo…" autocomplete="off"></label><label>Época<select id="period"><option value="">Todas</option></select></label><label>Disciplina<select id="discipline"><option value="">Todas</option></select></label><label>Estilo / tradición<select id="style"><option value="">Todos</option></select></label><label class="check"><input type="checkbox" id="visual"> Con imaxe</label><button id="reset" type="button">Limpar</button></div>
+<div class="resultbar"><p id="count" aria-live="polite"></p><div class="segmented" role="group" aria-label="Modo de visualización"><button id="grid" type="button" aria-pressed="true">Mural</button><button id="list" type="button" aria-pressed="false">Lista</button></div></div>
+<nav id="period-nav" class="period-nav" aria-label="Épocas dispoñibles"></nav><div id="works"></div><p id="empty" hidden>Non hai obras que coincidan cos filtros.</p></section>
+<section class="about" id="about"><p class="eyebrow">02 / MÉTODO</p><h2>Unha investigación en movemento.</h2><p>Este prototipo mostra rexistros documentados, aínda pendentes de revisión editorial independente. As imaxes só se amosan cando existe unha referencia de reutilización comprobada; as outras obras enlazan á súa fonte. A ausencia de imaxe non implica menor valor artístico.</p><p>Os candidatos dos inventarios patrimoniais masivos permanecen nunha capa separada. Non se presentan como obras curadas. O mapa estilístico e as redes de influencia incorporaranse cando haxa evidencias e datos suficientes.</p><p>Os títulos conservan a forma das fontes. Interface en galego; parte dos metadatos técnicos está aínda en inglés.</p><a href="https://github.com/xoelmb/northwest/tree/research/r00-pilot/research">Consultar investigación ↗</a></section>
+</main><footer><strong>NORTHWEST</strong><span>Un atlas en construción · Galicia · 2026</span><a href="https://github.com/xoelmb/northwest/issues">Propor unha corrección ↗</a></footer>
+<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-top"><span>FICHA DOCUMENTAL</span><button id="close" type="button" aria-label="Pechar ficha">Pechar ×</button></div><div id="detail-body"></div></dialog>
+<noscript>Activa JavaScript para explorar o atlas. Podes consultar os datos directamente no repositorio.</noscript>
+</body></html>
