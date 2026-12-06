@@ -18,7 +18,7 @@ NORTHWEST is an open, source-driven research project, from prehistoric material 
 
 ## Status
 
-Research alpha (branch `research/r00-pilot`, PR #2). 208 documented works, 85 artists/workshops, 22 style/tradition records and 37 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in staging, not the public export. A static chronomural alpha is in `docs/`. The recursive research map has 107 main topics and 78 subtopics. Earlier Pages publication confirmed by owner; current revision awaits verification. Work and evidence are versioned in Git; machine validation is not human editorial review.
+Research alpha (branch `research/r00-pilot`, PR #2). 223 documented works, 93 artists/workshops, 22 style/tradition records and 41 rights-reviewed visual references. Separately, 2,797 normalized heritage candidates remain in staging, not the public export. A static chronomural alpha is in `docs/`. The recursive research map has 107 main topics and 110 subtopics. Earlier Pages publication confirmed by owner; current revision awaits verification. Work and evidence are versioned in Git; machine validation is not human editorial review.
 
 Galician is the proposed default public language, with English and Spanish support designed in from the beginning. Internal technical documentation is initially English to facilitate collaboration. This is a reversible editorial choice.
 
@@ -42,3 +42,5 @@ R00-013 visual acquisition: 11/11 preview files downloaded via GitHub Actions; r
 NORTHWEST is an independent historical, artistic and documentary atlas. Separate research projects are not its dependencies or deliverables. Priorities: breadth and depth of documented concepts, image rights and acquisition, historical context and human-first exploration. R00-014: 46 more specialized topics and 21 new work records.
 
 R00-014 visual result: all 37 currently approved visual references have acquired, decoded and SHA-256-verified preview files. Receipts tracked under analysis/visual_receipts; portable ZIP delivered separately. Permanent binary storage and live site verification remain unfinished.
+
+R00-015: 15 more documented works, 32 new subtopics, 41 visual references. See [R00-015](research/batches/R00-015.md).

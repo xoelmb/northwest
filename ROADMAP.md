@@ -18,3 +18,7 @@ Owner decision D006 (2026-12-06): independent project. Its research, visual arch
 
 ## Next priorities
 Continue the second layer across the 73 remaining first-layer branches and resolve the 12 unanchored specialized topics; review exact claim-to-source alignment and date semantics; develop clear human-readable Galician introductions and navigation; acquire and inspect rights-reviewed image files, and pursue permissions for modern/contemporary works. Add geographic context and documented relationships as useful. No automated style classifications or external project dependency. Review and test mobile and accessibility. Never mix synthetic fixtures with public records.
+
+
+## R00-015 checkpoint
+223 works, 110 specialized subtopics, 48 main branches expanded, 59 unexpanded; 12 subtopics lack direct work links. 41 reviewed visual references; prior 37 acquired, 4 pending acquisition.
