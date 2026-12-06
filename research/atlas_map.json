@@ -7606,16 +7606,17 @@
       ],
       "work_ids": [
         "work:pere-vieira-1120",
-        "work:catedral-roucel-peregrino",
-        "work:catedral-mayer-santiago-1919"
+        "work:catedral-roucel-peregrino"
       ],
-      "cross_links": [],
+      "cross_links": [
+        "jet-craft"
+      ],
       "evidence_status": "surveyed",
       "editorial_status": "draft",
       "priority": "high",
       "next_research_task": "Localizar unha fonte especializada e un referente concreto.",
       "coverage_notes": [
-        "A vieira é románica e o Santiago de Roucel é unha ofrenda de ca. 1400, non unha insignia metálica de vestir. A rama funciona como contexto da peregrinación medieval."
+        "A vieira é un precedente románico (ca. 1120) e a figura de Roucel é unha ofrenda de ca. 1400, non unha insignia metálica de vestir. A recuperación moderna da talla do acibeche pode consultarse na rama transversal."
       ]
     },
     {

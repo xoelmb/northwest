@@ -9,3 +9,4 @@ Publish preview: repository Settings → Pages → Build and deployment → Depl
 Next: continue the independent atlas, test keyboard, mobile and browser rendering; enrich visual records by exact artwork identity and rights; localize remaining metadata; integrate separate candidate discovery view; add zoom/compare once visual density supports it.
 
 R00-015: public media is designed to use docs/media/index.js and manifest.json. Local copies are preferred for archived images. `python site/verify_media.py` validates byte hashes and individual credits; browser smoke checks all local files load. Prior receipts and pinned artifact identity checked before preservation. Workflow outcome and live deployment pending.
+R016: incremental permanent archive appends verified preview bytes using `pipelines/append_visual_archive.py`; existing archive checked before and after append. No new automatic permissions or downloads beyond the explicit batch.

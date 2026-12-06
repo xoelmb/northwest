@@ -1,0 +1,39 @@
+name: Preserve verified visual archive R016
+on:
+  push:
+    branches:
+      - research/r00-pilot
+    paths:
+      - '.github/workflows/preserve-visual-r016.yml'
+permissions:
+  contents: write
+concurrency:
+  group: northwest-preserve-r016
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Acquire the three approved images
+        run: |
+          python pipelines/acquire_visual.py --batch analysis/visual_batch_r016.json --out staging/visual-r016 || test -f staging/visual-r016/manifest.json
+      - name: Check and append to permanent archive
+        run: |
+          python pipelines/append_visual_archive.py --batch analysis/visual_batch_r016.json --out staging/visual-r016
+          python site/verify_media.py
+      - name: Commit only approved media and credits
+        run: |
+          git config user.name "northwest-archive[bot]"
+          git config user.email "northwest-archive[bot]@users.noreply.github.com"
+          git add -- docs/media/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Preserve R016 verified atlas previews"
+          git push origin HEAD:refs/heads/research/r00-pilot
